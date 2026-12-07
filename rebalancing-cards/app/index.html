@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Paper cards</title>
+<meta name="theme-color" content="#131417">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Trading Talks">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-row">
+    <button class="paper-title" id="infoBtn" type="button" aria-haspopup="dialog">
+      <span id="paperTitle">Paper cards</span>
+    </button>
+    <button class="install" id="installBtn" type="button" aria-haspopup="dialog">Add to phone</button>
+    <span class="counter" id="counter" aria-live="polite">0 / 0</span>
+  </div>
+  <div class="bar" aria-hidden="true"><div class="bar-fill" id="barFill"></div></div>
+  <nav class="chips" id="chips" aria-label="Filter cards"></nav>
+</header>
+
+<main class="feed" id="feed" tabindex="-1"></main>
+
+<div class="toast" id="toast" role="status"></div>
+
+<dialog class="zoom" id="zoom" aria-label="Figure">
+  <button class="close" id="zoomClose" type="button">Close</button>
+  <div class="zoom-scroll"><img id="zoomImg" alt=""></div>
+  <p class="zoom-cap" id="zoomCap"></p>
+</dialog>
+
+<dialog class="info" id="info" aria-labelledby="infoTitle">
+  <h2 id="infoTitle"></h2>
+  <p id="infoAuthors"></p>
+  <p id="infoSeries"></p>
+  <p class="rights" id="infoRights"></p>
+  <h3>How to read a card</h3>
+  <ul>
+    <li>The line at the bottom of each card says where it comes from in the paper, so you can check it.</li>
+    <li>Boxes marked <strong>Plain-language note</strong> explain a term. They were added for this app and are not from the paper.</li>
+    <li>Tap a figure or table to enlarge it.</li>
+    <li><strong>Implement</strong> puts a card on your "To implement" list. Find it with the chip of the same name.</li>
+    <li>Keys: ↓ / ↑ or space to move, S to save, I to implement, L to listen.</li>
+  </ul>
+  <button class="close" id="infoClose" type="button">Close</button>
+</dialog>
+
+<dialog class="info" id="install" aria-labelledby="installTitle">
+  <h2 id="installTitle">Add to your home screen</h2>
+  <p>You get an icon on your phone that opens the cards full screen, and they keep working offline.</p>
+  <button class="primary" id="installNow" type="button" hidden>Install now</button>
+  <h3 id="iosHead">iPhone or iPad (Safari)</h3>
+  <ol id="iosSteps">
+    <li>Open this page in <strong>Safari</strong>.</li>
+    <li>Tap the <strong>Share</strong> button (the square with an arrow pointing up).</li>
+    <li>Scroll down and tap <strong>Add to Home Screen</strong>.</li>
+    <li>Tap <strong>Add</strong>.</li>
+  </ol>
+  <h3 id="androidHead">Android (Chrome)</h3>
+  <ol id="androidSteps">
+    <li>Open this page in <strong>Chrome</strong>.</li>
+    <li>Tap the <strong>three dots</strong> menu at the top right.</li>
+    <li>Tap <strong>Add to Home screen</strong> (or <strong>Install app</strong>).</li>
+    <li>Tap <strong>Add</strong> or <strong>Install</strong>.</li>
+  </ol>
+  <p class="rights" id="installNote" hidden></p>
+  <button class="close" id="installClose" type="button">Close</button>
+</dialog>
+
+<script src="cards.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

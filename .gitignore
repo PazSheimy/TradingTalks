@@ -1,0 +1,5 @@
+# The paper itself and its full extracted text stay on this computer only
+TheUnintendedConsequencesofrebalancing
+*.pdf
+rebalancing-cards/paper-text/
+__pycache__/

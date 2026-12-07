@@ -1,0 +1,60 @@
+section: Abstract
+===
+title: The paper in one card
+where: Cover page
+pdfpage: 1
+
+"The Unintended Consequences of Rebalancing" is a working paper by Campbell R. Harvey (Duke University and NBER), Michele G. Mazzoleni (Capital Group) and Alessandro Melone (The Ohio State University).
+The version used here is dated January 14, 2026. It is listed as Dice Center WP 2025-01 and Fisher College of Business WP 2025-03-001.
+===
+title: Trillions of dollars get rebalanced
+where: Abstract
+pdfpage: 2
+note: Rebalancing = trading to bring a portfolio back to its planned mix of assets. An institutional investor is a large organisation that invests, such as a pension fund.
+
+Institutional investors engage in trillions of dollars of regular portfolio rebalancing.
+This is often based on calendar schedules or on deviations from allocation targets.
+===
+title: The main finding
+where: Abstract
+pdfpage: 2
+
+The authors document that this rebalancing has a market-wide impact and generates predictable price patterns.
+When stocks are overweight, funds sell stocks and buy bonds.
+===
+title: Stocks dip the next day
+type: number
+number: 17 bps
+where: Abstract
+pdfpage: 2
+note: bps = basis points. One basis point is one hundredth of one percent, so 17 bps = 0.17%.
+
+When stocks are overweight and funds sell stocks and buy bonds, this leads to a decrease in equity returns of 17 basis points over the next day.
+===
+title: Robust to controls
+where: Abstract
+pdfpage: 2
+
+The authors say their results are robust to controls for momentum, reversals, and macroeconomic information.
+===
+title: What it costs
+type: number
+number: about $16 billion a year
+where: Abstract
+pdfpage: 2
+
+The authors estimate that current rebalancing practices cost investors about $16 billion annually, or $200 per U.S. household.
+===
+title: Others can trade ahead
+where: Abstract
+pdfpage: 2
+note: Front-running here means trading ahead of an order you expect someone else to place.
+
+Because these trades are predictable, certain market participants can profit by front-running the orders of large institutional funds.
+===
+title: The authors are not against rebalancing
+where: Abstract
+pdfpage: 2
+
+The abstract says rebalancing remains a fundamental tool for investors.
+The findings highlight the costs associated with prevailing strategies and emphasize the need for innovative approaches to mitigate these costs.

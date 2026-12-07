@@ -1,0 +1,220 @@
+section: Introduction
+===
+title: Three headlines open the paper
+where: Introduction (epigraph)
+page: 1
+
+The paper opens with three news headlines.
+Bloomberg (June 15, 2023): "JPMorgan Says Stocks to Suffer $150 Billion Rebalancing Sales".
+Bloomberg (September 29, 2022): "Pension Rebalancing Threatens to Spur $26 Billion Equity Selloff".
+Financial Times (March 11, 2022): "Big investors to shift billions from bonds into stock markets".
+===
+title: A strategy used for more than three decades
+where: Introduction
+page: 1
+
+For more than three decades, investment managers have used regular rebalancing: selling stocks and buying bonds when equities outperform bonds, and vice versa.
+The goal is to align portfolio weights with their target allocations.
+===
+title: The gap in the research
+where: Introduction
+page: 1
+
+Rebalancing is often perceived as a significant driver of aggregate price fluctuations.
+But the authors say the academic literature has only recently begun to investigate whether and why this is the case.
+===
+title: Earlier work: aggregate effects likely negligible
+where: Introduction
+page: 1
+note: A target date fund (TDF) is a fund built around a planned retirement date. "Cross-sectional" means differences across individual stocks, as opposed to the market as a whole.
+
+Parker, Schoar, and Sun (2023) find that rebalancing by target date funds (TDFs) influences the cross-sectional pattern of returns across stocks.
+They find that the aggregate effects are likely to be negligible given the current size of TDFs.
+===
+title: Why the effect could be broader
+where: Introduction
+page: 1
+
+Most investors, including pension, sovereign wealth, and mutual funds, have relatively tight mandates and maintain stable asset shares.
+So as prices move, these funds must buy losers and sell winners.
+The authors say this indicates a potentially broader and stronger rebalancing impact on aggregate dynamics.
+===
+title: The research question
+where: Introduction
+page: 1
+tags: question
+
+The paper studies the market-wide economic implications of rebalancing.
+The authors call rebalancing a core strategy for maintaining portfolio diversification and managing liquidity.
+Their results highlight that existing rebalancing policies induce significant predictability, costing investors billions of dollars every year.
+===
+title: The measurement problem
+where: Introduction
+page: 1
+
+A key challenge is that institutional policies are heterogeneous and partially unobserved.
+Some investors rebalance quarterly, others monthly or even daily.
+Many adjust their portfolios only when asset weights deviate sufficiently from target allocations.
+===
+title: The solution: "macro identification"
+where: Introduction
+page: 1
+
+The authors do not try to measure each investor's exact strategy.
+They adopt a time-series approach that captures common rebalancing incentives implied by realized asset returns.
+They call this a "macro identification" strategy.
+===
+title: A simulated 60/40 portfolio
+where: Introduction
+page: 2
+note: A futures contract is an agreement to buy or sell something at a set price on a later date. The S&P 500 is an index of U.S. stocks. A Treasury note is a U.S. government bond.
+
+The authors consider a portfolio with 60% in the S&P 500 Index and 40% in the 10-year U.S. Treasury note.
+They calculate how far its weights drift from target, using daily futures returns during the period 1997-2023.
+The larger the deviation, the greater the likelihood and the potential magnitude of rebalancing.
+===
+title: Threshold vs. Calendar
+type: compare
+where: Introduction
+page: 2
+a: Threshold | Adjusts positions when portfolio weights exceed predetermined distances from targets. Also called state-dependent. Reflects the idea that letting weights drift within defined ranges helps minimize transaction costs.
+b: Calendar | Captures scheduled rebalancing. Can be viewed as time-dependent. Example given: mature pension funds often sell assets at month-end to raise cash for member benefit payments.
+
+The paper computes weight deviations using these two rule-based approaches, which reflect the investment policies of different institutions.
+===
+title: The signals are noisy proxies
+where: Introduction
+page: 2
+tags: limitation
+
+The Threshold and Calendar signals are measured with noise.
+The authors say they should be interpreted as capturing the likely direction and magnitude of rebalancing activity.
+Both signals are easy to compute, available in real time, and applicable for any frequency with available return data.
+===
+title: Why these trades may move prices
+where: Introduction
+page: 2
+
+The authors write that trading activity is naturally coordinated in both direction and timing by past returns.
+Because of this, they say, such rebalancing may generate price impact.
+===
+title: Next-day effect on stocks and bonds
+type: compare
+where: Introduction
+page: 2
+note: A standard deviation is a measure of how much a number usually varies. "One-standard-deviation increase" means a typical-sized rise in the signal.
+a: Stocks | A one-standard-deviation increase in the Threshold (Calendar) signal leads to a decrease in equity returns of approximately 16 bps (17 bps) over the next trading day.
+b: Bonds | The same increase leads to an increase in bond returns of about 4 bps (2 bps) over the next trading day.
+
+The introduction reports these next-day price effects.
+It says the results are robust to including controls for momentum, reversals, macroeconomic activity, and sentiment indicators.
+===
+title: The pressure almost entirely reverts within two weeks
+where: Introduction
+page: 2
+
+Rebalancing pressures revert almost entirely within two weeks.
+The authors say this is consistent with rebalancing being a by-product of institutional investors' mandates that likely conveys little information about market fundamentals.
+===
+title: Why the authors call the results conservative
+where: Introduction
+page: 2-3
+tags: limitation
+
+The authors do not have actual daily trades from all rebalancers.
+Their signals only proxy for a representative rebalancer's activity.
+So they argue the documented effects likely underestimate the true impact they would observe if they knew the precise timing of individual investors' rebalancing.
+===
+title: A back-of-the-envelope cost
+type: number
+number: can exceed 8 bps a year
+where: Introduction
+page: 3
+
+A back-of-the-envelope calculation estimates that the rebalancing costs borne by institutional investors can exceed 8 bps per year.
+For a market potentially exceeding $20 trillion in size, rebalancing pressures could translate into an annual cost of $16 billion, or about $200 per U.S. household each year.
+===
+title: More than the fee to get in
+where: Introduction
+page: 3
+
+These costs are higher than those institutional investors pay to invest passively across equity and bond markets.
+In the authors' words, rebalancing a balanced equity-bond portfolio might cost more than the fees to access those markets in the first place.
+Because the costs recur annually, their true present value is substantially larger.
+===
+title: Randomizing the schedule helps
+where: Introduction
+page: 3
+
+The authors show that simple randomization in rebalancing schedules, all else being equal, largely eliminates these costs.
+They say this underscores that much of the burden arises from mechanical rebalancing pressures.
+===
+title: Four datasets link signals to real trades
+where: Introduction
+page: 3
+note: CFTC = Commodity Futures Trading Commission. ICI = Investment Company Institute. Both names are spelled out later in the paper.
+
+Weekly CFTC futures positions show that hedgers sell (buy) equities when they are overweight (underweight) relative to bonds.
+CFTC's weekly Large Trader Net Position Changes and ANcerno's daily institutional equity transactions reveal that asset managers and pension funds act as rebalancers.
+ICI mutual fund flows show that mutual funds sell equities and buy bonds when equities become overweight.
+Taken together, the authors say these sources suggest institutional trading is broadly consistent with their interpretation.
+===
+title: Additional checks
+where: Introduction
+page: 3-4
+
+1. Seasonal patterns: Calendar predictability is strong at month-end but absent at other times, and both signals strengthen as quarter-end approaches.
+2. The signals predict equity and bond excess returns with opposite signs.
+3. The predictive power became significant in the early 2000s.
+4. The predictions apply to large- and small-cap stocks but not to value and growth stocks.
+5. The signals also extend to international equity markets.
+===
+title: A portfolio that copies a front-runner
+where: Introduction
+page: 4
+note: The Sharpe ratio measures return earned per unit of risk. Alpha is return that is not explained by standard risk factors.
+
+To explore the value of front-running, the authors build a managed portfolio that replicates the trades of an investor anticipating rebalancing.
+It goes long S&P 500 futures and short 10-year Treasury note futures, or vice versa, based on the rebalancing signals.
+It delivers significant positive alphas and achieves a Sharpe ratio exceeding 1 over the 1997 to 2023 sample period.
+===
+title: Related work on rebalancing
+where: Introduction
+page: 4-5
+
+The paper lists earlier studies of institutional rebalancing.
+Examples: Da, Larrain, Sialm, and Tessada (2018) document market-wide price pressure for stocks and bonds in Chile following recommendations for asset reallocation.
+Camanho, Hau, and Rey (2022) show that fund flows from global portfolio rebalancing affect exchange rate dynamics.
+Parker and Sun (2025) document that trading by TDFs acted as a significant stabilizing force in U.S. equity markets during the COVID-19 pandemic.
+===
+title: The claimed "first"
+where: Introduction
+page: 5
+
+The authors state: "Our paper provides the first evidence of aggregate price effects for U.S. stocks and bonds arising from portfolio rebalancing activity."
+===
+title: Related work on price pressure
+where: Introduction
+page: 5
+note: Inelastic demand means buyers and sellers do not adjust much when prices change, so a given trade moves the price more.
+
+If aggregate demand is inelastic, shifts in institutional demand can generate large price impact (Koijen and Yogo, 2019; Gabaix and Koijen, 2021; Pavlova and Sikorskaya, 2023).
+The authors call Hartzmark and Solomon (2025) most closely related: they find that uninformed, predictable buying pressures from dividend payments are associated with higher aggregate market returns.
+Chen, Noronha, and Singal (2006) and Petajisto (2011) find that index funds incur substantial costs from mechanically buying stocks at elevated prices after index inclusion and selling at depressed prices after index deletion.
+===
+title: The stated contribution
+where: Introduction
+page: 5
+
+The authors' contribution is to show that mechanical rebalancing exerts a significant market-wide price impact.
+They then use their regression estimates to quantify the economic costs of current rebalancing activity.
+===
+title: How the paper is organized
+where: Introduction
+page: 5-6
+
+Section 1: institutional details and construction of the return-based rebalancing proxies.
+Section 2: main evidence on rebalancing and aggregate price dynamics.
+Section 3: validation analyses.
+Section 4: a portfolio that exploits market reversals.
+Section 5: costs and benefits of rebalancing. A final section concludes.

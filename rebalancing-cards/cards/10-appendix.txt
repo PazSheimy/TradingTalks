@@ -1,0 +1,84 @@
+section: Appendix
+===
+title: Appendix A: the futures data
+where: Internet Appendix A
+page: 52
+
+The authors build continuous return series for the E-mini S&P 500 futures and the 10-year U.S. Treasury note futures using Bloomberg's nearby contracts.
+Positions roll from the front contract to the second contract at the end of the month preceding the contract's expiry month.
+The series and analyses start September 10, 1997, when the first E-mini S&P 500 price data is available.
+===
+title: Holidays and closures
+where: Internet Appendix A
+page: 52
+
+A holiday was identified whenever both front contracts were reported as N/A in Bloomberg.
+The authors also explicitly marked September 12-14, 2001, as exchange closures.
+===
+title: Other data from Bloomberg
+where: Internet Appendix A
+page: 52
+
+Daily index data for the S&P 500 Total Return Index, the Bloomberg U.S. Aggregate Bond Total Return Index, and international equities (MSCI ACWI ex USA Net Total Return Index, in USD).
+Implied volatility measures for the equity market (VIX Index) and the Treasury bond market (MOVE Index).
+===
+title: Appendix B: the signal rules in words
+where: Internet Appendix B
+page: 52-53
+
+The portfolio starts with 60% in S&P 500 futures and 40% in 10-year U.S. Treasury note futures.
+Weights are allowed to drift until the portfolio is rebalanced and brought back to target.
+Threshold: rebalance when weights exceed their targets by more than the chosen threshold. Calendar: rebalance on the last business day of every month.
+Each signal is the equity weight minus 60%.
+===
+title: Appendix C: signal statistics
+where: Internet Appendix C, Table C.1
+page: 54
+image: tableC1.png
+caption: Table C.1: Rebalancing Signals: Summary Statistics. Mean and standard deviation (SD) are annualized. Daily observations, 1997-09-10 to 2023-03-17.
+note: AR1 measures how similar a series is to its own value one day earlier. Closer to 1 means more persistent.
+
+The table reports a mean of 0.49 and SD of 0.08 for the Threshold signal, and a mean of 0.18 and SD of 0.16 for the Calendar signal.
+AR1 is 0.61 for Threshold and 0.91 for Calendar.
+===
+title: Appendix C: how the predictors correlate
+where: Internet Appendix C, Table C.2
+page: 55
+image: tableC2.png
+caption: Table C.2: Correlation Matrix for Different Predictors. The correlation matrix for the signals used in the main predictive regressions. Daily observations, 1997-09-10 to 2023-03-17.
+
+The correlation between the Threshold and Calendar signals is 0.605.
+Each signal's correlation with Momentum is 0.676.
+Both signals are negatively correlated with the VIX: -0.353 for Threshold and -0.408 for Calendar.
+===
+title: Appendix D: sturdier error bars
+where: Internet Appendix D, Figures D.1-D.2; main text footnote 9
+page: 56
+
+Figures D.1 and D.2 replicate Figures 2 and 3 using heteroskedasticity-and-autocorrelation-consistent standard errors.
+Footnote 9 in the main text says this yields a virtually identical result for Figure 2 (see Figure D.1).
+===
+title: Figure D.3: rebalancing days vs. other days
+where: Internet Appendix D, Figure D.3; main text Section 1.2
+page: 57
+image: figD3.png
+caption: Figure D.3: Threshold Calibrations and Conditional Predictability. t-statistics for the predictive coefficient for different threshold values, estimated separately for predicted rebalancing days and for days outside predicted rebalancing periods. The dashed red line denotes the 1% critical value assuming a single test. Daily observations, 1997-09-10 to 2023-03-17.
+
+This is the figure behind the main text's claim that predictability is systematically concentrated, up to a threshold of about 2.5%, in periods when funds are more likely to rebalance.
+===
+title: Figure D.4: non-overlapping returns
+where: Internet Appendix D, Figure D.4
+page: 58
+
+Figure D.4 shows coefficient estimates and 95% confidence intervals for the threshold and calendar signals when predicting non-overlapping returns 1 to 15 days ahead.
+It is the robustness check for Figure 4 in the main text.
+===
+title: More robustness tables
+where: Internet Appendix D, Tables D.2-D.6
+page: 61-65
+
+D.2: the main regression using a heteroskedasticity-and-autocorrelation-consistent covariance matrix.
+D.3: momentum split into fast, medium, and slow.
+D.4: index returns instead of futures.
+D.5: control variables expressed in changes.
+D.6: Threshold signals averaged over 0%-2% or over 0.1%-2.5%. The main text says these lead to comparable results.

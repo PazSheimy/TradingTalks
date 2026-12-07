@@ -1,0 +1,62 @@
+section: Research question
+===
+title: The question this paper sets out to answer
+where: Introduction
+page: 1
+tags: question
+note: In plain words: when big funds routinely trade to get back to their planned mix of stocks and bonds, does that move the whole market, and what does it cost?
+
+The authors write: "In this paper, we study the market-wide economic implications of rebalancing."
+===
+title: Why the question was still open
+where: Introduction
+page: 1
+tags: question
+
+Rebalancing is often perceived as a significant driver of aggregate price fluctuations.
+But the authors say the academic literature has only recently begun to investigate whether and why this is the case.
+Parker, Schoar, and Sun (2023) find that the aggregate effects of rebalancing by target date funds are likely to be negligible given the current size of those funds.
+===
+title: Why the authors expected a bigger effect
+where: Introduction
+page: 1
+tags: question
+
+Most investors, including pension, sovereign wealth, and mutual funds, have relatively tight mandates and maintain stable asset shares.
+So as prices fluctuate over time, these funds must buy losers and sell winners.
+The authors say this indicates a potentially broader and stronger rebalancing impact on aggregate dynamics.
+===
+title: What makes it hard to answer
+where: Introduction
+page: 1
+tags: question
+
+A key challenge is that institutional rebalancing policies are heterogeneous and partially unobserved.
+Some investors rebalance quarterly, others monthly or even daily.
+Many adjust their portfolios only when asset weights deviate sufficiently from target allocations.
+===
+title: How they go after it
+where: Introduction
+page: 1-2
+tags: question
+
+The authors do not try to measure each investor's exact strategy.
+They adopt a time-series approach that captures common rebalancing incentives implied by realized asset returns, which they call "macro identification".
+They build two signals, Threshold and Calendar, from the weight deviations of a simulated portfolio with 60% in the S&P 500 Index and 40% in the 10-year U.S. Treasury note.
+===
+title: The short answer
+where: Abstract
+pdfpage: 2
+tags: question
+
+The authors document that rebalancing has a market-wide impact and generates predictable price patterns.
+When stocks are overweight, funds sell stocks and buy bonds, leading to a decrease in equity returns of 17 basis points over the next day.
+They estimate that current rebalancing practices cost investors about $16 billion annually.
+===
+title: What the paper does not ask
+where: Section 6
+page: 45
+tags: question, limitation
+
+The analysis does not address whether commonly used portfolio rules, such as a 60/40 equity-bond allocation, are optimal.
+The authors take prevailing rebalancing policies as given and study their implications when implemented at scale.

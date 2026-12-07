@@ -1,0 +1,154 @@
+section: Validation
+===
+title: Five more tests of the interpretation
+where: Section 3
+page: 29
+
+Section 3 further investigates the economic interpretation of the rebalancing signals through five analyses.
+They cover seasonal patterns, stocks and bonds separately, long-term history, different equity indices, and international equity returns.
+===
+title: Test 1: month-end
+where: Section 3.1, Table 2 Panel A
+page: 29-31
+
+The predictability of the Calendar signal concentrates at month-end. Outside of these days, Calendar does not exhibit predictive power.
+This finding does not apply to the Threshold signal.
+The authors say that, despite a correlation higher than 60%, the signals capture two distinct rebalancing pressures.
+===
+title: Other weeks of the month
+where: Section 3.1, footnote 27; Appendix Table D.12
+page: 29
+
+Month-end predictability is strongest.
+The authors also find statistically significant predictability in weeks 1 and 3, but there the predictive coefficient is positive.
+They say this is consistent with a reversal of rebalancing pressures.
+===
+title: Table 2: seasonal patterns
+where: Section 3.1, Table 2
+page: 30-31
+image: table2.png
+caption: Table 2: Seasonal Patterns. Estimates for the multivariate predictive regression. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17.
+
+Panel B splits the sample into the first, second, and third months of each quarter.
+The Threshold coefficient is -0.2723 in first months, -0.4153 in second months, and -0.5845 in third months.
+The Calendar x week4 coefficient is -0.2509, -0.3487, and -0.3400.
+The authors conclude that the predictive power and economic significance of rebalancing signals increase toward end-of-quarter.
+===
+title: Why quarter-end?
+where: Section 3 (opening) and Section 3.1
+page: 29, 31
+
+The authors say the seasonal patterns align with the broader tendency of capital markets to rebalance at least quarterly.
+For instance, performance reports are often prepared quarterly, motivating portfolio managers to rebalance on this schedule.
+In the opening of Section 3 they say these patterns align with month- or quarter-end trades driven by liquidity needs or benchmark tracking considerations rather than risk or behavioral factors.
+===
+title: Test 2: stocks and bonds separately
+where: Section 3.2, Table 3
+page: 31-32
+image: table3.png
+caption: Table 3: Dissecting Cross-Asset Return Predictability. Ret is the S&P 500 futures excess returns (first two columns) or 10-y Treasury note futures excess returns (last two columns). Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17.
+
+If the signals are valid proxies for rebalancing, they should negatively predict equity excess returns and positively predict bond excess returns.
+As expected, when stocks are overweight, future stock returns are lower while future bond returns are higher, and vice versa.
+The effect is statistically significant for both rebalancing proxies, even after including controls.
+===
+title: The split effect in numbers
+type: compare
+where: Section 3.2
+page: 31-33
+a: Stocks | A one-standard-deviation decrease in the Threshold (Calendar) signal corresponds to an increase in equity returns of about 15.9 bps (16.9 bps) over the next trading day.
+b: Bonds | The same decrease corresponds to a decrease in bond returns of about 4.1 bps (2.3 bps) over the next trading day.
+
+Footnote 28 adds that, in untabulated analysis provided to the authors by a major asset manager, using the 3:30 PM price instead of the closing price leads to largely the same results.
+===
+title: Test 3: why it should be newer
+where: Section 3.3
+page: 33
+
+The authors give reasons to believe the signals were less relevant prior to the 2000s.
+First, portfolios are more diversified today, and higher diversification should imply more rebalancing.
+Second, liquidity needs have changed, requiring pension funds to regularly sell assets to pay member benefits.
+Third, the TDF industry's growth may have contributed.
+===
+title: The 2006 Pension Protection Act
+where: Section 3.3
+page: 33
+
+The 2006 Pension Protection Act (PPA) designated TDFs and balanced funds as default options in DC plans.
+The authors say this helped propel their growth and attract new savers to such contrarian strategies.
+Since TDFs inherently engage in rebalancing, they would expect stronger rebalancing pressures in recent years.
+===
+title: Some pension history
+where: Section 3.3, footnotes 30-31
+page: 33
+
+Until the early 1990s, pension funds were mostly invested in fixed-income securities.
+A 2014 Pew Charitable Trusts report shows that, until the 1980s, over 80% of public pension fund assets were invested in cash and bonds.
+Due to changing demographics, most U.S. DB pension funds began experiencing negative cash flows by the early 2000s.
+===
+title: Table 4: six decades of data
+where: Section 3.3, Table 4
+page: 33-35
+image: table4.png
+caption: Table 4: Long-Term Evidence. Ret is the difference between daily U.S. equity total returns from Kenneth French's database and daily 10-year Treasury note total returns. The data spans from 1961-06-16 to 2023-03-17. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations.
+
+The authors use a longer dataset and split it at September 10, 1997.
+Over the past approximately 30 years, the rebalancing coefficients are both quantitatively large and statistically significant.
+Over the preceding four decades they are indistinguishable from zero.
+===
+title: Before vs. after 1997
+type: compare
+where: Section 3.3, Table 4, footnote 32
+page: 34-35
+a: 1961-1997 | Threshold coefficient -0.0157. Calendar x week4 coefficient -0.0284. 8,870 observations.
+b: 1997-2023 | Threshold coefficient -0.3685. Calendar x week4 coefficient -0.2569. 6,421 observations.
+
+The authors say these findings support the view that the signals effectively capture the behavior of large groups of rebalancers. Footnote 32 says they extended the sample through 2025 and found the results become even stronger.
+===
+title: Test 4: large-cap vs. small-cap
+where: Section 3.4
+page: 35
+note: Large-cap and small-cap mean stocks of big and small companies. The Russell 1000 and Russell 2000 are indexes of each.
+
+Some TDFs have specific allocations to large- and small-capitalization stocks.
+To emulate this, the authors analyze a portfolio split 90%/10% between the Russell 1000 and Russell 2000.
+The analysis begins in August 2006, when TDFs started to come into broad use.
+===
+title: A falsification test: value vs. growth
+where: Section 3.4
+page: 35
+note: A falsification test checks a case where the effect should NOT appear. If it does appear there, the explanation is in doubt.
+
+Institutional investors do not generally target allocations between value and growth stocks.
+So the authors expect the signals to be insignificant predictors of excess returns between the Russell 1000 Value and Russell 1000 Growth indices.
+===
+title: Table 5: the test results
+type: compare
+where: Section 3.4, Table 5
+page: 35-36
+image: table5.png
+caption: Table 5: Rebalancing across Equity Indices. Column (1) predicts the returns of the Russell 1000 Index in excess of the Russell 2000 Index. Column (2) predicts the returns of the Russell 1000 Value Index in excess of the Russell 1000 Growth Index. Daily observations, 2006-08-17 to 2023-03-17.
+a: Large vs. small cap | The signals exhibit predictive power consistent with the rebalancing interpretation. Threshold coefficient -0.2054.
+b: Value vs. growth | As expected, the signals show no predictive power. Threshold coefficient -0.0339.
+
+For large and small caps, the authors say statistical and economic significance is smaller than in Table 4, which they say aligns with their observation that only a subset of institutional investors may target allocations within specific segments.
+===
+title: Test 5: international stocks
+where: Section 3.5
+page: 36-37
+
+Allocations in international equities can constitute half or more of the size of allocations to domestic equities, and domestic and international returns are positively correlated.
+So an investor who needs to rebalance domestic equity likely also needs to rebalance international equity.
+Because international markets close before the U.S. market, the authors control for the two-day trailing returns of the S&P 500.
+Since the signals depend on trailing returns, they lag them by one day, noting that this lag might reduce predictive power.
+===
+title: International result
+where: Section 3.5; Appendix Table D.14
+page: 37
+image: tableD14.png
+caption: Table D.14: Cross-Asset Predictive Regressions: International Equity. Ret is the difference between MSCI ACWI ex U.S. Index and the U.S. 3-month Treasury bill. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 74)
+note: R-squared is the share of the variation in returns that the regression explains.
+
+Both Threshold and Calendar signal coefficients are negative and significant, with magnitudes similar to those in Table 1.
+The R-squared is approximately 2.5%.
+The authors say this evidence suggests that signals based on U.S. equity and bond markets are predictive of international equity returns.
