@@ -49,9 +49,22 @@
     <li>Boxes marked <strong>Plain-language note</strong> explain a term. They were added for this app and are not from the paper.</li>
     <li>Tap a figure or table to enlarge it.</li>
     <li><strong>Implement</strong> puts a card on your "To implement" list. Find it with the chip of the same name.</li>
-    <li>Keys: ↓ / ↑ or space to move, S to save, I to implement, L to listen.</li>
+    <li><strong>Ask</strong> lets you write your own question about a card. All your questions are under the <strong>My questions</strong> chip, where you can also note what you found.</li>
+    <li>Keys: ↓ / ↑ or space to move, S to save, I to implement, Q to ask, L to listen.</li>
   </ul>
   <button class="close" id="infoClose" type="button">Close</button>
+</dialog>
+
+<dialog class="info" id="ask" aria-labelledby="askTitle">
+  <h2 id="askTitle">Your question</h2>
+  <p class="qs-help" id="askAbout"></p>
+  <textarea id="askText" rows="4" placeholder="What do you want to find out?" aria-label="Your question"></textarea>
+  <button class="primary" id="askSave" type="button">Add to My questions</button>
+  <div id="askList"></div>
+  <div class="q-row">
+    <button class="close" id="askAll" type="button">See all my questions</button>
+    <button class="close" id="askClose" type="button">Close</button>
+  </div>
 </dialog>
 
 <dialog class="info" id="install" aria-labelledby="installTitle">

@@ -193,3 +193,31 @@ dialog::backdrop { background: rgba(0, 0, 0, .6); }
 .acts { gap: 6px; }
 .act { flex-direction: column; gap: 3px; min-height: 52px; font-size: .78rem; padding: 6px 2px; min-width: 0; }
 .act-todo[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* ---------- my questions ---------- */
+.act-ask[aria-pressed="true"] { background: transparent; color: var(--accent); border-color: var(--accent); }
+@media (max-width: 400px) { .act { font-size: .64rem; padding: 6px 0; } .acts { gap: 3px; } }
+textarea {
+  display: block; width: 100%; font: inherit; font-size: 1rem; line-height: 1.45; color: var(--ink);
+  background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; resize: vertical;
+}
+textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.feed.list { scroll-snap-type: none; }
+.qs { max-width: 640px; margin: 0 auto; padding: 18px 14px max(40px, env(safe-area-inset-bottom)); }
+.qs h2 { font-family: var(--serif); margin: 0 0 6px; font-size: 1.5rem; }
+.qs-help { color: var(--muted); font-size: .9rem; line-height: 1.45; margin: 0 0 12px; }
+.qs-empty { color: var(--muted); text-align: center; margin: 28px 0; }
+.q {
+  background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--accent);
+  border-radius: 12px; padding: 14px; margin-top: 14px; display: flex; flex-direction: column; gap: 10px;
+}
+.q.done { border-left-color: var(--line); }
+.q.done .q-text { color: var(--muted); }
+.q-text { margin: 0; font-family: var(--serif); font-size: 1.12rem; line-height: 1.4; font-weight: 600; white-space: pre-wrap; overflow-wrap: anywhere; }
+.q-from { text-align: left; background: none; border: 0; padding: 0; color: var(--muted); font-size: .85rem; line-height: 1.4; text-decoration: underline; }
+.q-row { display: flex; gap: 8px; flex-wrap: wrap; justify-content: space-between; }
+.q-row .close { margin-top: 0; font-size: .85rem; }
+.q-row [aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.q-del { color: var(--muted); }
+#askList ul { margin: 0 0 12px; padding-left: 18px; line-height: 1.45; font-size: .95rem; }
+#ask { width: min(560px, 92vw); }

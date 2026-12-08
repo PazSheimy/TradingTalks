@@ -19,6 +19,10 @@
     save: { ids: saved, store: ":saved", chip: "saved", on: "Saved", off: "Save", added: "Saved", removed: "Removed from saved" },
     todo: { ids: todo, store: ":todo", chip: "todo", on: "On list", off: "Implement", added: "Added to your To implement list", removed: "Removed from To implement" }
   };
+  var questions = store.get(KEY + ":questions", []);   /* {id, card, text, found, done} */
+  function saveQs() { store.set(KEY + ":questions", questions); }
+  function cardQs(id) { return questions.filter(function (q) { return q.card === id; }); }
+  function cardById(id) { return CARDS.filter(function (c) { return c.id === id; })[0]; }
   var filter = "all", shown = [], current = 0, speakingId = null;
 
   var sectionChips = sections.map(function (s) { return { key: "s:" + s, label: s, test: function (c) { return c.section === s; } }; });
@@ -31,7 +35,8 @@
       { key: "compare", label: "A vs. B", test: function (c) { return c.type === "compare"; } },
       { key: "limits", label: "Limitations", test: function (c) { return c.tags.indexOf("limitation") >= 0; } },
       { key: "future", label: "Future work", test: function (c) { return c.tags.indexOf("future") >= 0; } },
-      { key: "todo", label: "To implement", sep: true, test: function (c) { return todo.indexOf(c.id) >= 0; } },
+      { key: "questions", label: "My questions", sep: true, count: function () { return questions.length; }, test: function () { return false; } },
+      { key: "todo", label: "To implement", test: function (c) { return todo.indexOf(c.id) >= 0; } },
       { key: "saved", label: "Saved", test: function (c) { return saved.indexOf(c.id) >= 0; } }
     ]);
 
@@ -53,6 +58,7 @@
   var ICON = {
     save: "M6 3h12v18l-6-4-6 4z",
     todo: "M9 11l3 3 8-8M20 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h10",
+    ask: "M9.2 9a3 3 0 1 1 4.3 2.7c-.9.5-1.5 1.2-1.5 2.3M12 17.5v.5M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z",
     listen: "M4 9v6h4l5 4V5L8 9zM16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12",
     share: "M12 15V3M8 7l4-4 4 4M5 12v8h14v-8"
   };
@@ -66,7 +72,7 @@
   function drawChips() {
     chips.textContent = "";
     FILTERS.forEach(function (f) {
-      var n = CARDS.filter(f.test).length;
+      var n = f.count ? f.count() : CARDS.filter(f.test).length;
       var b = el("button", "chip" + (f.sep ? " sep" : ""), f.label);
       b.type = "button"; b.dataset.key = f.key;
       b.setAttribute("aria-pressed", String(f.key === filter));
@@ -132,6 +138,7 @@
       var L = LISTS[kind], on = L.ids.indexOf(c.id) >= 0;
       acts.appendChild(action(kind, on ? L.on : L.off, function (b) { toggleList(kind, c, b); }, on));
     });
+    acts.appendChild(action("ask", askLabel(c.id), function () { openAsk(c); }, cardQs(c.id).length > 0));
     acts.appendChild(action("listen", "Listen", function (b) { toggleSpeak(c, b); }, false));
     acts.appendChild(action("share", "Share", function () { share(c); }, null));
     foot.appendChild(acts);
@@ -156,6 +163,8 @@
   function drawFeed(jumpId) {
     observer.disconnect();
     feed.textContent = "";
+    feed.classList.toggle("list", filter === "questions");
+    if (filter === "questions") { drawQuestions(); return; }
     var f = FILTERS.filter(function (x) { return x.key === filter; })[0] || FILTERS[1];
     shown = CARDS.filter(f.test);
     if (!shown.length) {
@@ -230,6 +239,114 @@
     t.remove(); toast(ok ? "Card text copied" : "Could not copy on this browser");
   }
 
+  /* ---------- my questions ---------- */
+  function askLabel(id) { var n = cardQs(id).length; return n ? "Ask · " + n : "Ask"; }
+  function addQuestion(text, cardId) {
+    text = text.trim();
+    if (!text) { toast("Write your question first"); return false; }
+    questions.push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), card: cardId || null, text: text, found: "", done: false });
+    saveQs(); refreshQs(cardId);
+    toast("Added to My questions");
+    return true;
+  }
+  function refreshQs(cardId) {
+    var chip = chips.querySelector('[data-key="questions"] small'); if (chip) chip.textContent = String(questions.length);
+    if (cardId) {
+      var b = document.querySelector("#c-" + cardId + " .act-ask");
+      if (b) { b.setAttribute("aria-pressed", String(cardQs(cardId).length > 0)); b.lastChild.textContent = askLabel(cardId); }
+    }
+  }
+  var askCard = null;
+  function openAsk(c) {
+    askCard = c;
+    $("askAbout").textContent = "About: " + c.title + " (" + c.source + ")";
+    $("askText").value = "";
+    drawAskList();
+    $("ask").showModal();
+    $("askText").focus();
+  }
+  function drawAskList() {
+    var box = $("askList"), mine = cardQs(askCard.id);
+    box.textContent = "";
+    if (!mine.length) return;
+    box.appendChild(el("h3", null, "Already asked on this card"));
+    var ul = el("ul");
+    mine.forEach(function (q) { ul.appendChild(el("li", null, q.text)); });
+    box.appendChild(ul);
+  }
+  $("askSave").addEventListener("click", function () {
+    if (addQuestion($("askText").value, askCard.id)) { $("askText").value = ""; drawAskList(); }
+  });
+  $("askAll").addEventListener("click", function () { $("ask").close(); setFilter("questions"); });
+  $("askClose").addEventListener("click", function () { $("ask").close(); });
+
+  function questionsText() {
+    return questions.map(function (q, i) {
+      var c = q.card && cardById(q.card);
+      return (i + 1) + ". " + (q.done ? "[answered] " : "") + q.text
+        + (c ? "\n   From: " + c.title + " (" + c.source + ")" : "")
+        + (q.found ? "\n   What I found: " + q.found : "");
+    }).join("\n\n");
+  }
+  function qCounter() {
+    var open = questions.filter(function (q) { return !q.done; }).length;
+    counter.textContent = questions.length ? open + " open / " + questions.length : "0 questions";
+    barFill.style.width = questions.length ? ((questions.length - open) / questions.length * 100) + "%" : "0";
+  }
+  function drawQuestions() {
+    var wrap = el("div", "qs");
+    wrap.appendChild(el("h2", null, "My questions"));
+    wrap.appendChild(el("p", "qs-help", "Write down what you want to look into yourself. To ask about one card, tap Ask on that card. Your questions are kept on this device only."));
+    var ta = el("textarea"); ta.rows = 3; ta.placeholder = "A question about what you just read…"; ta.setAttribute("aria-label", "New question");
+    wrap.appendChild(ta);
+    var add = el("button", "primary", "Add question"); add.type = "button";
+    add.addEventListener("click", function () { if (addQuestion(ta.value, null)) drawFeed(); });
+    wrap.appendChild(add);
+    if (!questions.length) wrap.appendChild(el("p", "qs-empty", "No questions yet."));
+    else {
+      var copy = el("button", "close", "Copy all questions"); copy.type = "button";
+      copy.addEventListener("click", function () {
+        var text = questionsText();
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { toast("Questions copied"); }, function () { copyFallback(text); });
+        else copyFallback(text);
+      });
+      wrap.appendChild(copy);
+    }
+    questions.slice().reverse().forEach(function (q) {
+      var item = el("article", "q" + (q.done ? " done" : ""));
+      item.appendChild(el("p", "q-text", q.text));
+      var c = q.card && cardById(q.card);
+      if (c) {
+        var from = el("button", "q-from", "From the card: " + c.title + " (" + c.source + ")"); from.type = "button";
+        from.addEventListener("click", function () { setFilter("all", c.id); });
+        item.appendChild(from);
+      }
+      var found = el("textarea"); found.rows = 2; found.placeholder = "What I found (optional)"; found.value = q.found || "";
+      found.setAttribute("aria-label", "What I found");
+      found.addEventListener("input", function () { q.found = found.value; saveQs(); });
+      item.appendChild(found);
+      var row = el("div", "q-row");
+      var done = el("button", "close", q.done ? "Answered ✓" : "Mark answered"); done.type = "button";
+      done.setAttribute("aria-pressed", String(!!q.done));
+      done.addEventListener("click", function () {
+        q.done = !q.done; saveQs();
+        item.classList.toggle("done", q.done); done.setAttribute("aria-pressed", String(q.done));
+        done.textContent = q.done ? "Answered ✓" : "Mark answered"; qCounter();
+      });
+      var del = el("button", "close q-del", "Delete"); del.type = "button";
+      del.addEventListener("click", function () {
+        if (del.dataset.sure !== "1") { del.dataset.sure = "1"; del.textContent = "Tap again to delete"; return; }
+        questions.splice(questions.indexOf(q), 1); saveQs(); refreshQs(q.card); drawFeed();
+      });
+      row.appendChild(done); row.appendChild(del);
+      item.appendChild(row);
+      wrap.appendChild(item);
+    });
+    feed.appendChild(wrap);
+    feed.scrollTop = 0;
+    qCounter();
+  }
+
   /* ---------- dialogs ---------- */
   function openZoom(c) {
     $("zoomImg").src = "images/" + c.image; $("zoomImg").alt = c.caption || c.title;
@@ -242,11 +359,13 @@
 
   document.addEventListener("keydown", function (e) {
     if (document.querySelector("dialog[open]") || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (filter === "questions" || (e.target && /^(TEXTAREA|INPUT)$/.test(e.target.tagName))) return;
     var onButton = e.target && e.target.tagName === "BUTTON";
     if (e.key === "ArrowDown" || e.key === "PageDown" || e.key === "j" || (e.key === " " && !onButton)) { e.preventDefault(); go(1); }
     else if (e.key === "ArrowUp" || e.key === "PageUp" || e.key === "k") { e.preventDefault(); go(-1); }
-    else if (e.key === "s" || e.key === "l" || e.key === "i") {
-      var b = feed.children[current] && feed.children[current].querySelector({ s: ".act-save", l: ".act-listen", i: ".act-todo" }[e.key]);
+    else if (e.key === "s" || e.key === "l" || e.key === "i" || e.key === "q") {
+      e.preventDefault();
+      var b = feed.children[current] && feed.children[current].querySelector({ s: ".act-save", l: ".act-listen", i: ".act-todo", q: ".act-ask" }[e.key]);
       if (b) b.click();
     }
   });
