@@ -1,62 +1,73 @@
 section: Research question
 ===
+id: 01-01
 title: The question this paper sets out to answer
 where: Introduction
 page: 1
 tags: question
-note: In plain words: when big funds routinely trade to get back to their planned mix of stocks and bonds, does that move the whole market, and what does it cost?
+note: In plain words: when investors trade to get back to their planned mix of assets (rebalancing), what does that do to the market as a whole?
 
 The authors write: "In this paper, we study the market-wide economic implications of rebalancing."
 ===
+id: 01-02
 title: Why the question was still open
 where: Introduction
 page: 1
 tags: question
+note: Aggregate means the market as a whole, as opposed to individual stocks or funds.
 
 Rebalancing is often perceived as a significant driver of aggregate price fluctuations.
 But the authors say the academic literature has only recently begun to investigate whether and why this is the case.
-Parker, Schoar, and Sun (2023) find that the aggregate effects of rebalancing by target date funds are likely to be negligible given the current size of those funds.
 ===
-title: Why the authors expected a bigger effect
+id: 01-03
+title: Why the effect could be broader and stronger
 where: Introduction
 page: 1
 tags: question
+note: A mandate is the set of rules a fund must follow about what it holds. "Buy losers and sell winners" means buying what has fallen and selling what has risen, to get back to the planned mix.
 
 Most investors, including pension, sovereign wealth, and mutual funds, have relatively tight mandates and maintain stable asset shares.
 So as prices fluctuate over time, these funds must buy losers and sell winners.
 The authors say this indicates a potentially broader and stronger rebalancing impact on aggregate dynamics.
 ===
+id: 01-04
 title: What makes it hard to answer
 where: Introduction
 page: 1
 tags: question
+note: Heterogeneous means the rules differ from one investor to the next. A target allocation is the planned share of each asset.
 
 A key challenge is that institutional rebalancing policies are heterogeneous and partially unobserved.
 Some investors rebalance quarterly, others monthly or even daily.
 Many adjust their portfolios only when asset weights deviate sufficiently from target allocations.
 ===
+id: 01-05
 title: How they go after it
 where: Introduction
 page: 1-2
 tags: question
+note: A time-series approach follows the same thing through time (here, daily market returns), instead of comparing many investors with each other. "Macro identification" is the authors' name for inferring rebalancing from market-wide returns instead of from each investor's records. Realized returns are returns that actually happened. A signal is a number computed each day; here it estimates how much rebalancing is due.
 
 The authors do not try to measure each investor's exact strategy.
 They adopt a time-series approach that captures common rebalancing incentives implied by realized asset returns, which they call "macro identification".
-They build two signals, Threshold and Calendar, from the weight deviations of a simulated portfolio with 60% in the S&P 500 Index and 40% in the 10-year U.S. Treasury note.
+They build two signals, Threshold and Calendar, from a simulated stock-bond portfolio.
 ===
+id: 01-06
 title: The short answer
 where: Abstract
 pdfpage: 2
 tags: question
+note: In plain words: when big funds rebalance, prices across the whole market move in a way that can be anticipated.
 
 The authors document that rebalancing has a market-wide impact and generates predictable price patterns.
-When stocks are overweight, funds sell stocks and buy bonds, leading to a decrease in equity returns of 17 basis points over the next day.
-They estimate that current rebalancing practices cost investors about $16 billion annually.
+The Abstract cards that follow give the size of the effect and what it costs.
 ===
+id: 01-07
 title: What the paper does not ask
 where: Section 6
 page: 45
 tags: question, limitation
+note: 60/40 means 60% in stocks (equities) and 40% in bonds.
 
 The analysis does not address whether commonly used portfolio rules, such as a 60/40 equity-bond allocation, are optimal.
 The authors take prevailing rebalancing policies as given and study their implications when implemented at scale.

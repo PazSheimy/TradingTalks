@@ -1,133 +1,142 @@
 section: Methods
 ===
+id: 04-01
 title: The paper's definition of rebalancing
 where: Section 1.1
 page: 6
+note: Winners are assets that have recently risen in value; losers are those that have fallen.
 
 The authors define rebalancing as the activity of selling recent winners and buying recent losers to restore portfolio weights to their target allocations.
 A 60/40 equity-bond portfolio is a commonly employed target asset allocation.
 Gabaix and Koijen (2021) document that, on average, pension funds hold 60% in equities.
 ===
+id: 04-02
 title: Where targets come from
 where: Section 1.1
 page: 6
+note: A glide path is the planned schedule by which a target date fund shifts from stocks to bonds as the retirement date gets closer.
 
 Target allocations can be derived from theoretical considerations, such as TDF glide paths.
 Or they can be decided by investment committees based on multiple inputs, as with public pension funds.
 Most institutional investors are expected, as stipulated by their investment policies, to maintain their asset weights within certain ranges.
 ===
+id: 04-03
 title: Who the rebalancers are
 where: Section 1.1, footnote 4
 page: 6-7
-note: DB = defined benefit pension plan. DC = defined contribution plan. IRA = individual retirement account. The paper spells out all three.
+note: An endowment is a fund that invests money for an institution such as a university. A sovereign wealth fund is a state-owned investment fund.
 
 Rebalancers include public and private pension funds, endowments, sovereign wealth funds, asset managers, and wealth managers.
-As of year-end 2022, U.S. DB plans, DC plans, and IRAs held $37.8 trillion, according to the Federal Reserve's Financial Accounts.
 Norges Bank Investment Management targets approximately a 70/30 equity-bond portfolio and alone held slightly more than 1% of the U.S. stock market at the end of 2023.
 ===
+id: 04-04
 title: Figure 1: pension funds stay close to target
 where: Section 1.1, Figure 1
 page: 7
 image: fig1.png
-caption: Figure 1: U.S. Defined Benefit Pension Funds' Asset Allocation Over Time. Average relative allocations by fiscal year across U.S. defined benefit pension funds, produced by the Center for Retirement Research at Boston College and available at Public Plans Data. Relative allocations are computed by normalizing portfolio weights for the sum of equity and fixed income allocations. Annual observations, 2003 to 2022.
+caption: Figure 1: U.S. Defined Benefit Pension Funds' Asset Allocation Over Time. Average relative allocations by fiscal year across U.S. defined benefit pension funds, produced by the Center for Retirement Research at Boston College and available at Public Plans Data. Relative allocations are computed by normalizing portfolio weights for the sum of equity and fixed income allocations. Equity allocations include investments in domestic and international public equity markets. Fixed income includes cash allocations in addition to bonds. Annual observations, 2003 to 2022.
+note: Fixed income means bonds and similar investments that pay set interest. Normalizing here means rescaling the two shares so that together they add up to 100%.
 
 Over the last two decades, the relative allocations to public equity and fixed income have closely tracked their stated targets.
 The authors say this resembles the classic 60/40 portfolio and suggests that public pension funds must regularly engage in rebalancing.
 As of the end of fiscal year 2022, public equity and fixed income together amounted to about 64% of total portfolio weights; the chart shows their shares relative to each other.
 ===
+id: 04-05
 title: Pension funds vs. mutual funds
 type: compare
 where: Section 1.1
 page: 7
 a: Pension funds | Typically face greater outflows than inflows. They tend to rebalance at month-end to raise capital for benefit payments (e.g., Etula et al., 2020).
 b: Mutual funds | Experience continuous inflows and outflows. They may rebalance daily, for example by deploying inflows into underweight assets.
+note: Outflows are money leaving a fund, for example pension payments. Inflows are money coming in.
 
 Rebalancing frequency varies across investor types and often reflects cash flow management.
 ===
+id: 04-06
 title: Benchmarks shape the schedule
 where: Section 1.1
 page: 8
-note: A benchmark is the reference portfolio a manager is measured against. Tracking error is how far the manager's returns stray from it.
+note: A benchmark is the reference portfolio a manager is measured against. Tracking error is how far the manager's returns stray from it. Derivatives are contracts whose value follows another asset; futures and swaps are two kinds.
 
 Managers seeking to minimize tracking error often align with their benchmark's schedule.
 Vanguard's TDF benchmarks used to rebalance daily, the S&P 500 Target Date Index series monthly, and the Morningstar Target Risk Series quarterly.
 Rebalancing is often implemented through derivatives such as futures and swaps.
 ===
+id: 04-07
 title: Case study: Seattle
 where: Section 1.1
 page: 8
+note: An overlay manager is an outside firm that adjusts a fund's overall mix using futures, largely without trading the fund's underlying stocks and bonds. That is what "synthetically" means here.
 
 A Seattle City Employees' Retirement System memo (September 2020) reports that most rebalancing is conducted "synthetically" by an overlay manager.
 The manager uses futures tied to major equity benchmarks (e.g., S&P 500, MSCI EAFE) and U.S. Treasuries.
 The overlay manager noted that most clients rebalance at month-end, or within a few days of month-end.
 ===
+id: 04-08
 title: Case study: Sacramento and others
 where: Section 1.1
 page: 8
+note: Tolerance bands are the allowed range around a target weight.
 
 A Sacramento County Employees' Retirement System memo (February 2024) describes a hybrid approach: rebalancing occurs quarterly at quarter-end unless tolerance bands are breached mid-quarter.
 A February 2018 San Francisco Employees' Retirement System memo highlights the role of tolerance bands, cash flows, and tracking error in overlay program design.
 A 2015 Montgomery County Public Schools memo documents a month-end overlay-based rebalancing policy.
 ===
+id: 04-09
 title: Survey: every fund surveyed uses a rule
 where: Section 1.1
 page: 8-9
-note: AUM = assets under management.
+note: AUM = assets under management: the total value of the money a fund or group of funds invests on behalf of others.
 
 NASRA, the National Association of State Retirement Administrators, has over 50 members representing $3.5 trillion in AUM.
 In its survey, all public pension funds use a predetermined schedule, a threshold-based approach triggered when an allocation range is breached, or a combination of the two.
 Both Vanguard and Norges Bank adopt a threshold-based rebalancing approach.
 ===
-title: Threshold vs. Calendar, in detail
-type: compare
-where: Section 1.2
-page: 9
-a: Threshold | Lets weights drift within tolerance bands around target. When a weight deviates by more than a preset threshold (for example, two percentage points) the portfolio is rebalanced. State-dependent. Captures faster, intra-month rebalancing.
-b: Calendar | Follows a deterministic schedule, typically monthly or quarterly. Time-dependent. The timing is predetermined but the magnitude of the trades remains unknown. Captures slower, month-end rebalancing.
-
-The two approaches are not mutually exclusive, and portfolio managers may combine them in practice.
-===
+id: 04-11
 title: How the simulation works
-where: Section 1.2
+where: Section 1.2 (the rules are restated in Internet Appendix B)
 page: 9
+note: In plain words: the authors run a pretend 60/40 portfolio through history, day by day, once under each rule, to see when and how much it would have had to trade.
 
 The authors simulate the daily dynamics of 60/40 equity-bond portfolios under both methods.
-The Threshold method rebalances back to target when weights deviate beyond a set distance.
-The Calendar method rebalances to target on the last business day of each month.
+The Threshold method rebalances back to target when weights deviate beyond a set distance, for example two percentage points.
+The Calendar method rebalances to target on the last business day of each month: the timing is predetermined, but the magnitude of the trades remains unknown.
+The two approaches are not mutually exclusive, and portfolio managers may combine them in practice.
 ===
+id: 04-12
 title: What a "signal" is
 where: Section 1.2
 page: 9-10
+note: Trailing returns are returns over the recent past.
 
 Each signal is the distance of the equity allocation from its target at the end of the previous trading day.
 The equity allocation is a function of trailing equity and bond market returns.
 Positive values indicate overweight positions in equities and equivalent underweight positions in bonds, which would trigger rebalancing.
+So both signals should negatively predict equity market returns and positively predict Treasury market returns.
 ===
+id: 04-13
 title: A worked example
 type: number
 number: 62.26%
 where: Section 1.2, footnote 8
 page: 10
+note: In plain words: when stocks rise and bonds do not, stocks become a bigger share of the portfolio than planned. The signal measures that extra share: the stock share (62.26%) sits about 2.26 percentage points above 60%. The 2.4% is a different measure: the size of the trade needed to get back to 60/40, as a share of the original $100.
 
 Take a 60/40 portfolio worth $100. The equity market rises 10% and bonds are unchanged.
 The portfolio is now $66 + $40 = $106, so equities are 66/106 = 62.26% of it.
 To restore the original allocation, you sell $2.4 of equities and buy $2.4 of bonds, which is 2.4% of the initial $100.
 The main text says that in such a case both signals should increase by approximately 2.26%.
 ===
-title: What the signals should predict
-where: Section 1.2
-page: 10
-
-Both Threshold and Calendar signals should negatively predict equity market returns.
-Both should positively predict Treasury market returns.
-===
+id: 04-15
 title: Two hypotheses to test
 where: Section 1.2
 page: 10
+note: A hypothesis is a prediction stated before looking at the result. Liquidity needs means the need for cash.
 
 First: the relevant range for the Threshold signal should cluster around 2 percentage points, consistent with institutional practices and published guidance by large investors such as Norges and Vanguard.
 Second: the predictability of the Calendar signal should concentrate toward month-end, when pension funds typically face liquidity needs.
 ===
+id: 04-16
 title: Figure 2: the threshold sweet spot
 where: Section 1.2, Figure 2
 page: 11-12
@@ -139,103 +148,128 @@ The Threshold signal is negatively related to the next day's S&P 500 return in e
 Its predictive power peaks around 2 percentage points and declines for threshold values above 2.5%.
 The authors say this aligns with their first hypothesis.
 ===
+id: 04-17
 title: How often each threshold trades
 where: Section 1.2
 page: 12
+note: The threshold is how far the stock share may drift from its 60% target before a trade is triggered. A wider threshold means fewer trades.
 
 With a threshold of 0, the 60/40 portfolio rebalances 252 times per year, which is every business day.
 With a threshold of 1.1%, rebalancing occurs about once per month.
 At 2.5%, it happens about once per quarter.
 The authors say rebalancing less often than once per quarter on average is unlikely for large institutional investors.
 ===
+id: 04-18
 title: Is it just returns repeating themselves?
-where: Section 1.2
+where: Section 1.2; Appendix Figure D.3
 page: 12
+image: figD3.png
+caption: Figure D.3: Threshold Calibrations and Conditional Predictability. t-statistics for the predictive coefficient for different threshold values, estimated separately for predicted rebalancing days and for days outside predicted rebalancing periods. The dashed red line denotes the 1% critical value assuming a single test. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 57)
 note: Serial correlation means today's return is related to recent past returns.
 
 Because Threshold is a function of past returns, one concern is that the predictability simply reflects serial correlation in returns.
 The authors run the regressions separately for predicted rebalancing days and for other days.
 Appendix Figure D.3 shows that predictability is systematically concentrated, up to a threshold of about 2.5%, in periods when funds are more likely to rebalance.
 ===
+id: 04-19
 title: The final Threshold signal is an average
 where: Section 1.2
 page: 12-13
+note: In plain words: instead of picking one threshold, the authors average the signals from many different thresholds, because real investors use different ones. "In absolute terms" means ignoring the minus sign.
 
 From here on, the Threshold signal is the average of Threshold signals computed for threshold values from 0% to 2.5%, in increments of 0.1%.
 Averaging approximates what a heterogeneous group of investors might implement.
 This signal yields a t-statistic for the predictive coefficient exceeding 4 in absolute terms.
 ===
+id: 04-20
 title: A check against hindsight
 where: Section 1.2, footnote 10
 page: 12
 tags: limitation
+note: Calibration means choosing a setting, here the threshold range, by looking at the data.
 
 One might worry that the calibration uses information from the full sample.
 The authors re-estimated the signal using only the first half of the sample and found qualitatively similar results.
 Predictability became insignificant for threshold values above 2.5%.
 ===
+id: 04-21
 title: Figure 3: the month-end effect
 where: Section 1.2, Figure 3
 page: 13-14
 image: fig3.png
 caption: Figure 3: Calendar Signals and End-of-Month Effect. t-statistics for the predictive coefficient on the Calendar signal interacted with a dummy variable equal to 1 during the last N days of the month. The dashed red line denotes the 1% critical value assuming a single test. Daily observations, 1997-09-10 to 2023-03-17.
+note: A dummy variable is a 0-or-1 switch; here it is 1 in the last N days of the month. "Interacted" means the signal is multiplied by that switch, so it only counts on those days.
 
 The Calendar signal is negatively related to future S&P 500 returns in excess of the 10-year Treasury note, concentrated in the final days of the month.
 Calendar predictability peaks in the last four days of the month, consistent with liquidity-driven trading by pension funds.
 The authors say the figure suggests funds try to minimize market impact by avoiding the very last day and spreading trades over several days.
 ===
+id: 04-22
 title: "week4": the last week of the month
 where: Section 1.2
 page: 14
+note: Interaction means multiplying the Calendar signal by a 0-or-1 switch that is 1 only in the last 5 days of the month, so the signal counts only then.
 
 For the rest of the paper, the focus is the interaction between the Calendar signal and the last week of the month.
 This is labeled week4 and corresponds to the last 5 days of the month.
 ===
+id: 04-23
 title: Not the turn-of-the-month anomaly
 where: Section 1.2, footnote 12
 page: 14
+note: An anomaly is a return pattern that standard theory does not explain.
 
 The authors say this effect is distinct from the turn-of-the-month anomaly (e.g., Ariel, 1987; Lakonishok and Smidt, 1988).
 That anomaly is the observation that the U.S. stock index performs significantly better from the last trading day of the month through the first days of the following month.
 ===
+id: 04-24
 title: What the two signals look like
 where: Section 1.3; Appendix Figure C.1
 page: 14
 image: figC1.png
 caption: Figure C.1: Rebalancing Signals. The two rebalancing measures constructed as described in Section 1.2. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 54)
+note: Absolute deviation means the size of the gap from target, ignoring whether it is above or below. Market turmoil means periods of sharp price moves.
 
 Both series display high-frequency movements around periods of market turmoil.
 The Calendar signal shows the greatest absolute deviations, due to intra-month market volatility combined with an end-of-month rebalancing approach.
 ===
+id: 04-25
 title: How the two signals differ
-type: compare
 where: Section 1.3
 page: 14
-a: Threshold | Median rebalancing frequency of about 16 times per year. Should be more closely related to short-term than long-term trailing excess returns.
-b: Calendar | 12 times per year. Shows the greatest absolute deviations.
+note: The median is the middle value. A correlation of about 60% means the two signals often, but not always, move together.
 
+The Threshold signal has a median rebalancing frequency of about 16 times per year, against 12 times per year for Calendar.
+Threshold should therefore be more closely related to short-term than long-term trailing excess returns.
 The two signals are positively correlated, with a correlation coefficient of approximately 60%.
 ===
+id: 04-26
 title: Why both signals average above zero
 where: Section 1.3
 page: 14
+note: In plain words: stocks earned more than bonds on average in this period, so the stock share kept drifting above target, and rebalancers were more often sellers of stocks.
 
 The average values of both signals are positive.
 This reflects that S&P 500 returns in excess of the 10-year Treasury note average about 3% per year in the sample.
 As a result, rebalancers tend to sell equities and buy bonds more often.
 ===
+id: 04-27
 title: The 0.24 rule of thumb
 where: Section 1.3, footnote 13; Appendix Table D.1
 page: 14-15
+image: tableD1.png
+caption: Table D.1: Explaining Rebalancing Signals with Trailing Returns. Estimates from regressing Threshold and Calendar on the trailing returns of S&P 500 futures in excess of the trailing returns of 10-year Treasury note futures. Values in parentheses are heteroskedasticity- and autocorrelation-robust standard errors. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 60)
+note: To regress one thing on another is to estimate statistically how the first moves with the second. Hump-shaped means it rises and then falls.
 
 When each signal is regressed on trailing excess returns, the coefficients sum to close to 0.24.
 This reflects the 60/40 choice, since 60% x 40% = 0.24.
 The Threshold signal is most sensitive to short-horizon trailing returns. The Calendar signal has a hump-shaped relationship.
-So Threshold resembles a more frequent rebalancer and Calendar a less frequent one.
 ===
+id: 04-28
 title: Does 60/40 matter?
 where: Section 1.3, footnote 13
 page: 15
+note: "Qualitatively" means the direction and overall pattern of the results stay the same, even if the exact numbers change.
 
 From a predictive standpoint, the authors say simulating 60/40 rather than other allocations, such as 50/50 or 70/30, does not affect the results qualitatively.
 From an economic perspective, an equal-allocation portfolio implies the largest potential portfolio deviations and, therefore, the highest rebalancing pressures.

@@ -1,11 +1,18 @@
 section: Who trades
 ===
-title: From prices to actual trades
-where: Section 2.2
-page: 25
+id: 06-04
+title: Four datasets, one figure
+where: Section 2.2, Figure 5
+page: 25-26
+image: fig5.png
+caption: Figure 5: Rebalancing Signals and Trading Positions. The correlation between various institutional investors' trades and (lagged) rebalancing signals.
+note: Lagged means taken from an earlier date, so the signal comes before the trades it is compared with.
 
 The authors use four datasets to directly examine how their rebalancing signals relate to investors' trades.
+Figure 5 shows the four groups: CFTC hedgers and speculators (2006-2023), CFTC asset managers and leveraged funds (2009-2011), ANcerno (1999-2011), and ICI (2007-2023).
+The next cards go through each group.
 ===
+id: 06-02
 title: Dataset 1: CFTC futures positions
 where: Section 2.2
 page: 25
@@ -15,6 +22,7 @@ The Commodity Futures Trading Commission (CFTC) requires all large traders to id
 Following earlier literature, the authors call commercial traders hedgers and non-commercial traders speculators.
 They argue that hedgers primarily act as rebalancers: they buy underweight assets and sell overweight assets.
 ===
+id: 06-03
 title: How net trading is measured
 where: Section 2.2
 page: 25-26
@@ -24,93 +32,95 @@ The authors use CFTC data on S&P 500 and 10-year Treasury futures, starting in A
 Net trading is the cross-asset net position change from one week to the next, scaled by open interest.
 It is calculated separately for hedgers and speculators.
 ===
-title: Figure 5: who is on which side
-where: Section 2.2, Figure 5
-page: 26
-image: fig5.png
-caption: Figure 5: Rebalancing Signals and Trading Positions. The correlation between various institutional investors' trades and (lagged) rebalancing signals.
-
-The figure has four groups: CFTC hedgers and speculators (2006-2023), CFTC asset managers and leveraged funds (2009-2011), ANcerno (1999-2011), and ICI (2007-2023).
-The next cards go through each group.
-===
+id: 06-05
 title: Hedgers vs. speculators
 type: compare
 where: Section 2.2
 page: 26
 a: Hedgers | Future hedger positions are negatively related to both signals. When equities are overweight (underweight) relative to bonds, hedgers sell (buy) equities.
 b: Speculators | Display a positive relation to both signals. They take the opposite side.
+note: In plain words: hedgers trade the way a rebalancer would, and speculators trade the other way.
 
 The authors say this is consistent with their interpretation.
 ===
+id: 06-06
 title: Dataset 2: Large Trader Net Position Changes
 where: Section 2.2
 page: 26
+note: A net position change is buying minus selling over the period.
 
 This one-time report was published by the CFTC on June 30, 2011.
 It covers January 2009 to May 2011 and gives daily average aggregate net position changes for large traders across 35 futures markets.
 According to the CFTC, the dataset captures at least 80% of open interest in futures markets.
 ===
+id: 06-07
 title: Asset managers vs. leveraged funds
 type: compare
 where: Section 2.2
 page: 26-27
 a: Asset managers | Include pension funds, endowments, insurance companies, mutual funds, and portfolio/investment managers whose clients are primarily institutional. On average they sell equities and buy bonds when equities are overweight.
 b: Leveraged funds | Typically comprise hedge funds and other money managers such as commodity trading advisors. They tend to take the opposite side of these trades.
+note: A commodity trading advisor is a type of manager that trades futures. Taking the opposite side means buying what the others sell, and selling what they buy.
 
 The comparison uses weekly net trading and lagged Threshold and Calendar signals.
 ===
+id: 06-08
 title: What weekly data cannot show
 where: Section 2.2
 page: 27
 tags: limitation
+note: A liquidity provider is someone willing to take the other side of a trade. To unwind is to close a position.
 
 The CFTC data are available only at weekly frequency, so they aggregate substantial within-week dynamics.
 Hedge funds that trade in the same direction as pensions for a few days and then unwind would appear as providing liquidity over the full week.
 So the authors say the evidence should not be interpreted as ruling out front-running or other short-horizon strategies.
-They say some hedge funds act as liquidity providers to pensions, while others may be aligned with them at higher frequencies that their data cannot detect.
+They say the results remain broadly consistent with viewing the two signals as capturing rebalancing activity, where some hedge funds act as liquidity providers to pensions, while others may be aligned with them at higher frequencies that their data cannot detect.
 ===
+id: 06-09
 title: Dataset 3: ANcerno
 where: Section 2.2
 page: 27
+note: CRSP is a standard research database of U.S. stock prices and trading. Constituents are the stocks that make up an index.
 
 ANcerno (formerly Abel Noser) reports daily, trade-level equity transactions for hundreds of institutional investors.
 As documented by Puckett and Yan (2011), the sample includes institutions such as CalPERS and the YMCA Retirement Fund and accounts for about 8% of daily CRSP trading volume.
 The authors use January 1999 to September 2011, the years in which pension plan sponsors can be identified, and only trades in S&P 500 constituents.
 ===
+id: 06-10
 title: What ANcerno shows
 where: Section 2.2
 page: 27
 tags: limitation
+note: In plain words: a buy ratio above one half means these institutions bought more than they sold.
 
 The authors compute the aggregate buy ratio: the dollar value of buys divided by the sum of buy and sell dollar values.
 Its correlation with the lagged rebalancing signals indicates that pension plans act as rebalancers.
 The size of this correlation is comparable to that for CFTC hedgers.
 The authors call these data limited, but a rare window into high-frequency pension fund trading.
 ===
+id: 06-11
 title: Dataset 4: mutual fund flows
 where: Section 2.2
 page: 27-28
+note: Net flows are money put into funds minus money taken out.
 
 The authors use estimated weekly net equity flows from the ICI's Long-Term Mutual Fund Flows data, defined as U.S. total equity flows minus bond flows.
 These data are available starting in January 2007.
 On average, when equities are overweight relative to bonds, mutual funds sell equities and buy bonds.
 ===
+id: 06-12
 title: A roundtable with pension funds
 type: number
 number: 16 pensions, about $2 trillion
 where: Section 2.3
 page: 28
+note: CIO = chief investment officer, the person in charge of a fund's investment decisions.
 
 The authors shared preliminary results with a group representing a global network of public pensions.
 A roundtable with 16 different pensions was held June 19, 2024.
 It featured CIOs and other senior executives representing approximately $2 trillion in pension assets.
 ===
-title: What the pensions said about their rules
-where: Section 2.3
-page: 28
-
-Based on the information gathered, all pensions had systematic rebalancing procedures, with some variation across Calendar- and Threshold-based approaches.
-===
+id: 06-14
 title: "We know about that."
 where: Section 2.3
 page: 28
@@ -118,24 +128,28 @@ page: 28
 When the authors presented evidence that rebalancing induces predictability, many pensions acknowledged that they were aware of this phenomenon.
 When the authors explained that potential front-runners could exploit such predictability, one pension replied, "We know about that." Others agreed.
 ===
+id: 06-15
 title: One pension on why the policy stays
 where: Section 2.3
 page: 28
+note: An alpha desk is the team inside a fund that tries to earn extra return through active trading. The investment committee is the group that sets the fund's rules.
 
 The authors suggested a more dynamic rebalancing policy might reduce the potential for front-running.
 One pension remarked: "It is easier for us to task our alpha desk with addressing this predictability than to try to convince our investment committee to change our rebalancing policy."
 ===
-title: Roundtable summary
+id: 06-16
+title: What the authors take from the roundtable
 where: Section 2.3
 page: 28-29
+note: "Mechanically" means following a fixed rule, without case-by-case judgment.
 
-All pensions in the roundtable sample rebalance mechanically based on Calendar and Threshold rules.
-They understand these policies induce predictability and believe that traders will front-run their rebalancing.
+The authors summarise: all pensions in the roundtable sample rebalance mechanically based on Calendar and Threshold rules.
 At least some of the funds appear to front-run their own and their peers' rebalancing.
-The funds perceive changing rebalancing policies as very challenging given institutional constraints.
 ===
+id: 06-17
 title: A hedge fund executive described the strategy
 where: Section 2.3, footnote 26
 page: 28
+note: Systematic means rule-based, as opposed to decided case by case.
 
 In a March 2024 episode of the podcast Flirting with Models, an executive at one of the world's largest hedge funds described a front-running rebalancing strategy as an example of a widely used systematic portfolio approach.

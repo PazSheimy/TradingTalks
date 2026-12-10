@@ -46,13 +46,22 @@
   <h3>How to read a card</h3>
   <ul>
     <li>The line at the bottom of each card says where it comes from in the paper, so you can check it.</li>
-    <li>Boxes marked <strong>Plain-language note</strong> explain a term. They were added for this app and are not from the paper.</li>
+    <li>The card text keeps the paper's technical wording. Boxes marked <strong>In plain words</strong> explain it. They were added for this app and are not from the paper.</li>
+    <li>Tap an <strong>underlined term</strong> for its meaning.</li>
     <li>Tap a figure or table to enlarge it.</li>
     <li><strong>Implement</strong> puts a card on your "To implement" list. Find it with the chip of the same name.</li>
     <li><strong>Ask</strong> lets you write your own question about a card. All your questions are under the <strong>My questions</strong> chip, where you can also note what you found.</li>
     <li>Keys: ↓ / ↑ or space to move, S to save, I to implement, Q to ask, L to listen.</li>
   </ul>
   <button class="close" id="infoClose" type="button">Close</button>
+</dialog>
+
+<dialog class="info" id="term" aria-labelledby="termTitle">
+  <h2 id="termTitle"></h2>
+  <p class="qs-help" id="termAs"></p>
+  <p id="termText"></p>
+  <p class="rights">This explanation was added for the app. It is not from the paper.</p>
+  <button class="close" id="termClose" type="button">Close</button>
 </dialog>
 
 <dialog class="info" id="ask" aria-labelledby="askTitle">

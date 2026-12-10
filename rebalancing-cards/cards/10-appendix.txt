@@ -1,13 +1,16 @@
 section: Appendix
 ===
+id: 11-01
 title: Appendix A: the futures data
 where: Internet Appendix A
 page: 52
+note: Futures contracts expire, so to hold a position for years you "roll": switch from the contract about to expire to the next one. The front contract is the one that expires soonest.
 
 The authors build continuous return series for the E-mini S&P 500 futures and the 10-year U.S. Treasury note futures using Bloomberg's nearby contracts.
 Positions roll from the front contract to the second contract at the end of the month preceding the contract's expiry month.
 The series and analyses start September 10, 1997, when the first E-mini S&P 500 price data is available.
 ===
+id: 11-02
 title: Holidays and closures
 where: Internet Appendix A
 page: 52
@@ -15,70 +18,108 @@ page: 52
 A holiday was identified whenever both front contracts were reported as N/A in Bloomberg.
 The authors also explicitly marked September 12-14, 2001, as exchange closures.
 ===
+id: 11-03
 title: Other data from Bloomberg
 where: Internet Appendix A
 page: 52
+note: A total return index includes dividends or interest, not only price changes.
 
 Daily index data for the S&P 500 Total Return Index, the Bloomberg U.S. Aggregate Bond Total Return Index, and international equities (MSCI ACWI ex USA Net Total Return Index, in USD).
 Implied volatility measures for the equity market (VIX Index) and the Treasury bond market (MOVE Index).
 ===
-title: Appendix B: the signal rules in words
-where: Internet Appendix B
-page: 52-53
-
-The portfolio starts with 60% in S&P 500 futures and 40% in 10-year U.S. Treasury note futures.
-Weights are allowed to drift until the portfolio is rebalanced and brought back to target.
-Threshold: rebalance when weights exceed their targets by more than the chosen threshold. Calendar: rebalance on the last business day of every month.
-Each signal is the equity weight minus 60%.
-===
+id: 11-05
 title: Appendix C: signal statistics
 where: Internet Appendix C, Table C.1
 page: 54
 image: tableC1.png
 caption: Table C.1: Rebalancing Signals: Summary Statistics. Mean and standard deviation (SD) are annualized. Daily observations, 1997-09-10 to 2023-03-17.
-note: AR1 measures how similar a series is to its own value one day earlier. Closer to 1 means more persistent.
+note: SD = standard deviation, a measure of how much a number usually varies. Annualized means expressed per year. AR1 measures how similar a series is to its own value one day earlier; closer to 1 means more persistent.
 
 The table reports a mean of 0.49 and SD of 0.08 for the Threshold signal, and a mean of 0.18 and SD of 0.16 for the Calendar signal.
 AR1 is 0.61 for Threshold and 0.91 for Calendar.
 ===
+id: 11-06
 title: Appendix C: how the predictors correlate
 where: Internet Appendix C, Table C.2
 page: 55
 image: tableC2.png
 caption: Table C.2: Correlation Matrix for Different Predictors. The correlation matrix for the signals used in the main predictive regressions. Daily observations, 1997-09-10 to 2023-03-17.
+note: A correlation matrix is a table showing how closely each pair of variables moves together. A negative correlation means they tend to move in opposite directions.
 
 The correlation between the Threshold and Calendar signals is 0.605.
 Each signal's correlation with Momentum is 0.676.
 Both signals are negatively correlated with the VIX: -0.353 for Threshold and -0.408 for Calendar.
 ===
-title: Appendix D: sturdier error bars
-where: Internet Appendix D, Figures D.1-D.2; main text footnote 9
+id: 11-07
+title: Figure D.1: Figure 2 with HAC standard errors
+where: Internet Appendix D, Figure D.1 (p. 56); main text footnote 9 (p. 11)
+page: 56, 11
+image: figD1.png
+caption: Figure D.1: Threshold Calibrations and Predictability. This figure replicates Figure 2 using heteroskedasticity-and-autocorrelation-consistent standard errors. The dashed red line denotes the 1% critical value assuming a single test. Daily observations, 1997-09-10 to 2023-03-17.
+note: Heteroskedasticity-and-autocorrelation-consistent (HAC) standard errors are error estimates that stay valid when the amount of noise changes over time and when nearby days are related.
+
+Figure D.1 replicates Figure 2 using heteroskedasticity-and-autocorrelation-consistent standard errors.
+Footnote 9 in the main text says this yields a virtually identical result.
+===
+id: 11-13
+title: Figure D.2: Figure 3 with HAC standard errors
+where: Internet Appendix D, Figure D.2
 page: 56
+image: figD2.png
+caption: Figure D.2: Calendar Signals and End-of-Month Effect. This figure replicates Figure 3 using heteroskedasticity-and-autocorrelation-consistent standard errors. The dashed red line denotes the 1% critical value assuming a single test. Daily observations, 1997-09-10 to 2023-03-17.
+note: Heteroskedasticity-and-autocorrelation-consistent (HAC) standard errors are error estimates that stay valid when the amount of noise changes over time and when nearby days are related.
 
-Figures D.1 and D.2 replicate Figures 2 and 3 using heteroskedasticity-and-autocorrelation-consistent standard errors.
-Footnote 9 in the main text says this yields a virtually identical result for Figure 2 (see Figure D.1).
+Figure D.2 replicates Figure 3 using heteroskedasticity-and-autocorrelation-consistent standard errors.
 ===
-title: Figure D.3: rebalancing days vs. other days
-where: Internet Appendix D, Figure D.3; main text Section 1.2
-page: 57
-image: figD3.png
-caption: Figure D.3: Threshold Calibrations and Conditional Predictability. t-statistics for the predictive coefficient for different threshold values, estimated separately for predicted rebalancing days and for days outside predicted rebalancing periods. The dashed red line denotes the 1% critical value assuming a single test. Daily observations, 1997-09-10 to 2023-03-17.
-
-This is the figure behind the main text's claim that predictability is systematically concentrated, up to a threshold of about 2.5%, in periods when funds are more likely to rebalance.
-===
+id: 11-09
 title: Figure D.4: non-overlapping returns
 where: Internet Appendix D, Figure D.4
 page: 58
+image: figD4.png
+caption: Figure D.4: Rebalancing and Horizon of Cross-Asset Return Predictability: Non-Overlapping Returns. Coefficient estimates and 95% heteroskedasticity-consistent confidence intervals for threshold and calendar signals. Non-overlapping returns n days ahead, with n = 1 to 15. Daily observations, 1997-09-10 to 2023-03-17.
+note: Non-overlapping means each return covers its own separate days, so no day is counted twice.
 
-Figure D.4 shows coefficient estimates and 95% confidence intervals for the threshold and calendar signals when predicting non-overlapping returns 1 to 15 days ahead.
-It is the robustness check for Figure 4 in the main text.
+Figure D.4 shows coefficient estimates and 95% confidence intervals for the Threshold signal and the Calendar*week4 signal when predicting non-overlapping returns 1 to 15 days ahead.
+Next to Figure 4, the main text (p. 21) points to an appendix figure with results for non-overlapping returns; this appears to be Figure D.4.
 ===
-title: More robustness tables
-where: Internet Appendix D, Tables D.2-D.6
-page: 61-65
+id: 11-10
+title: Table D.2: the main regression with a HAC covariance matrix
+where: Internet Appendix D, Table D.2
+page: 61
+image: tableD2.png
+caption: Table D.2: Cross-Asset Predictive Regressions Using HAC Covariance Matrix. Estimates for the multivariate predictive regression. Ret is the difference between S&P 500 and 10-y Treasury note futures returns. Daily observations, 1997-09-10 to 2023-03-17.
+note: A covariance matrix is the set of numbers used to work out how uncertain the estimates are.
 
-D.2: the main regression using a heteroskedasticity-and-autocorrelation-consistent covariance matrix.
-D.3: momentum split into fast, medium, and slow.
-D.4: index returns instead of futures.
-D.5: control variables expressed in changes.
-D.6: Threshold signals averaged over 0%-2% or over 0.1%-2.5%. The main text says these lead to comparable results.
+Table D.2 reports the multivariate predictive regression using a heteroskedasticity-and-autocorrelation-consistent (HAC) covariance matrix.
+===
+id: 11-11
+title: Table D.5: control variables in changes
+where: Internet Appendix D, Table D.5; main text footnote 16 (p. 18)
+page: 64, 18
+image: tableD5.png
+caption: Table D.5: Cross-Asset Predictive Regressions Using Changes. Estimates for the multivariate predictive regression. All control variables are expressed in changes. Daily observations, 1997-09-10 to 2023-03-17.
+note: "In changes" means using the change in each control variable from one day to the next, instead of its level.
+
+Table D.5 reports the regression with all control variables expressed in changes.
+The main text's footnote 16 says this leads to similar results.
+===
+id: 11-12
+title: Table D.6: other Threshold ranges
+where: Internet Appendix D, Table D.6; main text footnotes 10 (p. 12) and 16 (p. 18)
+page: 65, 12, 18
+image: tableD6.png
+caption: Table D.6: Cross-Asset Predictive Regressions Using Different Threshold Signals. Estimates for the multivariate predictive regression. Threshold 0-2% averages Threshold signals computed over thresholds from 0% to 2%, while Threshold 0.1-2.5% averages Threshold signals computed over thresholds from 0.1% to 2.5%. Daily observations, 1997-09-10 to 2023-03-17.
+
+Table D.6 uses Threshold signals averaged over 0%-2% or over 0.1%-2.5%.
+Footnote 16 of the main text (p. 18) says these lead to comparable results.
+===
+id: 11-14
+title: Table D.13: the coefficient estimates for all regressors
+where: Internet Appendix D, Table D.13; Table 3 caption (p. 32)
+page: 72-73, 32
+image: tableD13.png
+caption: Table D.13: Dissecting Cross-Asset Return Predictability. Estimates for the multivariate predictive regression. Ret is the S&P 500 futures excess returns in Panel A; Panel B reports results for 10-year Treasury note futures excess returns. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17. Shown here: Panel A.
+note: Regressors are the variables used in a regression to explain the outcome.
+
+The caption of Table 3 says Appendix Table D.13 reports the coefficient estimates for all regressors.
+Panel A is for S&P 500 futures excess returns and Panel B for 10-year Treasury note futures excess returns.

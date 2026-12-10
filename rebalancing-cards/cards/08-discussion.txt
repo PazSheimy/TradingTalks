@@ -1,21 +1,25 @@
 section: Discussion
 ===
-title: Implication 1: fixed rules move prices
+id: 09-01
+title: Implication 1: fixed rules can move prices
 where: Section 5
 page: 41
+note: Deterministic means fixed in advance, with nothing left to chance.
 
 Given the economic significance of rebalancing costs, the authors say institutional investors should consider reassessing their rebalancing policies.
 The use of deterministic or systematic policies can lead to price impact.
 Much of the institutional industry relies on Calendar or Threshold policies, which increases the likelihood that these investors trade in the same direction at the same time and induces a mechanical predictability in returns that encourages front-running.
-The authors say these pressures will likely intensify as TDFs and other balanced funds come into broader use.
 ===
+id: 09-02
 title: Implication 2: benchmark design
 where: Section 5
 page: 41
+note: Tracking risk is the risk of straying from the benchmark.
 
 Changing the design of benchmarks, such as end-of-month rebalancing, could have a major effect on rebalancing strategies.
 Portfolio managers that tend to minimize tracking risk would immediately evolve their strategies to adjust to new benchmarks.
 ===
+id: 09-03
 title: Implication 3: watch for front-runners
 where: Section 5
 page: 41
@@ -23,50 +27,61 @@ page: 41
 Institutional investors should be wary of hedge funds and other investors that may anticipate their actions and attempt to profit from them.
 The authors' own conversations with market participants have confirmed that hedge funds do deploy front-running strategies.
 ===
+id: 09-04
 title: Implication 4: a hidden cost
 where: Section 5
 page: 41
+note: Explicit fees are the charges a fund lists. A drag on performance is something that steadily lowers returns.
 
 Because rebalancing costs are borne by balanced funds, they remain hidden from individual investors who tend to focus on a fund's explicit fees.
 The authors say these costs represent a clear drag on performance, one that can be mitigated.
 ===
+id: 09-05
 title: Can the costs be reduced?
 where: Section 5
 page: 42
+note: Pre-scheduled means fixed in advance. Trade execution is the carrying out of a trade.
 
 All else being equal, the authors say one could envision a cost-mitigating strategy that avoids pre-scheduled rebalancing.
 One example is introducing a random component to trade execution (e.g., Huddart, Hughes, and Levine, 2001).
-Their random rebalancing test generates negligible price effects, indicating that a significant share of rebalancing costs arises from concentrated trading on predictable dates.
+They say their random rebalancing test indicates that a significant share of rebalancing costs arises from concentrated trading on predictable dates.
 ===
+id: 09-06
 title: Catch 1: tracking error
 type: number
 number: about 35 bps
 where: Section 5
 page: 42
 tags: limitation
+note: Tracking error is how far a portfolio's returns stray from its benchmark.
 
 Random rebalancing induces an average tracking error of approximately 35 bps.
 For a standard 60/40 portfolio with an annualized volatility of 12% in the sample, this corresponds to about 3% of total portfolio volatility.
 Investors under tight benchmark-tracking mandates may find even modest deviations costly. Norges publicly reports a tracking error limit of 1.25%.
 ===
+id: 09-07
 title: Catch 2: bills to pay
 where: Section 5
 page: 42
 tags: limitation
+note: Liabilities are payments the fund owes. An opportunity cost is what you give up by choosing one option over another.
 
 Institutions with predictable end-of-month cash outflows may need to liquidate assets to meet liabilities.
 If a random rebalance occurs early in the month, such investors forgo the return on the rebalanced portfolio relative to cash over the remainder of the month.
 The authors call this an additional opportunity cost.
 ===
+id: 09-08
 title: Catch 3: everyone else reacts
 where: Section 5
 page: 42-43
 tags: limitation
+note: "Opportunistically" means choosing the moment freely. Market impact is the price move caused by one's own trade.
 
 The authors call rebalancing ultimately a coordination exercise: the actions of individual rebalancers can influence those of others.
 Optimal policies are therefore likely to depend on investor size.
 Smaller investors may rebalance more opportunistically, whereas larger investors must consider the market impact of their own trades.
 ===
+id: 09-09
 title: Another option: trade ahead yourself
 where: Section 5
 page: 43
@@ -75,24 +90,28 @@ Investors may attempt to mitigate rebalancing costs through more active portfoli
 Blume and Edelen (2004) show that index funds can substantially enhance their performance by trading in advance of index additions and deletions.
 In a similar spirit, the authors say balanced funds could potentially profit by anticipating trades driven by rebalancing pressures.
 ===
+id: 09-10
 title: What do investors gain from rebalancing?
 where: Section 5
 page: 43
+note: In plain words: without rebalancing, the stock share of a portfolio drifts upward over time, so the portfolio ends up less spread out than planned.
 
 In the absence of rebalancing, portfolio weights mechanically drift toward equities.
 For example, a 60/40 portfolio would evolve to roughly 80/20 over a decade, resulting in a less diversified allocation.
 One may therefore argue, the authors say, that rebalancing preserves a degree of diversification consistent with investors' risk preferences.
 ===
+id: 09-11
 title: The benefit in numbers
 type: compare
 where: Section 5, footnote 36
 page: 43
-note: "Utility" here is a score that rewards average return and penalizes risk.
+note: "Utility" here is a score that rewards average return and penalizes risk. Risk aversion is a number for how much an investor dislikes risk. Buy-and-hold means never rebalancing.
 a: Threshold rebalancing | For a risk aversion of 3, utility gains of approximately 18 bps relative to buy-and-hold. Simulated with a 2.5% threshold.
 b: Calendar rebalancing | For a risk aversion of 3, utility gains of about 10 bps relative to buy-and-hold. Simulated with month-end rebalancing.
 
 Both are compared with a portfolio that starts at 60% equity and never rebalances, using the same data and sample period (1997-2023) as the main analysis.
 ===
+id: 09-12
 title: What the paper does not answer
 where: Section 5
 page: 43
@@ -101,4 +120,3 @@ tags: limitation
 The authors write that it is far from obvious that a continuously rebalanced 60/40 portfolio is optimal for investors or for pensioners.
 Determining the optimal portfolio choice lies "well beyond the scope of this paper".
 They add that it is not clear that a fixed weight target portfolio is itself optimal.
-The analysis takes the target weights as given.

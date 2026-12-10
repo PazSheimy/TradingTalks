@@ -221,3 +221,12 @@ textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; 
 .q-del { color: var(--muted); }
 #askList ul { margin: 0 0 12px; padding-left: 18px; line-height: 1.45; font-size: .95rem; }
 #ask { width: min(560px, 92vw); }
+
+/* ---------- glossary terms ---------- */
+.term {
+  font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; text-align: inherit;
+  text-decoration: underline dotted; text-decoration-color: var(--c, var(--accent)); text-underline-offset: 3px;
+  text-decoration-thickness: 2px; display: inline; -webkit-user-select: text; user-select: text;
+}
+#term { width: min(480px, 92vw); }
+#termText { font-size: 1.05rem; line-height: 1.5; }

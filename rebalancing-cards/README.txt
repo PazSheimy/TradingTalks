@@ -15,6 +15,8 @@ EDIT THE CARDS
   The cards are plain text files in  cards/  (one file per section).
   The format is explained at the top of  build.py.
   After editing, run:    python build.py
+  cards/_glossary.txt holds the tap-for-meaning explanations of terms.
+  Give every new card its own  id:  line and never reuse an id.
   It checks the files and rewrites  site/.
 
 FOLDERS
@@ -23,8 +25,8 @@ FOLDERS
   app/          the page design and behaviour (index.html, style.css, app.js)
   site/         the finished site (made by build.py; do not edit by hand)
   paper-text/   the paper's text, for searching (kept on this computer, not pushed)
-  tools/        extract_figures.py, used once to cut out the figures
-                (needs: pip install pymupdf)
+  tools/        extract_figures.py and extract_appendix.py, which cut the figures
+                and tables out of the PDF (needs: pip install pymupdf)
 
 PAGE NUMBERS
   "p. 18" is the number printed on the paper's page.

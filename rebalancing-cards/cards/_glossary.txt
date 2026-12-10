@@ -1,0 +1,205 @@
+# Glossary: tap-for-meaning explanations of technical terms. Added for the app, NOT from the paper.
+# One entry per line:   term; other form; other form = explanation
+# Terms written with a capital letter (TDF, Threshold, S&P 500) only match that exact spelling.
+# Terms in lower case match any capitalisation, and also with -s or -es added.
+# In each card, the first place a term appears is underlined; tapping it shows the explanation.
+
+# --- the basics
+rebalancing; rebalance; rebalanced; rebalancer = Trading to bring a portfolio back to its planned mix of assets. A rebalancer is an investor who does this.
+portfolio = The set of investments that an investor holds.
+portfolio weight; weight = The share of the portfolio held in one asset, for example 60% in stocks.
+target allocation; allocation target; target asset allocation; target weight; target portfolio weight = The planned share of each asset in a portfolio.
+60/40 = A portfolio with 60% in stocks and 40% in bonds.
+overweight = Holding more of an asset than the planned share.
+underweight = Holding less of an asset than the planned share.
+equity; equities = Stocks: shares of ownership in companies.
+bond = A loan to a government or a company that pays interest. Bonds usually move less in price than stocks.
+fixed income; fixed-income = Bonds and similar investments that pay set interest.
+Treasury note; Treasury; Treasuries = Bonds issued by the U.S. government. The 10-year Treasury note is repaid after ten years.
+Treasury bill = Very short-term U.S. government debt, often treated as the same as cash.
+S&P 500 = An index of about 500 large U.S. companies' stocks.
+index; indices = A single number calculated from many pieces of data to summarise something. Most often an average of many prices that stands for a market, for example the S&P 500.
+index fund = A fund that simply holds what is in an index, without trying to beat it.
+futures; futures contract = An agreement to buy or sell something at a set price on a later date. Investors use futures to change how much they hold in stocks or bonds quickly and cheaply.
+derivative; swap = Derivatives are contracts whose value follows another asset. Futures and swaps are two kinds. A swap is an agreement to exchange one stream of payments or returns for another.
+index options; option-implied = An option is a contract that gives the right to buy or sell something at a set price. Option prices show how much movement the market expects.
+bps; basis point = One basis point (bp) is one hundredth of one percent. So 17 bps = 0.17%, which is $17 on $10,000.
+percentage point = The plain difference between two percentages. Going from 60% to 62% is a rise of 2 percentage points.
+dividend = Cash that a company pays to its shareholders.
+total return = A return that includes dividends or interest, not only the change in price.
+
+# --- who invests
+institutional investor; institutional; institution = Large organisations that invest, such as pension funds, insurers and endowments, as opposed to individual people.
+pension fund; pension = A fund that invests money set aside to pay people's retirement income. In this paper "a pension" is short for a pension fund or plan.
+mutual fund = A fund that pools money from many investors, who can put money in or take it out daily.
+sovereign wealth fund = A state-owned investment fund.
+endowment = A fund that invests money for an institution such as a university.
+asset manager = A firm that invests money on behalf of clients.
+hedge fund = An investment fund for large investors that uses active strategies, often with borrowed money, in search of profit.
+leveraged funds = A CFTC category: hedge funds and similar money managers.
+leveraged = Using borrowed money or derivatives to take positions larger than one's own capital.
+TDF; target date fund = A fund built around a planned retirement date. It shifts gradually from stocks to bonds as that date gets closer, and rebalances along the way.
+balanced fund = A fund that holds a set mix of stocks and bonds.
+DB; defined benefit = A pension that promises a set payment in retirement, so the fund carries the investment risk.
+DC; defined contribution = A retirement plan where the saver pays into an account and gets whatever it grows to.
+IRA = Individual retirement account: a personal retirement savings account in the U.S.
+AUM = Assets under management: the total value of the money a fund invests on behalf of others.
+CIO = Chief investment officer: the person in charge of a fund's investment decisions.
+investment committee = The group that sets a fund's investment rules.
+alpha desk = The team inside a fund that tries to earn extra return through active trading.
+overlay manager; overlay = An overlay adjusts a fund's overall mix using futures, largely without trading the underlying stocks and bonds. An overlay manager is the outside firm that does this.
+hedger = A trader who uses futures to reduce a risk they already have. In this paper, the CFTC's "commercial" traders.
+speculator = A trader who takes on risk in search of profit. In this paper, the CFTC's "non-commercial" traders.
+liquidity provider = Someone willing to take the other side of a trade.
+CFTC; Commodity Futures Trading Commission = The U.S. regulator of futures markets. It publishes data on who holds futures.
+ICI; Investment Company Institute = The U.S. fund industry association. It publishes data on money moving in and out of mutual funds.
+ANcerno = A data provider with trade-by-trade records of institutional investors' stock trades.
+CRSP = Center for Research in Security Prices: a standard research database of U.S. stock prices and trading.
+
+# --- rules and practice
+mandate = The set of rules a fund must follow about what it holds.
+benchmark = The reference portfolio a manager is measured against.
+tracking error; tracking risk = How far a portfolio's returns stray from its benchmark.
+tolerance band = The allowed range around a target weight before a trade is triggered.
+glide path = The planned schedule by which a target date fund shifts from stocks to bonds as the retirement date gets closer.
+threshold = The allowed distance from the target weight before a trade is triggered.
+Threshold = The paper's name for rebalancing when weights drift a set distance from target, and for the signal it builds to track that kind of rebalancing. It can trigger on any day.
+Calendar = The paper's name for rebalancing on a schedule (such as month-end), and for the signal it builds to track that kind of rebalancing.
+week4 = A 0-or-1 switch that is 1 in the last week (5 days) of the month. "Calendar*week4" is the Calendar signal counted only in those days.
+mechanical; mechanically = Automatic: following from a fixed rule or from plain arithmetic, with no case-by-case judgment.
+systematic = Rule-based, as opposed to decided case by case.
+deterministic = Fixed in advance, with nothing left to chance.
+discretion = Freedom to choose when and how to trade.
+transaction cost = The costs of trading, such as fees and the gap between buying and selling prices.
+liquidity = How easily something can be traded without moving its price. "Liquidity needs" means the need for cash.
+liquidate = To sell investments to turn them into cash.
+inflow = Money coming into a fund.
+outflow = Money leaving a fund, for example pension payments.
+net flow; fund flow = Money moving into, out of, or between funds and markets. Net flows are money put in minus money taken out.
+cash flow = Money coming in and going out. Negative cash flows mean more is paid out than comes in.
+passively; passive = Simply tracking an index, without trying to beat it.
+diversification; diversified = Spreading money across different kinds of assets so that one loss matters less.
+buy-and-hold = Buying a mix of assets and never rebalancing it.
+front-running; front-run; front-runner = Trading ahead of an order you expect someone else to place, to profit from the price move that order will cause.
+contrarian; macro-contrarian = Trading against the recent move: selling what rose and buying what fell.
+index reconstitution; index inclusion; index deletion; index addition = The periodic change in which stocks belong to an index. Funds that track the index must buy what is added and sell what is removed.
+opportunity cost = What you give up by choosing one option over another.
+present value = What a stream of future amounts is worth today.
+management fee; explicit fee = The charges a fund lists for running the money.
+
+# --- prices and returns
+excess return; in excess of = The return of one thing minus the return of another, for example stocks minus Treasuries, or an asset minus cash.
+cross-asset; XA = Stocks compared with bonds. The cross-asset return is the stock return minus the bond return.
+trailing = Over the recent past. A trailing 5-day return is the return over the last five days.
+aggregate = Taken as a whole, or added up across everyone. For prices: the market as a whole, as opposed to individual stocks.
+cross-sectional; cross-section = Across individual stocks, as opposed to the market as a whole.
+time-series = Following the same thing through time, instead of comparing many investors or stocks with each other.
+macro identification = The authors' name for inferring rebalancing from market-wide returns instead of from each investor's records.
+signal = A number computed each day from past returns and used to predict what comes next. The paper's two rebalancing signals estimate how much rebalancing is due, and in which direction; it also uses momentum and reversal signals.
+proxy; proxies = A stand-in measure for something that cannot be observed directly.
+noise; noisy = Random error in a measure.
+predictability = How far future returns can be forecast from information available today.
+negatively predict; negatively predicts = A higher value of the signal is followed by a lower return, and a lower value by a higher return.
+negatively related; positive relation = When one is higher, the other tends to be lower (negative), or higher too (positive).
+positively predict; positively predicts = A higher value of the signal is followed by a higher return, and a lower value by a lower return.
+price impact; market impact = The price move caused by the buying or selling itself, not by news.
+rebalancing pressure; price pressure; buying pressure = The push on prices from heavy buying or selling (here by rebalancers), not from news.
+momentum = The tendency of recent price moves to continue. Here it is measured from whether stocks beat bonds over several past windows.
+reversal; revert; reverting = Prices moving back after a move.
+volatility = How much a price or return moves around. It is a common measure of risk.
+implied volatility = How much price movement option prices suggest the market expects.
+VIX = An index of the volatility the market expects for U.S. stocks, taken from option prices.
+MOVE = An index of the volatility the market expects for U.S. Treasury bonds, taken from option prices.
+sentiment = The mood of investors, measured here from news text or internet searches.
+economic policy uncertainty = An index, built from news, of how uncertain government economic policy looks.
+fundamentals = What determines an asset's underlying value, such as company profits.
+uninformed = Not based on news about an asset's value. An uninformed trade is made for another reason, such as a rule.
+inelastic = Demand is inelastic when buyers and sellers do not adjust much as prices change, so a given trade moves the price more.
+limits to arbitrage = Real-world frictions that stop traders from fully correcting a price.
+anomaly = A return pattern that standard theory does not explain.
+large-cap; large-capitalization = Stocks of big companies.
+small-cap; small-capitalization = Stocks of small companies.
+value and growth; Value Index = Value stocks are priced low relative to measures such as profits. Growth stocks are priced high because fast growth is expected.
+Russell 1000 = An index of about 1,000 large U.S. companies' stocks.
+Russell 2000 = An index of about 2,000 small U.S. companies' stocks.
+E-mini = A smaller-sized, electronically traded futures contract on the S&P 500.
+front contract; nearby contract = The futures contracts closest to expiry. The front contract is the one that expires soonest.
+open interest = The total number of futures contracts outstanding.
+net position = What a group has bought minus what it has sold. In futures: contracts held to gain if prices rise (long) minus contracts held to gain if prices fall (short).
+buy ratio = The dollar value of buys divided by the dollar value of buys plus sells. Above one half means more buying than selling.
+
+# --- strategy performance
+Sharpe ratio = Return above cash, per unit of risk (volatility). Higher is better.
+alpha = Return that is not explained by standard risk factors.
+systematic risk factor = A source of risk that affects the whole market, and that investors are paid to bear.
+factor model; risk factor = A factor model explains returns using known sources of risk. What it cannot explain is called alpha.
+CAPM = The simplest factor model: it explains an investment's return by how much it moves with the overall market.
+skewness = How lopsided a set of returns is. Positive skewness means occasional very large gains.
+annualized = Expressed per year.
+utility = A score that rewards average return and penalizes risk.
+risk aversion = A number for how much an investor dislikes risk.
+mean-variance = Caring about two things: average return and how much returns vary.
+
+# --- statistics
+regression; regress; regressed; regressing = A statistical method that estimates how one thing moves with one or more others.
+multivariate = Using several factors at once, so each one is measured while holding the others fixed.
+regressor = A variable used in a regression to explain the outcome.
+coefficient = The estimated size and direction of an effect. A negative coefficient means the outcome falls when the predictor rises.
+predictor = Something used to forecast.
+control variable; controls; controlling for; control for = Other factors included in a regression so that their effect is not mistaken for the effect being studied.
+robust; robustness = A result is robust when it still holds after allowing for other explanations or changing the method.
+economically significant; economic significance = Large enough to matter in money terms.
+statistically significant; statistical significance; significantly predict; significantly predicts; statistically and economically significant; jointly significant; highly significant; negative and significant; not significant = Unlikely to be a chance result. "Not significant" means it could easily be chance. "Economically significant" means large enough to matter in money terms.
+insignificant; statistically insignificant; statistically indistinguishable from zero; indistinguishable from zero = Could easily be a chance result.
+t-statistic; t-stat = A measure of how strongly the data reject "no effect". Further from zero means stronger evidence; beyond about 2 is the usual bar.
+critical value = The cut-off a t-statistic must pass to count as statistically significant at a given level, here 1%.
+standard error = A measure of how uncertain an estimate is.
+heteroskedasticity-consistent = Standard errors that stay valid when the amount of noise changes over time.
+heteroskedasticity-and-autocorrelation-consistent; HAC = Standard errors that stay valid when the amount of noise changes over time and when nearby days are related.
+standard deviation; one-standard-deviation; SD = A measure of how much a number usually varies. A one-standard-deviation change is a typical-sized move.
+confidence interval; confidence band = A range built so that it would contain the true value in most repeated samples, here 95%.
+point estimate = The single best estimate.
+dummy variable; dummy = A 0-or-1 switch.
+interacted; interaction = Multiplied by another variable, usually a 0-or-1 switch, so that it only counts when the switch is on.
+correlation; correlated; correlation coefficient = How closely two things move together, from -100% (opposite) to 100% (together), also written from -1 to 1.
+serial correlation; autocorrelation = Today's value being related to recent past values.
+median = The middle value.
+R-squared = The share of the variation in the outcome that a regression explains.
+lagged; lag = Taken from an earlier date.
+simulation; simulate; simulated; simulating = Running a made-up scenario on a computer, often many times, to see the outcomes.
+calibration; calibrate = Choosing a setting by looking at the data.
+orthogonalized = With the part that another variable can explain removed.
+heterogeneous = Different from one investor to the next.
+hypothesis; hypotheses = A prediction stated before looking at the result.
+falsification test = A test in a case where the effect should NOT appear. If it does appear there, the explanation is in doubt.
+qualitatively = In direction and overall pattern, even if the exact numbers change.
+
+# --- added after the glossary check
+Bloomberg Aggregate Bond Index; Bloomberg U.S. Aggregate Bond Total Return Index = A widely used index of U.S. government and high-quality company bonds.
+S&P 500 Target Date Index = A set of benchmark indexes for target date funds, published by S&P.
+return = The gain or loss on an investment over a period, as a percentage of its value.
+asset allocation; allocation = The share of a portfolio put into one kind of asset, or the overall split between them.
+position = How much of something an investor holds, or has bet on. A position can gain when the price rises (long) or when it falls (short).
+predictive power; predictive coefficient; predictive regression = Predictive power is how well something forecasts future returns. A predictive regression tests this; the predictive coefficient is the estimated effect.
+sample period; full sample; the sample = The set of data used, here mostly daily returns from 1997 to 2023.
+outperform; outperformed = To earn a higher return than something else.
+public equity = Stocks traded on a stock exchange.
+equity and debt; debt = Debt means bonds and other loans.
+securities = Tradable investments such as stocks and bonds.
+macroeconomic; macro conditions; business conditions index; economic uncertainty = About the economy as a whole: growth, jobs, inflation. The business conditions index tracks the state of the U.S. economy day by day.
+high-frequency; frequency = How often something is measured or happens. High-frequency means daily or faster.
+short-horizon; horizon = The length of time looked ahead or back.
+specification = The exact set-up of a regression: which variables are included.
+exposure = How much an investment gains or loses when a given market or risk factor moves.
+Carhart four-factor; Fama-French five-factor; q-factor = Standard factor models that add more risk factors (such as company size, value, momentum, profitability) to the CAPM.
+non-commercial; commercial = CFTC labels: commercial traders say they use futures to hedge; non-commercial traders are everyone else.
+trading volume = How much is traded in a period.
+plan sponsor = The employer or government body that sets up and is responsible for a pension plan.
+closing price = The last price of the trading day.
+MSCI EAFE; MSCI ACWI = Indexes of stocks outside the U.S. EAFE covers developed markets; ACWI ex USA covers all countries except the U.S.
+cumulative return = Total return built up over the whole period.
+liquidity risk = The risk that trading becomes hard or costly.
+risk-free = Certain to pay off, with no chance of loss.
+absolute value = The size of a number, ignoring its sign.
+wealth manager = A firm that invests money for individual clients.
+exchange rate = The price of one currency in terms of another.

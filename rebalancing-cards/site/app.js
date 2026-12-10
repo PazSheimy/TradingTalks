@@ -68,6 +68,52 @@
     clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.classList.remove("on"); }, 2200);
   }
 
+  /* ---------- glossary: tap a term for its meaning ---------- */
+  var GLOSS = window.GLOSSARY || [], glossExact = {}, glossLower = {}, glossRe = null;
+  (function () {
+    var all = [];
+    GLOSS.forEach(function (g) {
+      g.t.forEach(function (t) {
+        if (t !== t.toLowerCase()) glossExact[t] = g; else glossLower[t] = g;   /* capitals: exact spelling only */
+        all.push(t);
+      });
+    });
+    if (!all.length) return;
+    all.sort(function (a, b) { return b.length - a.length; });
+    var alt = all.map(function (t) { return t.replace(/[.*+?^${}()|[\]\\\/]/g, "\\$&"); }).join("|");
+    glossRe = new RegExp("(^|[^A-Za-z0-9])(" + alt + ")(s|es)?(?![A-Za-z0-9])", "gi");
+  })();
+  function glossFind(word, plural) {
+    var full = word + (plural || "");
+    return glossExact[full] || glossExact[word] || glossLower[full.toLowerCase()] || glossLower[word.toLowerCase()] || null;
+  }
+  /* text -> nodes, with the first use of each glossary term in this card made tappable */
+  function gloss(parent, text, used) {
+    if (!glossRe) { parent.appendChild(document.createTextNode(text)); return; }
+    var last = 0, m; glossRe.lastIndex = 0;
+    while ((m = glossRe.exec(text))) {
+      var g = glossFind(m[2], m[3]), start = m.index + m[1].length, end = m.index + m[0].length;
+      if (g && used.indexOf(g) < 0) {
+        used.push(g);
+        if (start > last) parent.appendChild(document.createTextNode(text.slice(last, start)));
+        var b = el("button", "term", text.slice(start, end)); b.type = "button";
+        b.addEventListener("click", (function (g, shown) { return function () { openTerm(g, shown); }; })(g, text.slice(start, end)));
+        parent.appendChild(b);
+        last = end;
+      }
+      glossRe.lastIndex = end;   /* the character after a term may start the next one */
+    }
+    if (last < text.length) parent.appendChild(document.createTextNode(text.slice(last)));
+  }
+  function openTerm(g, shown) {
+    $("termTitle").textContent = g.t[0];
+    $("termAs").textContent = shown.toLowerCase() !== g.t[0].toLowerCase() ? "On the card: “" + shown + "”" : "";
+    $("termAs").hidden = !$("termAs").textContent;
+    $("termText").textContent = g.d;
+    $("term").showModal();
+  }
+  $("termClose").addEventListener("click", function () { $("term").close(); });
+
   /* ---------- chips ---------- */
   function drawChips() {
     chips.textContent = "";
@@ -116,18 +162,18 @@
       box.appendChild(fig);
       if (c.caption) box.appendChild(el("p", "cap", c.caption));
     }
-    var body = el("div", "body");
-    c.lines.forEach(function (l) { body.appendChild(el("p", null, l)); });
+    var body = el("div", "body"), used = [];
+    c.lines.forEach(function (l) { var p = el("p"); gloss(p, l, used); body.appendChild(p); });
     box.appendChild(body);
     if (c.a) {
       var vs = el("div", "vs");
       [c.a, c.b].forEach(function (s) {
-        var d = el("div"); d.appendChild(el("h3", null, s.label)); d.appendChild(el("p", null, s.text)); vs.appendChild(d);
+        var d = el("div"), p = el("p"); gloss(p, s.text, used); d.appendChild(el("h3", null, s.label)); d.appendChild(p); vs.appendChild(d);
       });
       box.insertBefore(vs, body);
     }
     if (c.note) {
-      var n = el("div", "note"); n.appendChild(el("b", null, "Plain-language note (not from the paper)"));
+      var n = el("div", "note"); n.appendChild(el("b", null, "In plain words (added, not from the paper)"));
       n.appendChild(document.createTextNode(c.note)); box.appendChild(n);
     }
     var foot = el("div", "foot");

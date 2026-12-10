@@ -18,7 +18,7 @@ window.CARDS = [
   "tags": [
    "question"
   ],
-  "note": "In plain words: when big funds routinely trade to get back to their planned mix of stocks and bonds, does that move the whole market, and what does it cost?"
+  "note": "In plain words: when investors trade to get back to their planned mix of assets (rebalancing), what does that do to the market as a whole?"
  },
  {
   "id": "01-02",
@@ -27,19 +27,19 @@ window.CARDS = [
   "title": "Why the question was still open",
   "lines": [
    "Rebalancing is often perceived as a significant driver of aggregate price fluctuations.",
-   "But the authors say the academic literature has only recently begun to investigate whether and why this is the case.",
-   "Parker, Schoar, and Sun (2023) find that the aggregate effects of rebalancing by target date funds are likely to be negligible given the current size of those funds."
+   "But the authors say the academic literature has only recently begun to investigate whether and why this is the case."
   ],
   "source": "Introduction · p. 1 (PDF p. 3)",
   "tags": [
    "question"
-  ]
+  ],
+  "note": "Aggregate means the market as a whole, as opposed to individual stocks or funds."
  },
  {
   "id": "01-03",
   "section": "Research question",
   "type": "idea",
-  "title": "Why the authors expected a bigger effect",
+  "title": "Why the effect could be broader and stronger",
   "lines": [
    "Most investors, including pension, sovereign wealth, and mutual funds, have relatively tight mandates and maintain stable asset shares.",
    "So as prices fluctuate over time, these funds must buy losers and sell winners.",
@@ -48,7 +48,8 @@ window.CARDS = [
   "source": "Introduction · p. 1 (PDF p. 3)",
   "tags": [
    "question"
-  ]
+  ],
+  "note": "A mandate is the set of rules a fund must follow about what it holds. \"Buy losers and sell winners\" means buying what has fallen and selling what has risen, to get back to the planned mix."
  },
  {
   "id": "01-04",
@@ -63,7 +64,8 @@ window.CARDS = [
   "source": "Introduction · p. 1 (PDF p. 3)",
   "tags": [
    "question"
-  ]
+  ],
+  "note": "Heterogeneous means the rules differ from one investor to the next. A target allocation is the planned share of each asset."
  },
  {
   "id": "01-05",
@@ -73,12 +75,13 @@ window.CARDS = [
   "lines": [
    "The authors do not try to measure each investor's exact strategy.",
    "They adopt a time-series approach that captures common rebalancing incentives implied by realized asset returns, which they call \"macro identification\".",
-   "They build two signals, Threshold and Calendar, from the weight deviations of a simulated portfolio with 60% in the S&P 500 Index and 40% in the 10-year U.S. Treasury note."
+   "They build two signals, Threshold and Calendar, from a simulated stock-bond portfolio."
   ],
   "source": "Introduction · p. 1-2 (PDF p. 3-4)",
   "tags": [
    "question"
-  ]
+  ],
+  "note": "A time-series approach follows the same thing through time (here, daily market returns), instead of comparing many investors with each other. \"Macro identification\" is the authors' name for inferring rebalancing from market-wide returns instead of from each investor's records. Realized returns are returns that actually happened. A signal is a number computed each day; here it estimates how much rebalancing is due."
  },
  {
   "id": "01-06",
@@ -87,13 +90,13 @@ window.CARDS = [
   "title": "The short answer",
   "lines": [
    "The authors document that rebalancing has a market-wide impact and generates predictable price patterns.",
-   "When stocks are overweight, funds sell stocks and buy bonds, leading to a decrease in equity returns of 17 basis points over the next day.",
-   "They estimate that current rebalancing practices cost investors about $16 billion annually."
+   "The Abstract cards that follow give the size of the effect and what it costs."
   ],
   "source": "Abstract · PDF p. 2",
   "tags": [
    "question"
-  ]
+  ],
+  "note": "In plain words: when big funds rebalance, prices across the whole market move in a way that can be anticipated."
  },
  {
   "id": "01-07",
@@ -108,7 +111,8 @@ window.CARDS = [
   "tags": [
    "question",
    "limitation"
-  ]
+  ],
+  "note": "60/40 means 60% in stocks (equities) and 40% in bonds."
  },
  {
   "id": "02-01",
@@ -136,18 +140,6 @@ window.CARDS = [
   "note": "Rebalancing = trading to bring a portfolio back to its planned mix of assets. An institutional investor is a large organisation that invests, such as a pension fund."
  },
  {
-  "id": "02-03",
-  "section": "Abstract",
-  "type": "idea",
-  "title": "The main finding",
-  "lines": [
-   "The authors document that this rebalancing has a market-wide impact and generates predictable price patterns.",
-   "When stocks are overweight, funds sell stocks and buy bonds."
-  ],
-  "source": "Abstract · PDF p. 2",
-  "tags": []
- },
- {
   "id": "02-04",
   "section": "Abstract",
   "type": "number",
@@ -158,7 +150,7 @@ window.CARDS = [
   "source": "Abstract · PDF p. 2",
   "tags": [],
   "number": "17 bps",
-  "note": "bps = basis points. One basis point is one hundredth of one percent, so 17 bps = 0.17%."
+  "note": "bps = basis points. One basis point is one hundredth of one percent, so 17 bps = 0.17%. Overweight means holding more of something than the planned share. Equity means stocks."
  },
  {
   "id": "02-05",
@@ -169,7 +161,8 @@ window.CARDS = [
    "The authors say their results are robust to controls for momentum, reversals, and macroeconomic information."
   ],
   "source": "Abstract · PDF p. 2",
-  "tags": []
+  "tags": [],
+  "note": "Robust means the result still holds after allowing for other explanations. Momentum is the tendency of recent price moves to continue; a reversal is the tendency to bounce back."
  },
  {
   "id": "02-06",
@@ -181,7 +174,8 @@ window.CARDS = [
   ],
   "source": "Abstract · PDF p. 2",
   "tags": [],
-  "number": "about $16 billion a year"
+  "number": "about $16 billion a year",
+  "note": "In plain words: this is the authors' estimate of what investors lose each year because of the way rebalancing is done today."
  },
  {
   "id": "02-07",
@@ -205,7 +199,8 @@ window.CARDS = [
    "The findings highlight the costs associated with prevailing strategies and emphasize the need for innovative approaches to mitigate these costs."
   ],
   "source": "Abstract · PDF p. 2",
-  "tags": []
+  "tags": [],
+  "note": "Prevailing strategies are the ways of rebalancing that are common today. To mitigate is to reduce."
  },
  {
   "id": "03-01",
@@ -231,19 +226,8 @@ window.CARDS = [
    "The goal is to align portfolio weights with their target allocations."
   ],
   "source": "Introduction · p. 1 (PDF p. 3)",
-  "tags": []
- },
- {
-  "id": "03-03",
-  "section": "Introduction",
-  "type": "idea",
-  "title": "The gap in the research",
-  "lines": [
-   "Rebalancing is often perceived as a significant driver of aggregate price fluctuations.",
-   "But the authors say the academic literature has only recently begun to investigate whether and why this is the case."
-  ],
-  "source": "Introduction · p. 1 (PDF p. 3)",
-  "tags": []
+  "tags": [],
+  "note": "Equities means stocks. To outperform means to earn a higher return."
  },
  {
   "id": "03-04",
@@ -257,60 +241,6 @@ window.CARDS = [
   "source": "Introduction · p. 1 (PDF p. 3)",
   "tags": [],
   "note": "A target date fund (TDF) is a fund built around a planned retirement date. \"Cross-sectional\" means differences across individual stocks, as opposed to the market as a whole."
- },
- {
-  "id": "03-05",
-  "section": "Introduction",
-  "type": "idea",
-  "title": "Why the effect could be broader",
-  "lines": [
-   "Most investors, including pension, sovereign wealth, and mutual funds, have relatively tight mandates and maintain stable asset shares.",
-   "So as prices move, these funds must buy losers and sell winners.",
-   "The authors say this indicates a potentially broader and stronger rebalancing impact on aggregate dynamics."
-  ],
-  "source": "Introduction · p. 1 (PDF p. 3)",
-  "tags": []
- },
- {
-  "id": "03-06",
-  "section": "Introduction",
-  "type": "idea",
-  "title": "The research question",
-  "lines": [
-   "The paper studies the market-wide economic implications of rebalancing.",
-   "The authors call rebalancing a core strategy for maintaining portfolio diversification and managing liquidity.",
-   "Their results highlight that existing rebalancing policies induce significant predictability, costing investors billions of dollars every year."
-  ],
-  "source": "Introduction · p. 1 (PDF p. 3)",
-  "tags": [
-   "question"
-  ]
- },
- {
-  "id": "03-07",
-  "section": "Introduction",
-  "type": "idea",
-  "title": "The measurement problem",
-  "lines": [
-   "A key challenge is that institutional policies are heterogeneous and partially unobserved.",
-   "Some investors rebalance quarterly, others monthly or even daily.",
-   "Many adjust their portfolios only when asset weights deviate sufficiently from target allocations."
-  ],
-  "source": "Introduction · p. 1 (PDF p. 3)",
-  "tags": []
- },
- {
-  "id": "03-08",
-  "section": "Introduction",
-  "type": "idea",
-  "title": "The solution: \"macro identification\"",
-  "lines": [
-   "The authors do not try to measure each investor's exact strategy.",
-   "They adopt a time-series approach that captures common rebalancing incentives implied by realized asset returns.",
-   "They call this a \"macro identification\" strategy."
-  ],
-  "source": "Introduction · p. 1 (PDF p. 3)",
-  "tags": []
  },
  {
   "id": "03-09",
@@ -336,6 +266,7 @@ window.CARDS = [
   ],
   "source": "Introduction · p. 2 (PDF p. 4)",
   "tags": [],
+  "note": "State-dependent means the trade is triggered by the state of the portfolio, that is, how far it has drifted. Time-dependent means it is triggered by the date. Transaction costs are the costs of trading.",
   "a": {
    "label": "Threshold",
    "text": "Adjusts positions when portfolio weights exceed predetermined distances from targets. Also called state-dependent. Reflects the idea that letting weights drift within defined ranges helps minimize transaction costs."
@@ -358,7 +289,8 @@ window.CARDS = [
   "source": "Introduction · p. 2 (PDF p. 4)",
   "tags": [
    "limitation"
-  ]
+  ],
+  "note": "A proxy is a stand-in measure for something that cannot be observed directly. Noise means random error in that measure."
  },
  {
   "id": "03-12",
@@ -370,39 +302,20 @@ window.CARDS = [
    "Because of this, they say, such rebalancing may generate price impact."
   ],
   "source": "Introduction · p. 2 (PDF p. 4)",
-  "tags": []
+  "tags": [],
+  "note": "Price impact is the amount by which trading itself moves a price."
  },
  {
   "id": "03-13",
   "section": "Introduction",
-  "type": "compare",
-  "title": "Next-day effect on stocks and bonds",
-  "lines": [
-   "The introduction reports these next-day price effects.",
-   "It says the results are robust to including controls for momentum, reversals, macroeconomic activity, and sentiment indicators."
-  ],
-  "source": "Introduction · p. 2 (PDF p. 4)",
-  "tags": [],
-  "note": "A standard deviation is a measure of how much a number usually varies. \"One-standard-deviation increase\" means a typical-sized rise in the signal.",
-  "a": {
-   "label": "Stocks",
-   "text": "A one-standard-deviation increase in the Threshold (Calendar) signal leads to a decrease in equity returns of approximately 16 bps (17 bps) over the next trading day."
-  },
-  "b": {
-   "label": "Bonds",
-   "text": "The same increase leads to an increase in bond returns of about 4 bps (2 bps) over the next trading day."
-  }
- },
- {
-  "id": "03-14",
-  "section": "Introduction",
   "type": "idea",
-  "title": "The pressure almost entirely reverts within two weeks",
+  "title": "The introduction previews the results",
   "lines": [
-   "Rebalancing pressures revert almost entirely within two weeks.",
-   "The authors say this is consistent with rebalancing being a by-product of institutional investors' mandates that likely conveys little information about market fundamentals."
+   "The next part of the introduction (pp. 2-4) summarises what the paper finds.",
+   "It covers the next-day price effects, their almost complete reversal within two weeks, the cost estimate, four datasets on who trades, further checks, and a front-running portfolio.",
+   "Each of these has its own cards in the sections that follow, so they are not repeated here."
   ],
-  "source": "Introduction · p. 2 (PDF p. 4)",
+  "source": "Introduction · p. 2-4 (PDF p. 4-6)",
   "tags": []
  },
  {
@@ -418,89 +331,8 @@ window.CARDS = [
   "source": "Introduction · p. 2-3 (PDF p. 4-5)",
   "tags": [
    "limitation"
-  ]
- },
- {
-  "id": "03-16",
-  "section": "Introduction",
-  "type": "number",
-  "title": "A back-of-the-envelope cost",
-  "lines": [
-   "A back-of-the-envelope calculation estimates that the rebalancing costs borne by institutional investors can exceed 8 bps per year.",
-   "For a market potentially exceeding $20 trillion in size, rebalancing pressures could translate into an annual cost of $16 billion, or about $200 per U.S. household each year."
   ],
-  "source": "Introduction · p. 3 (PDF p. 5)",
-  "tags": [],
-  "number": "can exceed 8 bps a year"
- },
- {
-  "id": "03-17",
-  "section": "Introduction",
-  "type": "idea",
-  "title": "More than the fee to get in",
-  "lines": [
-   "These costs are higher than those institutional investors pay to invest passively across equity and bond markets.",
-   "In the authors' words, rebalancing a balanced equity-bond portfolio might cost more than the fees to access those markets in the first place.",
-   "Because the costs recur annually, their true present value is substantially larger."
-  ],
-  "source": "Introduction · p. 3 (PDF p. 5)",
-  "tags": []
- },
- {
-  "id": "03-18",
-  "section": "Introduction",
-  "type": "idea",
-  "title": "Randomizing the schedule helps",
-  "lines": [
-   "The authors show that simple randomization in rebalancing schedules, all else being equal, largely eliminates these costs.",
-   "They say this underscores that much of the burden arises from mechanical rebalancing pressures."
-  ],
-  "source": "Introduction · p. 3 (PDF p. 5)",
-  "tags": []
- },
- {
-  "id": "03-19",
-  "section": "Introduction",
-  "type": "idea",
-  "title": "Four datasets link signals to real trades",
-  "lines": [
-   "Weekly CFTC futures positions show that hedgers sell (buy) equities when they are overweight (underweight) relative to bonds.",
-   "CFTC's weekly Large Trader Net Position Changes and ANcerno's daily institutional equity transactions reveal that asset managers and pension funds act as rebalancers.",
-   "ICI mutual fund flows show that mutual funds sell equities and buy bonds when equities become overweight.",
-   "Taken together, the authors say these sources suggest institutional trading is broadly consistent with their interpretation."
-  ],
-  "source": "Introduction · p. 3 (PDF p. 5)",
-  "tags": [],
-  "note": "CFTC = Commodity Futures Trading Commission. ICI = Investment Company Institute. Both names are spelled out later in the paper."
- },
- {
-  "id": "03-20",
-  "section": "Introduction",
-  "type": "idea",
-  "title": "Additional checks",
-  "lines": [
-   "1. Seasonal patterns: Calendar predictability is strong at month-end but absent at other times, and both signals strengthen as quarter-end approaches.",
-   "2. The signals predict equity and bond excess returns with opposite signs.",
-   "3. The predictive power became significant in the early 2000s.",
-   "4. The predictions apply to large- and small-cap stocks but not to value and growth stocks.",
-   "5. The signals also extend to international equity markets."
-  ],
-  "source": "Introduction · p. 3-4 (PDF p. 5-6)",
-  "tags": []
- },
- {
-  "id": "03-21",
-  "section": "Introduction",
-  "type": "idea",
-  "title": "A portfolio that copies a front-runner",
-  "lines": [
-   "To explore the value of front-running, the authors build a managed portfolio that replicates the trades of an investor anticipating rebalancing.",
-   "It goes long S&P 500 futures and short 10-year Treasury note futures, or vice versa, based on the rebalancing signals.",
-   "It delivers significant positive alphas and achieves a Sharpe ratio exceeding 1 over the 1997 to 2023 sample period."
-  ],
-  "source": "Introduction · p. 4 (PDF p. 6)",
-  "tags": [],
-  "note": "The Sharpe ratio measures return earned per unit of risk. Alpha is return that is not explained by standard risk factors."
+  "note": "Conservative here means the estimate is more likely to be too small than too large."
  },
  {
   "id": "03-22",
@@ -514,18 +346,22 @@ window.CARDS = [
    "Parker and Sun (2025) document that trading by TDFs acted as a significant stabilizing force in U.S. equity markets during the COVID-19 pandemic."
   ],
   "source": "Introduction · p. 4-5 (PDF p. 6-7)",
-  "tags": []
+  "tags": [],
+  "note": "Price pressure means prices being pushed by the buying or selling itself, not by news."
  },
  {
   "id": "03-23",
   "section": "Introduction",
   "type": "idea",
-  "title": "The claimed \"first\"",
+  "title": "What the authors say is new",
   "lines": [
-   "The authors state: \"Our paper provides the first evidence of aggregate price effects for U.S. stocks and bonds arising from portfolio rebalancing activity.\""
+   "The authors state: \"Our paper provides the first evidence of aggregate price effects for U.S. stocks and bonds arising from portfolio rebalancing activity.\"",
+   "Their stated contribution is to show that mechanical rebalancing exerts a significant market-wide price impact.",
+   "They then use their regression estimates to quantify the economic costs of current rebalancing activity."
   ],
   "source": "Introduction · p. 5 (PDF p. 7)",
-  "tags": []
+  "tags": [],
+  "note": "\"Aggregate price effects\" means effects on the market as a whole. A regression is a statistical method that estimates how one thing moves with another."
  },
  {
   "id": "03-24",
@@ -540,18 +376,6 @@ window.CARDS = [
   "source": "Introduction · p. 5 (PDF p. 7)",
   "tags": [],
   "note": "Inelastic demand means buyers and sellers do not adjust much when prices change, so a given trade moves the price more."
- },
- {
-  "id": "03-25",
-  "section": "Introduction",
-  "type": "idea",
-  "title": "The stated contribution",
-  "lines": [
-   "The authors' contribution is to show that mechanical rebalancing exerts a significant market-wide price impact.",
-   "They then use their regression estimates to quantify the economic costs of current rebalancing activity."
-  ],
-  "source": "Introduction · p. 5 (PDF p. 7)",
-  "tags": []
  },
  {
   "id": "03-26",
@@ -579,7 +403,8 @@ window.CARDS = [
    "Gabaix and Koijen (2021) document that, on average, pension funds hold 60% in equities."
   ],
   "source": "Section 1.1 · p. 6 (PDF p. 8)",
-  "tags": []
+  "tags": [],
+  "note": "Winners are assets that have recently risen in value; losers are those that have fallen."
  },
  {
   "id": "04-02",
@@ -592,7 +417,8 @@ window.CARDS = [
    "Most institutional investors are expected, as stipulated by their investment policies, to maintain their asset weights within certain ranges."
   ],
   "source": "Section 1.1 · p. 6 (PDF p. 8)",
-  "tags": []
+  "tags": [],
+  "note": "A glide path is the planned schedule by which a target date fund shifts from stocks to bonds as the retirement date gets closer."
  },
  {
   "id": "04-03",
@@ -601,12 +427,11 @@ window.CARDS = [
   "title": "Who the rebalancers are",
   "lines": [
    "Rebalancers include public and private pension funds, endowments, sovereign wealth funds, asset managers, and wealth managers.",
-   "As of year-end 2022, U.S. DB plans, DC plans, and IRAs held $37.8 trillion, according to the Federal Reserve's Financial Accounts.",
    "Norges Bank Investment Management targets approximately a 70/30 equity-bond portfolio and alone held slightly more than 1% of the U.S. stock market at the end of 2023."
   ],
   "source": "Section 1.1, footnote 4 · p. 6-7 (PDF p. 8-9)",
   "tags": [],
-  "note": "DB = defined benefit pension plan. DC = defined contribution plan. IRA = individual retirement account. The paper spells out all three."
+  "note": "An endowment is a fund that invests money for an institution such as a university. A sovereign wealth fund is a state-owned investment fund."
  },
  {
   "id": "04-04",
@@ -621,7 +446,8 @@ window.CARDS = [
   "source": "Section 1.1, Figure 1 · p. 7 (PDF p. 9)",
   "tags": [],
   "image": "fig1.png",
-  "caption": "Figure 1: U.S. Defined Benefit Pension Funds' Asset Allocation Over Time. Average relative allocations by fiscal year across U.S. defined benefit pension funds, produced by the Center for Retirement Research at Boston College and available at Public Plans Data. Relative allocations are computed by normalizing portfolio weights for the sum of equity and fixed income allocations. Annual observations, 2003 to 2022."
+  "caption": "Figure 1: U.S. Defined Benefit Pension Funds' Asset Allocation Over Time. Average relative allocations by fiscal year across U.S. defined benefit pension funds, produced by the Center for Retirement Research at Boston College and available at Public Plans Data. Relative allocations are computed by normalizing portfolio weights for the sum of equity and fixed income allocations. Equity allocations include investments in domestic and international public equity markets. Fixed income includes cash allocations in addition to bonds. Annual observations, 2003 to 2022.",
+  "note": "Fixed income means bonds and similar investments that pay set interest. Normalizing here means rescaling the two shares so that together they add up to 100%."
  },
  {
   "id": "04-05",
@@ -633,6 +459,7 @@ window.CARDS = [
   ],
   "source": "Section 1.1 · p. 7 (PDF p. 9)",
   "tags": [],
+  "note": "Outflows are money leaving a fund, for example pension payments. Inflows are money coming in.",
   "a": {
    "label": "Pension funds",
    "text": "Typically face greater outflows than inflows. They tend to rebalance at month-end to raise capital for benefit payments (e.g., Etula et al., 2020)."
@@ -654,7 +481,7 @@ window.CARDS = [
   ],
   "source": "Section 1.1 · p. 8 (PDF p. 10)",
   "tags": [],
-  "note": "A benchmark is the reference portfolio a manager is measured against. Tracking error is how far the manager's returns stray from it."
+  "note": "A benchmark is the reference portfolio a manager is measured against. Tracking error is how far the manager's returns stray from it. Derivatives are contracts whose value follows another asset; futures and swaps are two kinds."
  },
  {
   "id": "04-07",
@@ -667,7 +494,8 @@ window.CARDS = [
    "The overlay manager noted that most clients rebalance at month-end, or within a few days of month-end."
   ],
   "source": "Section 1.1 · p. 8 (PDF p. 10)",
-  "tags": []
+  "tags": [],
+  "note": "An overlay manager is an outside firm that adjusts a fund's overall mix using futures, largely without trading the fund's underlying stocks and bonds. That is what \"synthetically\" means here."
  },
  {
   "id": "04-08",
@@ -680,7 +508,8 @@ window.CARDS = [
    "A 2015 Montgomery County Public Schools memo documents a month-end overlay-based rebalancing policy."
   ],
   "source": "Section 1.1 · p. 8 (PDF p. 10)",
-  "tags": []
+  "tags": [],
+  "note": "Tolerance bands are the allowed range around a target weight."
  },
  {
   "id": "04-09",
@@ -694,26 +523,7 @@ window.CARDS = [
   ],
   "source": "Section 1.1 · p. 8-9 (PDF p. 10-11)",
   "tags": [],
-  "note": "AUM = assets under management."
- },
- {
-  "id": "04-10",
-  "section": "Methods",
-  "type": "compare",
-  "title": "Threshold vs. Calendar, in detail",
-  "lines": [
-   "The two approaches are not mutually exclusive, and portfolio managers may combine them in practice."
-  ],
-  "source": "Section 1.2 · p. 9 (PDF p. 11)",
-  "tags": [],
-  "a": {
-   "label": "Threshold",
-   "text": "Lets weights drift within tolerance bands around target. When a weight deviates by more than a preset threshold (for example, two percentage points) the portfolio is rebalanced. State-dependent. Captures faster, intra-month rebalancing."
-  },
-  "b": {
-   "label": "Calendar",
-   "text": "Follows a deterministic schedule, typically monthly or quarterly. Time-dependent. The timing is predetermined but the magnitude of the trades remains unknown. Captures slower, month-end rebalancing."
-  }
+  "note": "AUM = assets under management: the total value of the money a fund or group of funds invests on behalf of others."
  },
  {
   "id": "04-11",
@@ -722,11 +532,13 @@ window.CARDS = [
   "title": "How the simulation works",
   "lines": [
    "The authors simulate the daily dynamics of 60/40 equity-bond portfolios under both methods.",
-   "The Threshold method rebalances back to target when weights deviate beyond a set distance.",
-   "The Calendar method rebalances to target on the last business day of each month."
+   "The Threshold method rebalances back to target when weights deviate beyond a set distance, for example two percentage points.",
+   "The Calendar method rebalances to target on the last business day of each month: the timing is predetermined, but the magnitude of the trades remains unknown.",
+   "The two approaches are not mutually exclusive, and portfolio managers may combine them in practice."
   ],
-  "source": "Section 1.2 · p. 9 (PDF p. 11)",
-  "tags": []
+  "source": "Section 1.2 (the rules are restated in Internet Appendix B) · p. 9 (PDF p. 11)",
+  "tags": [],
+  "note": "In plain words: the authors run a pretend 60/40 portfolio through history, day by day, once under each rule, to see when and how much it would have had to trade."
  },
  {
   "id": "04-12",
@@ -736,10 +548,12 @@ window.CARDS = [
   "lines": [
    "Each signal is the distance of the equity allocation from its target at the end of the previous trading day.",
    "The equity allocation is a function of trailing equity and bond market returns.",
-   "Positive values indicate overweight positions in equities and equivalent underweight positions in bonds, which would trigger rebalancing."
+   "Positive values indicate overweight positions in equities and equivalent underweight positions in bonds, which would trigger rebalancing.",
+   "So both signals should negatively predict equity market returns and positively predict Treasury market returns."
   ],
   "source": "Section 1.2 · p. 9-10 (PDF p. 11-12)",
-  "tags": []
+  "tags": [],
+  "note": "Trailing returns are returns over the recent past."
  },
  {
   "id": "04-13",
@@ -754,19 +568,8 @@ window.CARDS = [
   ],
   "source": "Section 1.2, footnote 8 · p. 10 (PDF p. 12)",
   "tags": [],
-  "number": "62.26%"
- },
- {
-  "id": "04-14",
-  "section": "Methods",
-  "type": "idea",
-  "title": "What the signals should predict",
-  "lines": [
-   "Both Threshold and Calendar signals should negatively predict equity market returns.",
-   "Both should positively predict Treasury market returns."
-  ],
-  "source": "Section 1.2 · p. 10 (PDF p. 12)",
-  "tags": []
+  "number": "62.26%",
+  "note": "In plain words: when stocks rise and bonds do not, stocks become a bigger share of the portfolio than planned. The signal measures that extra share: the stock share (62.26%) sits about 2.26 percentage points above 60%. The 2.4% is a different measure: the size of the trade needed to get back to 60/40, as a share of the original $100."
  },
  {
   "id": "04-15",
@@ -778,7 +581,8 @@ window.CARDS = [
    "Second: the predictability of the Calendar signal should concentrate toward month-end, when pension funds typically face liquidity needs."
   ],
   "source": "Section 1.2 · p. 10 (PDF p. 12)",
-  "tags": []
+  "tags": [],
+  "note": "A hypothesis is a prediction stated before looking at the result. Liquidity needs means the need for cash."
  },
  {
   "id": "04-16",
@@ -808,7 +612,8 @@ window.CARDS = [
    "The authors say rebalancing less often than once per quarter on average is unlikely for large institutional investors."
   ],
   "source": "Section 1.2 · p. 12 (PDF p. 14)",
-  "tags": []
+  "tags": [],
+  "note": "The threshold is how far the stock share may drift from its 60% target before a trade is triggered. A wider threshold means fewer trades."
  },
  {
   "id": "04-18",
@@ -820,8 +625,10 @@ window.CARDS = [
    "The authors run the regressions separately for predicted rebalancing days and for other days.",
    "Appendix Figure D.3 shows that predictability is systematically concentrated, up to a threshold of about 2.5%, in periods when funds are more likely to rebalance."
   ],
-  "source": "Section 1.2 · p. 12 (PDF p. 14)",
+  "source": "Section 1.2; Appendix Figure D.3 · p. 12 (PDF p. 14)",
   "tags": [],
+  "image": "figD3.png",
+  "caption": "Figure D.3: Threshold Calibrations and Conditional Predictability. t-statistics for the predictive coefficient for different threshold values, estimated separately for predicted rebalancing days and for days outside predicted rebalancing periods. The dashed red line denotes the 1% critical value assuming a single test. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 57)",
   "note": "Serial correlation means today's return is related to recent past returns."
  },
  {
@@ -835,7 +642,8 @@ window.CARDS = [
    "This signal yields a t-statistic for the predictive coefficient exceeding 4 in absolute terms."
   ],
   "source": "Section 1.2 · p. 12-13 (PDF p. 14-15)",
-  "tags": []
+  "tags": [],
+  "note": "In plain words: instead of picking one threshold, the authors average the signals from many different thresholds, because real investors use different ones. \"In absolute terms\" means ignoring the minus sign."
  },
  {
   "id": "04-20",
@@ -850,7 +658,8 @@ window.CARDS = [
   "source": "Section 1.2, footnote 10 · p. 12 (PDF p. 14)",
   "tags": [
    "limitation"
-  ]
+  ],
+  "note": "Calibration means choosing a setting, here the threshold range, by looking at the data."
  },
  {
   "id": "04-21",
@@ -865,7 +674,8 @@ window.CARDS = [
   "source": "Section 1.2, Figure 3 · p. 13-14 (PDF p. 15-16)",
   "tags": [],
   "image": "fig3.png",
-  "caption": "Figure 3: Calendar Signals and End-of-Month Effect. t-statistics for the predictive coefficient on the Calendar signal interacted with a dummy variable equal to 1 during the last N days of the month. The dashed red line denotes the 1% critical value assuming a single test. Daily observations, 1997-09-10 to 2023-03-17."
+  "caption": "Figure 3: Calendar Signals and End-of-Month Effect. t-statistics for the predictive coefficient on the Calendar signal interacted with a dummy variable equal to 1 during the last N days of the month. The dashed red line denotes the 1% critical value assuming a single test. Daily observations, 1997-09-10 to 2023-03-17.",
+  "note": "A dummy variable is a 0-or-1 switch; here it is 1 in the last N days of the month. \"Interacted\" means the signal is multiplied by that switch, so it only counts on those days."
  },
  {
   "id": "04-22",
@@ -877,7 +687,8 @@ window.CARDS = [
    "This is labeled week4 and corresponds to the last 5 days of the month."
   ],
   "source": "Section 1.2 · p. 14 (PDF p. 16)",
-  "tags": []
+  "tags": [],
+  "note": "Interaction means multiplying the Calendar signal by a 0-or-1 switch that is 1 only in the last 5 days of the month, so the signal counts only then."
  },
  {
   "id": "04-23",
@@ -889,7 +700,8 @@ window.CARDS = [
    "That anomaly is the observation that the U.S. stock index performs significantly better from the last trading day of the month through the first days of the following month."
   ],
   "source": "Section 1.2, footnote 12 · p. 14 (PDF p. 16)",
-  "tags": []
+  "tags": [],
+  "note": "An anomaly is a return pattern that standard theory does not explain."
  },
  {
   "id": "04-24",
@@ -903,26 +715,22 @@ window.CARDS = [
   "source": "Section 1.3; Appendix Figure C.1 · p. 14 (PDF p. 16)",
   "tags": [],
   "image": "figC1.png",
-  "caption": "Figure C.1: Rebalancing Signals. The two rebalancing measures constructed as described in Section 1.2. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 54)"
+  "caption": "Figure C.1: Rebalancing Signals. The two rebalancing measures constructed as described in Section 1.2. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 54)",
+  "note": "Absolute deviation means the size of the gap from target, ignoring whether it is above or below. Market turmoil means periods of sharp price moves."
  },
  {
   "id": "04-25",
   "section": "Methods",
-  "type": "compare",
+  "type": "idea",
   "title": "How the two signals differ",
   "lines": [
+   "The Threshold signal has a median rebalancing frequency of about 16 times per year, against 12 times per year for Calendar.",
+   "Threshold should therefore be more closely related to short-term than long-term trailing excess returns.",
    "The two signals are positively correlated, with a correlation coefficient of approximately 60%."
   ],
   "source": "Section 1.3 · p. 14 (PDF p. 16)",
   "tags": [],
-  "a": {
-   "label": "Threshold",
-   "text": "Median rebalancing frequency of about 16 times per year. Should be more closely related to short-term than long-term trailing excess returns."
-  },
-  "b": {
-   "label": "Calendar",
-   "text": "12 times per year. Shows the greatest absolute deviations."
-  }
+  "note": "The median is the middle value. A correlation of about 60% means the two signals often, but not always, move together."
  },
  {
   "id": "04-26",
@@ -935,7 +743,8 @@ window.CARDS = [
    "As a result, rebalancers tend to sell equities and buy bonds more often."
   ],
   "source": "Section 1.3 · p. 14 (PDF p. 16)",
-  "tags": []
+  "tags": [],
+  "note": "In plain words: stocks earned more than bonds on average in this period, so the stock share kept drifting above target, and rebalancers were more often sellers of stocks."
  },
  {
   "id": "04-27",
@@ -945,11 +754,13 @@ window.CARDS = [
   "lines": [
    "When each signal is regressed on trailing excess returns, the coefficients sum to close to 0.24.",
    "This reflects the 60/40 choice, since 60% x 40% = 0.24.",
-   "The Threshold signal is most sensitive to short-horizon trailing returns. The Calendar signal has a hump-shaped relationship.",
-   "So Threshold resembles a more frequent rebalancer and Calendar a less frequent one."
+   "The Threshold signal is most sensitive to short-horizon trailing returns. The Calendar signal has a hump-shaped relationship."
   ],
   "source": "Section 1.3, footnote 13; Appendix Table D.1 · p. 14-15 (PDF p. 16-17)",
-  "tags": []
+  "tags": [],
+  "image": "tableD1.png",
+  "caption": "Table D.1: Explaining Rebalancing Signals with Trailing Returns. Estimates from regressing Threshold and Calendar on the trailing returns of S&P 500 futures in excess of the trailing returns of 10-year Treasury note futures. Values in parentheses are heteroskedasticity- and autocorrelation-robust standard errors. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 60)",
+  "note": "To regress one thing on another is to estimate statistically how the first moves with the second. Hump-shaped means it rises and then falls."
  },
  {
   "id": "04-28",
@@ -961,7 +772,8 @@ window.CARDS = [
    "From an economic perspective, an equal-allocation portfolio implies the largest potential portfolio deviations and, therefore, the highest rebalancing pressures."
   ],
   "source": "Section 1.3, footnote 13 · p. 15 (PDF p. 17)",
-  "tags": []
+  "tags": [],
+  "note": "\"Qualitatively\" means the direction and overall pattern of the results stay the same, even if the exact numbers change."
  },
  {
   "id": "05-01",
@@ -997,11 +809,11 @@ window.CARDS = [
   "lines": [
    "The thing predicted is the next day's difference between S&P 500 and 10-year Treasury note futures returns.",
    "The authors call this cross-asset return predictability, abbreviated XA.",
-   "The predictors are the two rebalancing signals, momentum, the previous day's return, and control variables.",
-   "The Calendar signal is also interacted with a dummy variable equal to 1 in the last week (5 days) of any month."
+   "The predictors are the two rebalancing signals, momentum, the previous day's return, and control variables."
   ],
   "source": "Section 2.1.1 · p. 16 (PDF p. 18)",
-  "tags": []
+  "tags": [],
+  "note": "A predictor is something used to forecast. Control variables are other factors included so that their effect is not mistaken for the effect of rebalancing."
  },
  {
   "id": "05-04",
@@ -1013,6 +825,7 @@ window.CARDS = [
   ],
   "source": "Section 2.1.1 · p. 16, 18 (PDF p. 18, 20)",
   "tags": [],
+  "note": "Correlation measures how closely two things move together, from -100% to 100%.",
   "a": {
    "label": "Rebalancing signals",
    "text": "Negatively predict next-day cross-asset returns: when stocks outperform bonds, stocks become overweight and need to be sold."
@@ -1032,8 +845,11 @@ window.CARDS = [
    "Fast momentum averages the signs of trailing 1 to 10 daily excess returns; medium uses 11 to 20 days; slow uses 21, 42, 63, 126, and 252 days.",
    "The fast signal lacks predictive power in their specification, so their momentum signal averages the medium and slow signals."
   ],
-  "source": "Section 2.1.1, footnote 14 · p. 16 (PDF p. 18)",
-  "tags": []
+  "source": "Section 2.1.1, footnote 14; Appendix Table D.3 · p. 16 (PDF p. 18)",
+  "tags": [],
+  "image": "tableD3.png",
+  "caption": "Table D.3: Cross-Asset Predictive Regressions: Dissecting Momentum. Estimates for the multivariate predictive regression. Momentum fast, medium and slow enter as three distinct regressors. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 62)",
+  "note": "In plain words: momentum is measured by looking at whether stocks beat bonds over various past windows and averaging the answers. The \"sign\" of a return is whether it was positive or negative."
  },
  {
   "id": "05-06",
@@ -1046,7 +862,8 @@ window.CARDS = [
    "Sentiment: the daily news-based sentiment index of Shapiro, Sudhof, and Wilson (2022)."
   ],
   "source": "Section 2.1.1 · p. 16 (PDF p. 18)",
-  "tags": []
+  "tags": [],
+  "note": "Implied volatility is how much price movement option prices suggest the market expects."
  },
  {
   "id": "05-07",
@@ -1055,14 +872,15 @@ window.CARDS = [
   "title": "Table 1: the main result",
   "lines": [
    "In Column (1), both Threshold and Calendar signals significantly predict future daily cross-asset returns, with t-statistics around 4.",
-   "Both signs are negative: when stocks outperform bonds, stocks become overweight and need to be sold.",
-   "For Calendar, the relevant row is Calendar*week4: the Calendar signal interacted with the last-week dummy.",
+   "Both signs are negative.",
+   "In the table, the significant Calendar coefficient is in the Calendar*week4 row: the Calendar signal interacted with a dummy for the last week (5 days) of the month.",
    "The regressions use 6,226 daily observations."
   ],
   "source": "Section 2.1.1, Table 1 · p. 17-18 (PDF p. 19-20)",
   "tags": [],
   "image": "table1.png",
-  "caption": "Table 1: Cross-Asset Predictive Regressions. Estimates for the multivariate predictive regression. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17."
+  "caption": "Table 1: Cross-Asset Predictive Regressions. Estimates for the multivariate predictive regression. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17.",
+  "note": "\"Significantly\" means unlikely to be a chance result. Standard errors measure how uncertain an estimate is; heteroskedasticity-consistent ones stay valid when the amount of noise changes over time."
  },
  {
   "id": "05-08",
@@ -1074,7 +892,8 @@ window.CARDS = [
    "This exerts downward pressure on cross-asset returns."
   ],
   "source": "Section 2.1.1 · p. 18 (PDF p. 20)",
-  "tags": []
+  "tags": [],
+  "note": "A contrarian trades against the recent move: selling what rose and buying what fell."
  },
  {
   "id": "05-09",
@@ -1087,7 +906,8 @@ window.CARDS = [
    "But the two rebalancing signals remain strong predictors alongside momentum, including when all regressors are included jointly in Column (5)."
   ],
   "source": "Section 2.1.1 · p. 18 (PDF p. 20)",
-  "tags": []
+  "tags": [],
+  "note": "A regressor is any variable used in a regression to explain the outcome. \"Jointly\" means all at the same time."
  },
  {
   "id": "05-10",
@@ -1100,7 +920,8 @@ window.CARDS = [
   ],
   "source": "Section 2.1.1 · p. 18 (PDF p. 20)",
   "tags": [],
-  "number": "about 20 bps"
+  "number": "about 20 bps",
+  "note": "A standard deviation is a measure of how much a number usually varies. A one-standard-deviation change is a typical-sized move in the signal."
  },
  {
   "id": "05-11",
@@ -1112,6 +933,7 @@ window.CARDS = [
   ],
   "source": "Section 2.1.1 · p. 18 (PDF p. 20)",
   "tags": [],
+  "note": "FEARS is an index of investor fear built from internet searches. A dividend payout is cash that companies pay to shareholders.",
   "a": {
    "label": "Rebalancing signals",
    "text": "About 20 bps (Threshold) and 19.2 bps (Calendar) in next-day cross-asset returns for a one-standard-deviation change."
@@ -1128,11 +950,11 @@ window.CARDS = [
   "title": "It works in both directions",
   "lines": [
    "Positive signal values significantly predict future negative returns, and negative values significantly predict future positive returns.",
-   "So predictability is not concentrated in bad times.",
-   "The predictability associated with Threshold is stronger when the signal magnitude is larger."
+   "So predictability is not concentrated in bad times."
   ],
   "source": "Section 2.1.1 · p. 18-19 (PDF p. 20-21)",
-  "tags": []
+  "tags": [],
+  "note": "In plain words: when stocks are above target, stocks tend to do worse than bonds the next day; when stocks are below target, they tend to do better than bonds. So the effect is not something that shows up only in bad times."
  },
  {
   "id": "05-13",
@@ -1145,7 +967,10 @@ window.CARDS = [
    "Appendix Table D.5 uses changes in the control variables and leads to similar results."
   ],
   "source": "Section 2.1.1, footnote 16 · p. 18 (PDF p. 20)",
-  "tags": []
+  "tags": [],
+  "image": "tableD4.png",
+  "caption": "Table D.4: Cross-Asset Predictive Regressions Using Index Returns. Estimates for the multivariate predictive regression. Ret is the difference between S&P 500 Index and Bloomberg Aggregate Bond Index returns. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 63)",
+  "note": "An index is a calculated average of many prices. A futures contract is a tradable agreement tied to such an index. The check asks whether the result depends on which of the two is used."
  },
  {
   "id": "05-14",
@@ -1158,7 +983,8 @@ window.CARDS = [
    "Price impact is estimated over periods when rebalancing trades are expected to occur."
   ],
   "source": "Section 2.1.1 · p. 19 (PDF p. 21)",
-  "tags": []
+  "tags": [],
+  "note": "Price impact is how far a trade itself pushes the price against the trader."
  },
  {
   "id": "05-15",
@@ -1166,12 +992,13 @@ window.CARDS = [
   "type": "number",
   "title": "Cost of Calendar rebalancing",
   "lines": [
-   "For the Calendar strategy the paper computes: price impact x average trade size x trades per year = 0.39 x 1% x 12, or about 5 bps.",
-   "Footnote 18 adds that a Calendar rebalancer trading four business days before month-end would incur a cost of roughly 9 bps."
+   "For the Calendar strategy the paper computes 0.39 x 1% x 12, or about 5 bps.",
+   "Footnote 18 adds that a Calendar rebalancer trading on day T - 4 would incur a cost of roughly 9 bps. The sentence before it cites Etula et al. (2020): pension funds must sell securities at least four business days before month-end to meet benefit payments."
   ],
   "source": "Section 2.1.1 · p. 19 (PDF p. 21)",
   "tags": [],
-  "number": "about 5 bps a year"
+  "number": "about 5 bps a year",
+  "note": "In plain words: yearly cost = price impact x typical trade size x trades per year. The price impact, 0.39, is the size of the estimated regression coefficient with its minus sign dropped; the typical trade is 1% of the portfolio; there are 12 trades a year. 0.39 x 1 x 12 = 4.68, which the paper rounds to about 5 bps, that is 0.05% of the portfolio per year."
  },
  {
   "id": "05-16",
@@ -1184,7 +1011,8 @@ window.CARDS = [
   ],
   "source": "Section 2.1.1 · p. 19 (PDF p. 21)",
   "tags": [],
-  "number": "6 to 27 bps a year"
+  "number": "6 to 27 bps a year",
+  "note": "Annualized means expressed per year."
  },
  {
   "id": "05-17",
@@ -1196,7 +1024,8 @@ window.CARDS = [
    "The authors use this number in their later calculations."
   ],
   "source": "Section 2.1.1 · p. 19 (PDF p. 21)",
-  "tags": []
+  "tags": [],
+  "note": "In plain words: 8 bps a year is 0.08%, or $8 a year for every $10,000 invested."
  },
  {
   "id": "05-18",
@@ -1211,7 +1040,8 @@ window.CARDS = [
   "source": "Section 2.1.1 · p. 19 (PDF p. 21)",
   "tags": [
    "limitation"
-  ]
+  ],
+  "note": "Discretion means freedom to choose when and how to trade."
  },
  {
   "id": "05-19",
@@ -1219,10 +1049,12 @@ window.CARDS = [
   "type": "compare",
   "title": "8 bps in context",
   "lines": [
-   "The authors say this implies mechanical rebalancing is nearly three times as costly as accessing these markets in the first place."
+   "The authors say this implies mechanical rebalancing is nearly three times as costly as accessing these markets in the first place.",
+   "The introduction adds that because the costs recur annually, their true present value is substantially larger."
   ],
-  "source": "Section 2.1.1 · p. 19-20 (PDF p. 21-22)",
+  "source": "Section 2.1.1; last sentence from the Introduction, p. 3 · p. 19-20 (PDF p. 21-22)",
   "tags": [],
+  "note": "Investing passively means simply tracking an index, without trying to beat it.",
   "a": {
    "label": "Mechanical rebalancing",
    "text": "Approximately 8 bps per year (the authors' estimate)."
@@ -1242,7 +1074,8 @@ window.CARDS = [
    "Footnote 19: according to the Investment Company Institute (ICI), total U.S. retirement assets reached $45.8 trillion as of June 30, 2025."
   ],
   "source": "Section 2.1.1 · p. 20 (PDF p. 22)",
-  "tags": []
+  "tags": [],
+  "note": "TDF = target date fund. Balanced funds hold a set mix of stocks and bonds."
  },
  {
   "id": "05-21",
@@ -1258,7 +1091,8 @@ window.CARDS = [
   "tags": [],
   "number": "0.6 bps",
   "image": "figD5.png",
-  "caption": "Figure D.5: Economic Costs of Random Monthly Rebalancing. Distribution of economic costs for a portfolio that rebalances once per month on a randomly selected day. The strategy is simulated 10,000 times. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 59)"
+  "caption": "Figure D.5: Economic Costs of Random Monthly Rebalancing. Distribution of economic costs for a portfolio that rebalances once per month on a randomly selected day. The strategy is simulated 10,000 times. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 59)",
+  "note": "A simulation repeats a made-up scenario many times on a computer to see the range of outcomes. The median is the middle value. The paper's text and its figure legend differ in sign (0.6 against -0.6); in both cases the number is close to zero."
  },
  {
   "id": "05-22",
@@ -1270,7 +1104,8 @@ window.CARDS = [
    "Random dates were deliberately allowed to fall within the final week of the month. When the final week is excluded, the resulting costs are even smaller (footnote 20)."
   ],
   "source": "Section 2.1.1 · p. 20 (PDF p. 22)",
-  "tags": []
+  "tags": [],
+  "note": "\"All else equal\" means changing only this one thing and nothing else."
  },
  {
   "id": "05-23",
@@ -1284,7 +1119,8 @@ window.CARDS = [
   ],
   "source": "Section 2.1.1 · p. 20 (PDF p. 22)",
   "tags": [],
-  "number": "about $16 billion a year"
+  "number": "about $16 billion a year",
+  "note": "In plain words: 8 bps (0.08%) of $20 trillion is $16 billion a year. The authors estimate the assets involved may be more than $20 trillion, so this is their approximate figure."
  },
  {
   "id": "05-24",
@@ -1298,7 +1134,8 @@ window.CARDS = [
    "An estimated $2.3 trillion in private DB plans and $4.8 trillion in IRAs may be allocated to public equity and debt."
   ],
   "source": "Section 2.1.1, footnote 21 · p. 20 (PDF p. 22)",
-  "tags": []
+  "tags": [],
+  "note": "DB = defined benefit plan: a pension that promises a set payment in retirement, so the fund carries the investment risk. DC = defined contribution plan: the saver pays into an account and gets whatever it grows to. IRA = individual retirement account, a personal retirement savings account. Public and private refer to government and company employers."
  },
  {
   "id": "05-25",
@@ -1310,6 +1147,7 @@ window.CARDS = [
   ],
   "source": "Section 2.1.1 · p. 20-21 (PDF p. 22-23)",
   "tags": [],
+  "note": "Index reconstitution is the periodic change in which stocks belong to an index.",
   "a": {
    "label": "Rebalancing (this paper)",
    "text": "Approximately $16 billion per year."
@@ -1331,7 +1169,8 @@ window.CARDS = [
   ],
   "source": "Section 2.1.1 · p. 21 (PDF p. 23)",
   "tags": [],
-  "number": "almost $200"
+  "number": "almost $200",
+  "note": "In plain words: $16 billion a year, divided among roughly two-thirds of 127 million households, comes to almost $200 each."
  },
  {
   "id": "05-27",
@@ -1344,7 +1183,8 @@ window.CARDS = [
    "The paper cites Grossman and Miller (1988) and De Long, Shleifer, Summers, and Waldmann (1990) as early work, and Vayanos and Vila (2021) and Gabaix and Koijen (2021) as recent work."
   ],
   "source": "Section 2.1.2 · p. 21 (PDF p. 23)",
-  "tags": []
+  "tags": [],
+  "note": "Fundamentals are what determines an asset's underlying value, such as company profits. Uninformed trades are trades not based on news about that value."
  },
  {
   "id": "05-28",
@@ -1358,7 +1198,8 @@ window.CARDS = [
   "source": "Section 2.1.2, Figure 4 · p. 21-22 (PDF p. 23-24)",
   "tags": [],
   "image": "fig4.png",
-  "caption": "Figure 4: Rebalancing and Horizon of Cross-Asset Return Predictability. Coefficient estimates and 95% confidence intervals for Threshold and Calendar signals. Confidence bands are computed using Hodrick (1992) standard errors. Daily observations, 1997-09-10 to 2023-03-17."
+  "caption": "Figure 4: Rebalancing and Horizon of Cross-Asset Return Predictability. Coefficient estimates and 95% confidence intervals for Threshold and Calendar signals. Confidence bands are computed using Hodrick (1992) standard errors. Daily observations, 1997-09-10 to 2023-03-17.",
+  "note": "A point estimate is the single best estimate. A confidence interval is a range built so that it would contain the true value in most repeated samples (here 95%). The trough is the lowest point: here, the day on which the estimated price effect is most negative. \"Statistically indistinguishable from zero at the 5% level\" means the effect can no longer be told apart from no effect. Reverting means the price move being undone."
  },
  {
   "id": "05-29",
@@ -1373,7 +1214,8 @@ window.CARDS = [
   "source": "Section 2.1.2 · p. 21-22 (PDF p. 23-24)",
   "tags": [
    "limitation"
-  ]
+  ],
+  "note": "In plain words: measuring over a longer window makes the estimates less precise, but they suggest the price move is fully undone within less than two months."
  },
  {
   "id": "05-30",
@@ -1387,7 +1229,8 @@ window.CARDS = [
   "source": "Section 2.1.2 · p. 22 (PDF p. 24)",
   "tags": [
    "future"
-  ]
+  ],
+  "note": "\"In the cross-section\" means across individual stocks. \"Market-level\" means the market as a whole."
  },
  {
   "id": "05-31",
@@ -1402,7 +1245,8 @@ window.CARDS = [
   "source": "Section 2.1.3; Appendix Table D.7 · p. 22-23 (PDF p. 24-25)",
   "tags": [],
   "image": "tableD7.png",
-  "caption": "Table D.7: Cross-Asset Predictive Regressions: Different Portfolio Weights. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 66)"
+  "caption": "Table D.7: Cross-Asset Predictive Regressions: Different Portfolio Weights. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 66)",
+  "note": "In plain words: changing the assumed mix, for example to 86% stocks and 14% bonds, changes the size of the numbers in a predictable way, but not whether the effect is there."
  },
  {
   "id": "05-32",
@@ -1414,6 +1258,9 @@ window.CARDS = [
   ],
   "source": "Section 2.1.3; Appendix Table D.8 · p. 23 (PDF p. 25)",
   "tags": [],
+  "image": "tableD8.png",
+  "caption": "Table D.8: Cross-Asset Predictive Regressions: State-Dependent Effects. Estimates for the multivariate predictive regression. Threshold Small and Threshold Large correspond to the Threshold signal when its absolute value is below and above its median, respectively. Threshold⊥ denotes the Threshold signal orthogonalized with respect to Momentum. The small \"67\" printed over the bottom row is the PDF's page number, not data. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 67)",
+  "note": "The median is the middle value, so half of the days count as large deviations and half as small. Return autocorrelation means returns being related to their own recent past.",
   "a": {
    "label": "Threshold Large",
    "text": "Periods when the signal's absolute value is above its median. Generates statistically significant predictability."
@@ -1434,7 +1281,8 @@ window.CARDS = [
    "The concern about autocorrelation does not apply to the Calendar signal, which exploits a seasonal pattern."
   ],
   "source": "Section 2.1.3; Appendix Table D.8 · p. 23-24 (PDF p. 25-26)",
-  "tags": []
+  "tags": [],
+  "note": "Orthogonalized means the part that momentum can explain has been removed. Autocorrelation is the same idea as serial correlation: today's value being related to earlier values."
  },
  {
   "id": "05-34",
@@ -1447,7 +1295,10 @@ window.CARDS = [
    "Results remain largely unchanged, suggesting the findings reflect a distinct dimension of return predictability."
   ],
   "source": "Section 2.1.3; Appendix Table D.9 · p. 24 (PDF p. 26)",
-  "tags": []
+  "tags": [],
+  "image": "tableD9.png",
+  "caption": "Table D.9: Cross-Asset Predictive Regressions: Alternative Controls. Estimates for the multivariate predictive regression. raBEX and uncBEX are the risk aversion and economic uncertainty indexes of Bekaert, Engstrom, and Xu (2022); FEARS is the index of Da, Engelberg, and Gao (2015); ARA is the aggregate retail attention index of Da et al. (2025). Daily observations. (Appendix, p. 68)",
+  "note": "In plain words: the authors swap in different measures of uncertainty and sentiment, and add a measure of small-investor attention, to see whether one of them is the real explanation. The rebalancing result is largely unchanged, which suggests it is a separate effect."
  },
  {
   "id": "05-35",
@@ -1461,7 +1312,10 @@ window.CARDS = [
    "Adding either or both does not change the interpretation of the Threshold and Calendar signals. Short-term reversal is not significant in the joint regression, suggesting the rebalancing proxies capture its effect."
   ],
   "source": "Section 2.1.3; Appendix Table D.10 · p. 24-25 (PDF p. 26-27)",
-  "tags": []
+  "tags": [],
+  "image": "tableD10.png",
+  "caption": "Table D.10: Cross-Asset Predictive Regressions: The Role of Reversal. Estimates for the multivariate predictive regression. Short-Term Reversal are the trailing 5-day returns; Long-Term Reversal are the trailing 5-year returns with the last year skipped. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 69)",
+  "note": "In plain words: reversal is the general tendency of prices to bounce back after a move. The authors check that their signals are not just that tendency under another name."
  },
  {
   "id": "05-36",
@@ -1474,18 +1328,26 @@ window.CARDS = [
    "It is statistically insignificant and does not affect the predictability of the rebalancing signals."
   ],
   "source": "Section 2.1.3, footnote 24; Appendix Table D.11 · p. 25 (PDF p. 27)",
-  "tags": []
+  "tags": [],
+  "image": "tableD11.png",
+  "caption": "Table D.11: Cross-Asset Predictive Regressions: End-of-Month Reversal. Estimates for the multivariate predictive regression. EoM Rev is constructed as in Graziani (2024). Columns (1) to (3): S&P 500 futures excess returns minus 10-year Treasury note futures excess returns; Column (4): S&P 500 futures; Column (5): 10-year Treasury note futures. Daily observations. (Appendix, p. 70)",
+  "note": "The close is the last price of the trading day."
  },
  {
-  "id": "06-01",
+  "id": "06-04",
   "section": "Who trades",
   "type": "idea",
-  "title": "From prices to actual trades",
+  "title": "Four datasets, one figure",
   "lines": [
-   "The authors use four datasets to directly examine how their rebalancing signals relate to investors' trades."
+   "The authors use four datasets to directly examine how their rebalancing signals relate to investors' trades.",
+   "Figure 5 shows the four groups: CFTC hedgers and speculators (2006-2023), CFTC asset managers and leveraged funds (2009-2011), ANcerno (1999-2011), and ICI (2007-2023).",
+   "The next cards go through each group."
   ],
-  "source": "Section 2.2 · p. 25 (PDF p. 27)",
-  "tags": []
+  "source": "Section 2.2, Figure 5 · p. 25-26 (PDF p. 27-28)",
+  "tags": [],
+  "image": "fig5.png",
+  "caption": "Figure 5: Rebalancing Signals and Trading Positions. The correlation between various institutional investors' trades and (lagged) rebalancing signals.",
+  "note": "Lagged means taken from an earlier date, so the signal comes before the trades it is compared with."
  },
  {
   "id": "06-02",
@@ -1516,20 +1378,6 @@ window.CARDS = [
   "note": "Open interest is the total number of futures contracts outstanding. The paper gives this definition."
  },
  {
-  "id": "06-04",
-  "section": "Who trades",
-  "type": "idea",
-  "title": "Figure 5: who is on which side",
-  "lines": [
-   "The figure has four groups: CFTC hedgers and speculators (2006-2023), CFTC asset managers and leveraged funds (2009-2011), ANcerno (1999-2011), and ICI (2007-2023).",
-   "The next cards go through each group."
-  ],
-  "source": "Section 2.2, Figure 5 · p. 26 (PDF p. 28)",
-  "tags": [],
-  "image": "fig5.png",
-  "caption": "Figure 5: Rebalancing Signals and Trading Positions. The correlation between various institutional investors' trades and (lagged) rebalancing signals."
- },
- {
   "id": "06-05",
   "section": "Who trades",
   "type": "compare",
@@ -1539,6 +1387,7 @@ window.CARDS = [
   ],
   "source": "Section 2.2 · p. 26 (PDF p. 28)",
   "tags": [],
+  "note": "In plain words: hedgers trade the way a rebalancer would, and speculators trade the other way.",
   "a": {
    "label": "Hedgers",
    "text": "Future hedger positions are negatively related to both signals. When equities are overweight (underweight) relative to bonds, hedgers sell (buy) equities."
@@ -1559,7 +1408,8 @@ window.CARDS = [
    "According to the CFTC, the dataset captures at least 80% of open interest in futures markets."
   ],
   "source": "Section 2.2 · p. 26 (PDF p. 28)",
-  "tags": []
+  "tags": [],
+  "note": "A net position change is buying minus selling over the period."
  },
  {
   "id": "06-07",
@@ -1571,6 +1421,7 @@ window.CARDS = [
   ],
   "source": "Section 2.2 · p. 26-27 (PDF p. 28-29)",
   "tags": [],
+  "note": "A commodity trading advisor is a type of manager that trades futures. Taking the opposite side means buying what the others sell, and selling what they buy.",
   "a": {
    "label": "Asset managers",
    "text": "Include pension funds, endowments, insurance companies, mutual funds, and portfolio/investment managers whose clients are primarily institutional. On average they sell equities and buy bonds when equities are overweight."
@@ -1589,12 +1440,13 @@ window.CARDS = [
    "The CFTC data are available only at weekly frequency, so they aggregate substantial within-week dynamics.",
    "Hedge funds that trade in the same direction as pensions for a few days and then unwind would appear as providing liquidity over the full week.",
    "So the authors say the evidence should not be interpreted as ruling out front-running or other short-horizon strategies.",
-   "They say some hedge funds act as liquidity providers to pensions, while others may be aligned with them at higher frequencies that their data cannot detect."
+   "They say the results remain broadly consistent with viewing the two signals as capturing rebalancing activity, where some hedge funds act as liquidity providers to pensions, while others may be aligned with them at higher frequencies that their data cannot detect."
   ],
   "source": "Section 2.2 · p. 27 (PDF p. 29)",
   "tags": [
    "limitation"
-  ]
+  ],
+  "note": "A liquidity provider is someone willing to take the other side of a trade. To unwind is to close a position."
  },
  {
   "id": "06-09",
@@ -1607,7 +1459,8 @@ window.CARDS = [
    "The authors use January 1999 to September 2011, the years in which pension plan sponsors can be identified, and only trades in S&P 500 constituents."
   ],
   "source": "Section 2.2 · p. 27 (PDF p. 29)",
-  "tags": []
+  "tags": [],
+  "note": "CRSP is a standard research database of U.S. stock prices and trading. Constituents are the stocks that make up an index."
  },
  {
   "id": "06-10",
@@ -1623,7 +1476,8 @@ window.CARDS = [
   "source": "Section 2.2 · p. 27 (PDF p. 29)",
   "tags": [
    "limitation"
-  ]
+  ],
+  "note": "In plain words: a buy ratio above one half means these institutions bought more than they sold."
  },
  {
   "id": "06-11",
@@ -1636,7 +1490,8 @@ window.CARDS = [
    "On average, when equities are overweight relative to bonds, mutual funds sell equities and buy bonds."
   ],
   "source": "Section 2.2 · p. 27-28 (PDF p. 29-30)",
-  "tags": []
+  "tags": [],
+  "note": "Net flows are money put into funds minus money taken out."
  },
  {
   "id": "06-12",
@@ -1650,18 +1505,8 @@ window.CARDS = [
   ],
   "source": "Section 2.3 · p. 28 (PDF p. 30)",
   "tags": [],
-  "number": "16 pensions, about $2 trillion"
- },
- {
-  "id": "06-13",
-  "section": "Who trades",
-  "type": "idea",
-  "title": "What the pensions said about their rules",
-  "lines": [
-   "Based on the information gathered, all pensions had systematic rebalancing procedures, with some variation across Calendar- and Threshold-based approaches."
-  ],
-  "source": "Section 2.3 · p. 28 (PDF p. 30)",
-  "tags": []
+  "number": "16 pensions, about $2 trillion",
+  "note": "CIO = chief investment officer, the person in charge of a fund's investment decisions."
  },
  {
   "id": "06-14",
@@ -1685,21 +1530,21 @@ window.CARDS = [
    "One pension remarked: \"It is easier for us to task our alpha desk with addressing this predictability than to try to convince our investment committee to change our rebalancing policy.\""
   ],
   "source": "Section 2.3 · p. 28 (PDF p. 30)",
-  "tags": []
+  "tags": [],
+  "note": "An alpha desk is the team inside a fund that tries to earn extra return through active trading. The investment committee is the group that sets the fund's rules."
  },
  {
   "id": "06-16",
   "section": "Who trades",
   "type": "idea",
-  "title": "Roundtable summary",
+  "title": "What the authors take from the roundtable",
   "lines": [
-   "All pensions in the roundtable sample rebalance mechanically based on Calendar and Threshold rules.",
-   "They understand these policies induce predictability and believe that traders will front-run their rebalancing.",
-   "At least some of the funds appear to front-run their own and their peers' rebalancing.",
-   "The funds perceive changing rebalancing policies as very challenging given institutional constraints."
+   "The authors summarise: all pensions in the roundtable sample rebalance mechanically based on Calendar and Threshold rules.",
+   "At least some of the funds appear to front-run their own and their peers' rebalancing."
   ],
   "source": "Section 2.3 · p. 28-29 (PDF p. 30-31)",
-  "tags": []
+  "tags": [],
+  "note": "\"Mechanically\" means following a fixed rule, without case-by-case judgment."
  },
  {
   "id": "06-17",
@@ -1710,7 +1555,8 @@ window.CARDS = [
    "In a March 2024 episode of the podcast Flirting with Models, an executive at one of the world's largest hedge funds described a front-running rebalancing strategy as an example of a widely used systematic portfolio approach."
   ],
   "source": "Section 2.3, footnote 26 · p. 28 (PDF p. 30)",
-  "tags": []
+  "tags": [],
+  "note": "Systematic means rule-based, as opposed to decided case by case."
  },
  {
   "id": "07-01",
@@ -1735,7 +1581,8 @@ window.CARDS = [
    "The authors say that, despite a correlation higher than 60%, the signals capture two distinct rebalancing pressures."
   ],
   "source": "Section 3.1, Table 2 Panel A · p. 29-31 (PDF p. 31-33)",
-  "tags": []
+  "tags": [],
+  "note": "In plain words: the Calendar signal predicts returns only near the end of the month, while this restriction does not hold for the Threshold signal. So the two pick up different kinds of rebalancing."
  },
  {
   "id": "07-03",
@@ -1743,12 +1590,14 @@ window.CARDS = [
   "type": "idea",
   "title": "Other weeks of the month",
   "lines": [
-   "Month-end predictability is strongest.",
-   "The authors also find statistically significant predictability in weeks 1 and 3, but there the predictive coefficient is positive.",
+   "Besides month-end, the authors find statistically significant predictability in weeks 1 and 3, but there the predictive coefficient is positive.",
    "They say this is consistent with a reversal of rebalancing pressures."
   ],
   "source": "Section 3.1, footnote 27; Appendix Table D.12 · p. 29 (PDF p. 31)",
-  "tags": []
+  "tags": [],
+  "image": "tableD12.png",
+  "caption": "Table D.12: Cross-Asset Predictive Regressions: Calendar Effects Across Weeks. Estimates for the multivariate predictive regression. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 71)",
+  "note": "A coefficient is the estimated size and direction of the effect. At month-end it is negative: a high signal (stocks above target) is followed by stocks doing worse than bonds. In weeks 1 and 3 it is positive: a high signal is followed by stocks doing better than bonds. The authors read this as consistent with the earlier price push being undone."
  },
  {
   "id": "07-04",
@@ -1759,12 +1608,14 @@ window.CARDS = [
    "Panel B splits the sample into the first, second, and third months of each quarter.",
    "The Threshold coefficient is -0.2723 in first months, -0.4153 in second months, and -0.5845 in third months.",
    "The Calendar x week4 coefficient is -0.2509, -0.3487, and -0.3400.",
+   "In the table, the two first-month estimates are not marked as statistically significant.",
    "The authors conclude that the predictive power and economic significance of rebalancing signals increase toward end-of-quarter."
   ],
   "source": "Section 3.1, Table 2 · p. 30-31 (PDF p. 32-33)",
   "tags": [],
   "image": "table2.png",
-  "caption": "Table 2: Seasonal Patterns. Estimates for the multivariate predictive regression. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17."
+  "caption": "Table 2: Seasonal Patterns. Estimates for the multivariate predictive regression. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17.",
+  "note": "A coefficient is the estimated size of the effect. Here a more negative coefficient means a stronger effect in the direction the authors expect."
  },
  {
   "id": "07-05",
@@ -1777,7 +1628,8 @@ window.CARDS = [
    "In the opening of Section 3 they say these patterns align with month- or quarter-end trades driven by liquidity needs or benchmark tracking considerations rather than risk or behavioral factors."
   ],
   "source": "Section 3 (opening) and Section 3.1 · p. 29, 31 (PDF p. 31, 33)",
-  "tags": []
+  "tags": [],
+  "note": "Benchmark tracking means keeping a portfolio close to the reference portfolio it is measured against."
  },
  {
   "id": "07-06",
@@ -1785,14 +1637,14 @@ window.CARDS = [
   "type": "idea",
   "title": "Test 2: stocks and bonds separately",
   "lines": [
-   "If the signals are valid proxies for rebalancing, they should negatively predict equity excess returns and positively predict bond excess returns.",
    "As expected, when stocks are overweight, future stock returns are lower while future bond returns are higher, and vice versa.",
    "The effect is statistically significant for both rebalancing proxies, even after including controls."
   ],
   "source": "Section 3.2, Table 3 · p. 31-32 (PDF p. 33-34)",
   "tags": [],
   "image": "table3.png",
-  "caption": "Table 3: Dissecting Cross-Asset Return Predictability. Ret is the S&P 500 futures excess returns (first two columns) or 10-y Treasury note futures excess returns (last two columns). Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17."
+  "caption": "Table 3: Dissecting Cross-Asset Return Predictability. Ret is the S&P 500 futures excess returns (first two columns) or 10-y Treasury note futures excess returns (last two columns). Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17.",
+  "note": "In plain words: the effect appears in each market separately, with stocks and bonds moving in opposite directions, as rebalancing would predict."
  },
  {
   "id": "07-07",
@@ -1804,6 +1656,7 @@ window.CARDS = [
   ],
   "source": "Section 3.2 · p. 31-33 (PDF p. 33-35)",
   "tags": [],
+  "note": "In plain words: a typical-sized fall in the signal is followed the next day by stocks gaining roughly 0.16% and bonds losing a few hundredths of a percent.",
   "a": {
    "label": "Stocks",
    "text": "A one-standard-deviation decrease in the Threshold (Calendar) signal corresponds to an increase in equity returns of about 15.9 bps (16.9 bps) over the next trading day."
@@ -1821,11 +1674,12 @@ window.CARDS = [
   "lines": [
    "The authors give reasons to believe the signals were less relevant prior to the 2000s.",
    "First, portfolios are more diversified today, and higher diversification should imply more rebalancing.",
-   "Second, liquidity needs have changed, requiring pension funds to regularly sell assets to pay member benefits.",
+   "Second, liquidity needs have changed, requiring pension funds to regularly sell assets to pay member benefits at the beginning of each month.",
    "Third, the TDF industry's growth may have contributed."
   ],
   "source": "Section 3.3 · p. 33 (PDF p. 35)",
-  "tags": []
+  "tags": [],
+  "note": "Diversified means spread across different kinds of assets."
  },
  {
   "id": "07-09",
@@ -1838,7 +1692,8 @@ window.CARDS = [
    "Since TDFs inherently engage in rebalancing, they would expect stronger rebalancing pressures in recent years."
   ],
   "source": "Section 3.3 · p. 33 (PDF p. 35)",
-  "tags": []
+  "tags": [],
+  "note": "A default option is what a saver gets automatically if they make no choice."
  },
  {
   "id": "07-10",
@@ -1851,13 +1706,14 @@ window.CARDS = [
    "Due to changing demographics, most U.S. DB pension funds began experiencing negative cash flows by the early 2000s."
   ],
   "source": "Section 3.3, footnotes 30-31 · p. 33 (PDF p. 35)",
-  "tags": []
+  "tags": [],
+  "note": "Negative cash flows means more money paid out than coming in."
  },
  {
   "id": "07-11",
   "section": "Validation",
   "type": "idea",
-  "title": "Table 4: six decades of data",
+  "title": "Table 4: long-term evidence",
   "lines": [
    "The authors use a longer dataset and split it at September 10, 1997.",
    "Over the past approximately 30 years, the rebalancing coefficients are both quantitatively large and statistically significant.",
@@ -1866,7 +1722,8 @@ window.CARDS = [
   "source": "Section 3.3, Table 4 · p. 33-35 (PDF p. 35-37)",
   "tags": [],
   "image": "table4.png",
-  "caption": "Table 4: Long-Term Evidence. Ret is the difference between daily U.S. equity total returns from Kenneth French's database and daily 10-year Treasury note total returns. The data spans from 1961-06-16 to 2023-03-17. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations."
+  "caption": "Table 4: Long-Term Evidence. Ret is the difference between daily U.S. equity total returns from Kenneth French's database and daily 10-year Treasury note total returns. The data spans from 1961-06-16 to 2023-03-17. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations.",
+  "note": "In plain words: the effect is large and statistically clear in roughly the last 30 years; in the four decades before, it cannot be told apart from zero."
  },
  {
   "id": "07-12",
@@ -1878,6 +1735,7 @@ window.CARDS = [
   ],
   "source": "Section 3.3, Table 4, footnote 32 · p. 34-35 (PDF p. 36-37)",
   "tags": [],
+  "note": "A coefficient value near zero means almost no effect.",
   "a": {
    "label": "1961-1997",
    "text": "Threshold coefficient -0.0157. Calendar x week4 coefficient -0.0284. 8,870 observations."
@@ -1907,7 +1765,7 @@ window.CARDS = [
   "type": "idea",
   "title": "A falsification test: value vs. growth",
   "lines": [
-   "Institutional investors do not generally target allocations between value and growth stocks.",
+   "Institutional investors do not generally set target allocations between value and growth stocks.",
    "So the authors expect the signals to be insignificant predictors of excess returns between the Russell 1000 Value and Russell 1000 Growth indices."
   ],
   "source": "Section 3.4 · p. 35 (PDF p. 37)",
@@ -1926,6 +1784,7 @@ window.CARDS = [
   "tags": [],
   "image": "table5.png",
   "caption": "Table 5: Rebalancing across Equity Indices. Column (1) predicts the returns of the Russell 1000 Index in excess of the Russell 2000 Index. Column (2) predicts the returns of the Russell 1000 Value Index in excess of the Russell 1000 Growth Index. Daily observations, 2006-08-17 to 2023-03-17.",
+  "note": "In plain words: the signals work where funds may hold targets (large against small companies) and show nothing where they generally do not (value against growth), as the rebalancing explanation predicts.",
   "a": {
    "label": "Large vs. small cap",
    "text": "The signals exhibit predictive power consistent with the rebalancing interpretation. Threshold coefficient -0.2054."
@@ -1947,7 +1806,8 @@ window.CARDS = [
    "Since the signals depend on trailing returns, they lag them by one day, noting that this lag might reduce predictive power."
   ],
   "source": "Section 3.5 · p. 36-37 (PDF p. 38-39)",
-  "tags": []
+  "tags": [],
+  "note": "Trailing returns are returns over the recent past. To lag a signal is to use an earlier day's value."
  },
  {
   "id": "07-17",
@@ -1955,7 +1815,7 @@ window.CARDS = [
   "type": "idea",
   "title": "International result",
   "lines": [
-   "Both Threshold and Calendar signal coefficients are negative and significant, with magnitudes similar to those in Table 1.",
+   "Both Threshold and Calendar signal coefficients are negative and significant, with magnitudes similar to those in Table 1. In the table, the negative and significant Calendar coefficient is in the Calendar*week4 row; the plain Calendar row is positive.",
    "The R-squared is approximately 2.5%.",
    "The authors say this evidence suggests that signals based on U.S. equity and bond markets are predictive of international equity returns."
   ],
@@ -1976,7 +1836,8 @@ window.CARDS = [
    "On average, this investor buys equities and sells bonds after bonds have relatively outperformed, and does the reverse after equities have outperformed."
   ],
   "source": "Section 4 · p. 37 (PDF p. 39)",
-  "tags": []
+  "tags": [],
+  "note": "\"Implementable real-time\" means it uses only information available at the moment of trading."
  },
  {
   "id": "08-02",
@@ -1990,7 +1851,8 @@ window.CARDS = [
    "It is multiplied by -1 because a positive Threshold value indicates that the S&P 500 is overweight."
   ],
   "source": "Section 4 · p. 37 (PDF p. 39)",
-  "tags": []
+  "tags": [],
+  "note": "Taking opposite positions means buying one and selling the other, so the bet is on stocks doing better than bonds, or the reverse. Annualized volatility is how much returns vary, expressed per year."
  },
  {
   "id": "08-03",
@@ -2008,27 +1870,16 @@ window.CARDS = [
  {
   "id": "08-04",
   "section": "Front-running",
-  "type": "idea",
+  "type": "compare",
   "title": "Table 6: how the strategy performed",
   "lines": [
-   "Panel A reports annualized excess returns of 10.20% for the strategy, with volatility of 9.17%.",
-   "The text describes this as annualized average returns of approximately 10%, with a Sharpe ratio above 1."
-  ],
-  "source": "Section 4, Table 6 · p. 38-39 (PDF p. 40-41)",
-  "tags": [],
-  "image": "table6.png",
-  "caption": "Table 6: Performance of Front-Running Trading Strategies. Panel A: summary statistics. Panel B: alphas. Panel C: high- and low-friction periods. Means, volatilities, and alphas are expressed in annualized percentage. Daily observations, 1997-09-10 to 2023-03-17."
- },
- {
-  "id": "08-05",
-  "section": "Front-running",
-  "type": "compare",
-  "title": "Sharpe ratios side by side",
-  "lines": [
-   "The paper says the strategy's Sharpe ratio is much higher than the 0.35 and 0.48 of the equity and bond markets during the sample period."
+   "The paper says the strategy's Sharpe ratio is much higher than those of the equity and bond markets during the sample period."
   ],
   "source": "Section 4, Table 6 Panel A · p. 38-39 (PDF p. 40-41)",
   "tags": [],
+  "image": "table6.png",
+  "caption": "Table 6: Performance of Front-Running Trading Strategies. Panel A: summary statistics. Panel B: alphas. Panel C: high- and low-friction periods. Means, volatilities, and alphas are expressed in annualized percentage. Daily observations, 1997-09-10 to 2023-03-17.",
+  "note": "The Sharpe ratio measures return earned per unit of risk; higher is better.",
   "a": {
    "label": "Front-running strategy",
    "text": "Sharpe ratio 1.11. Excess return 10.20% per year, volatility 9.17% per year."
@@ -2048,7 +1899,8 @@ window.CARDS = [
    "Following the conservative assumptions of Harvey et al. (2018), they estimate that the Sharpe ratio net of transaction costs remains close to 1."
   ],
   "source": "Section 4 · p. 39 (PDF p. 41)",
-  "tags": []
+  "tags": [],
+  "note": "Transaction costs are the costs of trading, such as fees and the gap between buying and selling prices. \"Net of\" means after subtracting them."
  },
  {
   "id": "08-07",
@@ -2062,7 +1914,8 @@ window.CARDS = [
   ],
   "source": "Section 4, Table 6 Panel B · p. 38-39 (PDF p. 40-41)",
   "tags": [],
-  "number": "alpha about 9.4% to 9.6% a year"
+  "number": "alpha about 9.4% to 9.6% a year",
+  "note": "Alpha is return that is not explained by standard risk factors. A factor model explains returns using known sources of risk; the four named here are standard ones in finance research."
  },
  {
   "id": "08-08",
@@ -2097,10 +1950,9 @@ window.CARDS = [
   "id": "08-10",
   "section": "Front-running",
   "type": "idea",
-  "title": "Why the profit is not competed away",
+  "title": "Why front-running can be profitable",
   "lines": [
    "The authors say limits to arbitrage are critical for front-running strategies to be profitable.",
-   "As valuations shift, rebalancers must adjust their positions to maintain target allocations.",
    "Constrained liquidity providers cannot fully absorb the rebalancing pressures and instead trade more slowly."
   ],
   "source": "Section 4 · p. 39 (PDF p. 41)",
@@ -2127,10 +1979,12 @@ window.CARDS = [
   "type": "compare",
   "title": "High friction vs. low friction",
   "lines": [
-   "Periods are split at the sample median of each measure. The authors say front-running strategies perform better during high-friction periods, characterized by elevated volatility, low liquidity, and heightened uncertainty."
+   "Periods are split at the sample median of each measure. The authors say front-running strategies perform better during high-friction periods, characterized by elevated volatility, low liquidity, and heightened uncertainty.",
+   "They say this suggests the strategy is more profitable when liquidity providers are more constrained and price impact is larger, consistent with their interpretation."
   ],
   "source": "Section 4, Table 6 Panel C · p. 38, 41 (PDF p. 40, 43)",
   "tags": [],
+  "note": "Friction here means conditions that make trading harder or riskier. Idiosyncratic volatility is price movement specific to individual stocks, not the whole market.",
   "a": {
    "label": "High-friction periods",
    "text": "Strategy returns per year: 15.68% (idiosyncratic volatility), 17.96% (liquidity risk), 16.50% (VIX), 14.85% (MOVE), 15.16% (economic policy uncertainty)."
@@ -2141,30 +1995,18 @@ window.CARDS = [
   }
  },
  {
-  "id": "08-13",
-  "section": "Front-running",
-  "type": "idea",
-  "title": "What that pattern means",
-  "lines": [
-   "The authors say the result suggests the strategy is more profitable when liquidity providers are more constrained and price impact is larger.",
-   "They say this is consistent with their interpretation."
-  ],
-  "source": "Section 4 · p. 41 (PDF p. 43)",
-  "tags": []
- },
- {
   "id": "09-01",
   "section": "Discussion",
   "type": "idea",
-  "title": "Implication 1: fixed rules move prices",
+  "title": "Implication 1: fixed rules can move prices",
   "lines": [
    "Given the economic significance of rebalancing costs, the authors say institutional investors should consider reassessing their rebalancing policies.",
    "The use of deterministic or systematic policies can lead to price impact.",
-   "Much of the institutional industry relies on Calendar or Threshold policies, which increases the likelihood that these investors trade in the same direction at the same time and induces a mechanical predictability in returns that encourages front-running.",
-   "The authors say these pressures will likely intensify as TDFs and other balanced funds come into broader use."
+   "Much of the institutional industry relies on Calendar or Threshold policies, which increases the likelihood that these investors trade in the same direction at the same time and induces a mechanical predictability in returns that encourages front-running."
   ],
   "source": "Section 5 · p. 41 (PDF p. 43)",
-  "tags": []
+  "tags": [],
+  "note": "Deterministic means fixed in advance, with nothing left to chance."
  },
  {
   "id": "09-02",
@@ -2176,7 +2018,8 @@ window.CARDS = [
    "Portfolio managers that tend to minimize tracking risk would immediately evolve their strategies to adjust to new benchmarks."
   ],
   "source": "Section 5 · p. 41 (PDF p. 43)",
-  "tags": []
+  "tags": [],
+  "note": "Tracking risk is the risk of straying from the benchmark."
  },
  {
   "id": "09-03",
@@ -2200,7 +2043,8 @@ window.CARDS = [
    "The authors say these costs represent a clear drag on performance, one that can be mitigated."
   ],
   "source": "Section 5 · p. 41 (PDF p. 43)",
-  "tags": []
+  "tags": [],
+  "note": "Explicit fees are the charges a fund lists. A drag on performance is something that steadily lowers returns."
  },
  {
   "id": "09-05",
@@ -2210,10 +2054,11 @@ window.CARDS = [
   "lines": [
    "All else being equal, the authors say one could envision a cost-mitigating strategy that avoids pre-scheduled rebalancing.",
    "One example is introducing a random component to trade execution (e.g., Huddart, Hughes, and Levine, 2001).",
-   "Their random rebalancing test generates negligible price effects, indicating that a significant share of rebalancing costs arises from concentrated trading on predictable dates."
+   "They say their random rebalancing test indicates that a significant share of rebalancing costs arises from concentrated trading on predictable dates."
   ],
   "source": "Section 5 · p. 42 (PDF p. 44)",
-  "tags": []
+  "tags": [],
+  "note": "Pre-scheduled means fixed in advance. Trade execution is the carrying out of a trade."
  },
  {
   "id": "09-06",
@@ -2229,7 +2074,8 @@ window.CARDS = [
   "tags": [
    "limitation"
   ],
-  "number": "about 35 bps"
+  "number": "about 35 bps",
+  "note": "Tracking error is how far a portfolio's returns stray from its benchmark."
  },
  {
   "id": "09-07",
@@ -2244,7 +2090,8 @@ window.CARDS = [
   "source": "Section 5 · p. 42 (PDF p. 44)",
   "tags": [
    "limitation"
-  ]
+  ],
+  "note": "Liabilities are payments the fund owes. An opportunity cost is what you give up by choosing one option over another."
  },
  {
   "id": "09-08",
@@ -2259,7 +2106,8 @@ window.CARDS = [
   "source": "Section 5 · p. 42-43 (PDF p. 44-45)",
   "tags": [
    "limitation"
-  ]
+  ],
+  "note": "\"Opportunistically\" means choosing the moment freely. Market impact is the price move caused by one's own trade."
  },
  {
   "id": "09-09",
@@ -2285,7 +2133,8 @@ window.CARDS = [
    "One may therefore argue, the authors say, that rebalancing preserves a degree of diversification consistent with investors' risk preferences."
   ],
   "source": "Section 5 · p. 43 (PDF p. 45)",
-  "tags": []
+  "tags": [],
+  "note": "In plain words: without rebalancing, the stock share of a portfolio drifts upward over time, so the portfolio ends up less spread out than planned."
  },
  {
   "id": "09-11",
@@ -2297,7 +2146,7 @@ window.CARDS = [
   ],
   "source": "Section 5, footnote 36 · p. 43 (PDF p. 45)",
   "tags": [],
-  "note": "\"Utility\" here is a score that rewards average return and penalizes risk.",
+  "note": "\"Utility\" here is a score that rewards average return and penalizes risk. Risk aversion is a number for how much an investor dislikes risk. Buy-and-hold means never rebalancing.",
   "a": {
    "label": "Threshold rebalancing",
    "text": "For a risk aversion of 3, utility gains of approximately 18 bps relative to buy-and-hold. Simulated with a 2.5% threshold."
@@ -2315,8 +2164,7 @@ window.CARDS = [
   "lines": [
    "The authors write that it is far from obvious that a continuously rebalanced 60/40 portfolio is optimal for investors or for pensioners.",
    "Determining the optimal portfolio choice lies \"well beyond the scope of this paper\".",
-   "They add that it is not clear that a fixed weight target portfolio is itself optimal.",
-   "The analysis takes the target weights as given."
+   "They add that it is not clear that a fixed weight target portfolio is itself optimal."
   ],
   "source": "Section 5 · p. 43 (PDF p. 45)",
   "tags": [
@@ -2327,76 +2175,11 @@ window.CARDS = [
   "id": "10-01",
   "section": "Conclusion",
   "type": "idea",
-  "title": "The headline, restated",
+  "title": "What the conclusion adds",
   "lines": [
-   "The authors present what they call the first evidence of aggregate price effects for U.S. stocks and bonds driven by portfolio rebalancing activity.",
-   "When stocks outperform bonds, rebalancers sell stocks and purchase bonds to restore target portfolio weights.",
-   "On average, these rebalancing pressures lead equity returns to fall by more than 16 bps and bond returns to increase by approximately 4 bps the following day.",
-   "The opposite effect occurs when bonds outperform stocks."
-  ],
-  "source": "Section 6 · p. 44 (PDF p. 46)",
-  "tags": []
- },
- {
-  "id": "10-02",
-  "section": "Conclusion",
-  "type": "idea",
-  "title": "What cannot explain it",
-  "lines": [
-   "This cross-asset return predictability cannot be explained by past returns, volatility measures, macroeconomic conditions, or sentiment indicators.",
-   "Rebalancing pressures largely revert in less than two weeks.",
-   "The authors say this suggests rebalancing trades carry limited informational content about asset fundamentals."
-  ],
-  "source": "Section 6 · p. 44 (PDF p. 46)",
-  "tags": []
- },
- {
-  "id": "10-03",
-  "section": "Conclusion",
-  "type": "idea",
-  "title": "The supporting evidence",
-  "lines": [
-   "The authors show that institutional investors' trading behavior is broadly consistent with their interpretation.",
-   "They also document: seasonal patterns consistent with a rebalancing motive; predictability in both equity and bond markets; a marked increase in predictability over the past two decades; predictability across equity indices; and corroborating international evidence."
-  ],
-  "source": "Section 6 · p. 44 (PDF p. 46)",
-  "tags": []
- },
- {
-  "id": "10-04",
-  "section": "Conclusion",
-  "type": "number",
-  "title": "The cost, restated",
-  "lines": [
-   "The results suggest that current rebalancing policies cost investors billions of dollars every year.",
-   "The authors estimate these costs at approximately $16 billion per year, or $200 per U.S. household.",
-   "They say this is much larger than the $1.5-2.5 billion cost documented in the literature for the rebalancing of stocks within an index."
-  ],
-  "source": "Section 6 · p. 44 (PDF p. 46)",
-  "tags": [],
-  "number": "about $16 billion a year"
- },
- {
-  "id": "10-05",
-  "section": "Conclusion",
-  "type": "idea",
-  "title": "Expected to grow",
-  "lines": [
-   "Rebalancing pressures are expected to grow in the future with the expansion of TDFs and other balanced funds.",
-   "The authors say these costs could increase substantially."
-  ],
-  "source": "Section 6 · p. 44 (PDF p. 46)",
-  "tags": []
- },
- {
-  "id": "10-06",
-  "section": "Conclusion",
-  "type": "idea",
-  "title": "Front-running is well known",
-  "lines": [
-   "Based on the authors' conversations with several large institutional investors, the front-running opportunity is well-known to both pension funds and hedge funds.",
-   "Their simulated front-runner portfolio generates substantial positive alpha and achieves a Sharpe ratio greater than 1.",
-   "Their analysis indicates it performs particularly well during periods of heightened volatility, consistent with theories on the limits to arbitrage."
+   "The conclusion restates the main results and the cost estimate of approximately $16 billion per year.",
+   "It says this cost is much larger than the $1.5-2.5 billion cost documented in the literature for the rebalancing of stocks within an index.",
+   "It adds that, based on the authors' conversations with several large institutional investors, the front-running opportunity is well-known to both pension funds and hedge funds."
   ],
   "source": "Section 6 · p. 44-45 (PDF p. 46-47)",
   "tags": []
@@ -2411,7 +2194,8 @@ window.CARDS = [
    "Institutional investors operate under specific investment horizons, face unique constraints, and respond to distinct incentive structures (Haddad and Muir, 2025)."
   ],
   "source": "Section 6 · p. 45 (PDF p. 47)",
-  "tags": []
+  "tags": [],
+  "note": "An investment horizon is how long an investor plans to hold. Incentive structures are the rewards and penalties that shape decisions."
  },
  {
   "id": "10-08",
@@ -2423,41 +2207,18 @@ window.CARDS = [
    "The authors emphasize that rebalancing remains a fundamental tool for ensuring portfolio diversification, managing liquidity, and generating utility gains for mean-variance investors compared to a non-rebalanced portfolio."
   ],
   "source": "Section 6 · p. 45 (PDF p. 47)",
-  "tags": []
- },
- {
-  "id": "10-09",
-  "section": "Conclusion",
-  "type": "idea",
-  "title": "Stated limit: is 60/40 right?",
-  "lines": [
-   "The analysis does not address whether commonly used portfolio rules, such as a 60/40 equity-bond allocation, are optimal.",
-   "The authors take prevailing rebalancing policies as given and study their implications when implemented at scale."
-  ],
-  "source": "Section 6 · p. 45 (PDF p. 47)",
-  "tags": [
-   "limitation"
-  ]
- },
- {
-  "id": "10-10",
-  "section": "Conclusion",
-  "type": "idea",
-  "title": "A cost nobody lists",
-  "lines": [
-   "Investors are typically informed about fund expenses, including transaction costs and management fees.",
-   "The findings uncover an additional cost that is not tabulated: the cost of rebalancing."
-  ],
-  "source": "Section 6 · p. 45 (PDF p. 47)",
-  "tags": []
+  "tags": [],
+  "note": "A mean-variance investor is one who cares about two things: average return and how much returns vary."
  },
  {
   "id": "10-11",
   "section": "Conclusion",
   "type": "idea",
-  "title": "Future work",
+  "title": "The paper's last words",
   "lines": [
-   "The paper's last sentence: designing more effective rebalancing policies that preserve the benefits of rebalancing while minimizing its costs \"seems like a priority for future researchers and investors\"."
+   "Investors are typically informed about fund expenses, including transaction costs and management fees.",
+   "The findings uncover an additional cost that is not tabulated: the cost of rebalancing.",
+   "The last sentence: designing more effective rebalancing policies that preserve the benefits of rebalancing while minimizing its costs \"seems like a priority for future researchers and investors\"."
   ],
   "source": "Section 6 · p. 45 (PDF p. 47)",
   "tags": [
@@ -2475,7 +2236,8 @@ window.CARDS = [
    "The series and analyses start September 10, 1997, when the first E-mini S&P 500 price data is available."
   ],
   "source": "Internet Appendix A · p. 52 (PDF p. 54)",
-  "tags": []
+  "tags": [],
+  "note": "Futures contracts expire, so to hold a position for years you \"roll\": switch from the contract about to expire to the next one. The front contract is the one that expires soonest."
  },
  {
   "id": "11-02",
@@ -2499,21 +2261,8 @@ window.CARDS = [
    "Implied volatility measures for the equity market (VIX Index) and the Treasury bond market (MOVE Index)."
   ],
   "source": "Internet Appendix A · p. 52 (PDF p. 54)",
-  "tags": []
- },
- {
-  "id": "11-04",
-  "section": "Appendix",
-  "type": "idea",
-  "title": "Appendix B: the signal rules in words",
-  "lines": [
-   "The portfolio starts with 60% in S&P 500 futures and 40% in 10-year U.S. Treasury note futures.",
-   "Weights are allowed to drift until the portfolio is rebalanced and brought back to target.",
-   "Threshold: rebalance when weights exceed their targets by more than the chosen threshold. Calendar: rebalance on the last business day of every month.",
-   "Each signal is the equity weight minus 60%."
-  ],
-  "source": "Internet Appendix B · p. 52-53 (PDF p. 54-55)",
-  "tags": []
+  "tags": [],
+  "note": "A total return index includes dividends or interest, not only price changes."
  },
  {
   "id": "11-05",
@@ -2528,7 +2277,7 @@ window.CARDS = [
   "tags": [],
   "image": "tableC1.png",
   "caption": "Table C.1: Rebalancing Signals: Summary Statistics. Mean and standard deviation (SD) are annualized. Daily observations, 1997-09-10 to 2023-03-17.",
-  "note": "AR1 measures how similar a series is to its own value one day earlier. Closer to 1 means more persistent."
+  "note": "SD = standard deviation, a measure of how much a number usually varies. Annualized means expressed per year. AR1 measures how similar a series is to its own value one day earlier; closer to 1 means more persistent."
  },
  {
   "id": "11-06",
@@ -2543,32 +2292,37 @@ window.CARDS = [
   "source": "Internet Appendix C, Table C.2 · p. 55 (PDF p. 57)",
   "tags": [],
   "image": "tableC2.png",
-  "caption": "Table C.2: Correlation Matrix for Different Predictors. The correlation matrix for the signals used in the main predictive regressions. Daily observations, 1997-09-10 to 2023-03-17."
+  "caption": "Table C.2: Correlation Matrix for Different Predictors. The correlation matrix for the signals used in the main predictive regressions. Daily observations, 1997-09-10 to 2023-03-17.",
+  "note": "A correlation matrix is a table showing how closely each pair of variables moves together. A negative correlation means they tend to move in opposite directions."
  },
  {
   "id": "11-07",
   "section": "Appendix",
   "type": "idea",
-  "title": "Appendix D: sturdier error bars",
+  "title": "Figure D.1: Figure 2 with HAC standard errors",
   "lines": [
-   "Figures D.1 and D.2 replicate Figures 2 and 3 using heteroskedasticity-and-autocorrelation-consistent standard errors.",
-   "Footnote 9 in the main text says this yields a virtually identical result for Figure 2 (see Figure D.1)."
+   "Figure D.1 replicates Figure 2 using heteroskedasticity-and-autocorrelation-consistent standard errors.",
+   "Footnote 9 in the main text says this yields a virtually identical result."
   ],
-  "source": "Internet Appendix D, Figures D.1-D.2; main text footnote 9 · p. 56 (PDF p. 58)",
-  "tags": []
+  "source": "Internet Appendix D, Figure D.1 (p. 56); main text footnote 9 (p. 11) · p. 56, 11 (PDF p. 58, 13)",
+  "tags": [],
+  "image": "figD1.png",
+  "caption": "Figure D.1: Threshold Calibrations and Predictability. This figure replicates Figure 2 using heteroskedasticity-and-autocorrelation-consistent standard errors. The dashed red line denotes the 1% critical value assuming a single test. Daily observations, 1997-09-10 to 2023-03-17.",
+  "note": "Heteroskedasticity-and-autocorrelation-consistent (HAC) standard errors are error estimates that stay valid when the amount of noise changes over time and when nearby days are related."
  },
  {
-  "id": "11-08",
+  "id": "11-13",
   "section": "Appendix",
   "type": "idea",
-  "title": "Figure D.3: rebalancing days vs. other days",
+  "title": "Figure D.2: Figure 3 with HAC standard errors",
   "lines": [
-   "This is the figure behind the main text's claim that predictability is systematically concentrated, up to a threshold of about 2.5%, in periods when funds are more likely to rebalance."
+   "Figure D.2 replicates Figure 3 using heteroskedasticity-and-autocorrelation-consistent standard errors."
   ],
-  "source": "Internet Appendix D, Figure D.3; main text Section 1.2 · p. 57 (PDF p. 59)",
+  "source": "Internet Appendix D, Figure D.2 · p. 56 (PDF p. 58)",
   "tags": [],
-  "image": "figD3.png",
-  "caption": "Figure D.3: Threshold Calibrations and Conditional Predictability. t-statistics for the predictive coefficient for different threshold values, estimated separately for predicted rebalancing days and for days outside predicted rebalancing periods. The dashed red line denotes the 1% critical value assuming a single test. Daily observations, 1997-09-10 to 2023-03-17."
+  "image": "figD2.png",
+  "caption": "Figure D.2: Calendar Signals and End-of-Month Effect. This figure replicates Figure 3 using heteroskedasticity-and-autocorrelation-consistent standard errors. The dashed red line denotes the 1% critical value assuming a single test. Daily observations, 1997-09-10 to 2023-03-17.",
+  "note": "Heteroskedasticity-and-autocorrelation-consistent (HAC) standard errors are error estimates that stay valid when the amount of noise changes over time and when nearby days are related."
  },
  {
   "id": "11-09",
@@ -2576,25 +2330,1297 @@ window.CARDS = [
   "type": "idea",
   "title": "Figure D.4: non-overlapping returns",
   "lines": [
-   "Figure D.4 shows coefficient estimates and 95% confidence intervals for the threshold and calendar signals when predicting non-overlapping returns 1 to 15 days ahead.",
-   "It is the robustness check for Figure 4 in the main text."
+   "Figure D.4 shows coefficient estimates and 95% confidence intervals for the Threshold signal and the Calendar*week4 signal when predicting non-overlapping returns 1 to 15 days ahead.",
+   "Next to Figure 4, the main text (p. 21) points to an appendix figure with results for non-overlapping returns; this appears to be Figure D.4."
   ],
   "source": "Internet Appendix D, Figure D.4 · p. 58 (PDF p. 60)",
-  "tags": []
+  "tags": [],
+  "image": "figD4.png",
+  "caption": "Figure D.4: Rebalancing and Horizon of Cross-Asset Return Predictability: Non-Overlapping Returns. Coefficient estimates and 95% heteroskedasticity-consistent confidence intervals for threshold and calendar signals. Non-overlapping returns n days ahead, with n = 1 to 15. Daily observations, 1997-09-10 to 2023-03-17.",
+  "note": "Non-overlapping means each return covers its own separate days, so no day is counted twice."
  },
  {
   "id": "11-10",
   "section": "Appendix",
   "type": "idea",
-  "title": "More robustness tables",
+  "title": "Table D.2: the main regression with a HAC covariance matrix",
   "lines": [
-   "D.2: the main regression using a heteroskedasticity-and-autocorrelation-consistent covariance matrix.",
-   "D.3: momentum split into fast, medium, and slow.",
-   "D.4: index returns instead of futures.",
-   "D.5: control variables expressed in changes.",
-   "D.6: Threshold signals averaged over 0%-2% or over 0.1%-2.5%. The main text says these lead to comparable results."
+   "Table D.2 reports the multivariate predictive regression using a heteroskedasticity-and-autocorrelation-consistent (HAC) covariance matrix."
   ],
-  "source": "Internet Appendix D, Tables D.2-D.6 · p. 61-65 (PDF p. 63-67)",
-  "tags": []
+  "source": "Internet Appendix D, Table D.2 · p. 61 (PDF p. 63)",
+  "tags": [],
+  "image": "tableD2.png",
+  "caption": "Table D.2: Cross-Asset Predictive Regressions Using HAC Covariance Matrix. Estimates for the multivariate predictive regression. Ret is the difference between S&P 500 and 10-y Treasury note futures returns. Daily observations, 1997-09-10 to 2023-03-17.",
+  "note": "A covariance matrix is the set of numbers used to work out how uncertain the estimates are."
+ },
+ {
+  "id": "11-11",
+  "section": "Appendix",
+  "type": "idea",
+  "title": "Table D.5: control variables in changes",
+  "lines": [
+   "Table D.5 reports the regression with all control variables expressed in changes.",
+   "The main text's footnote 16 says this leads to similar results."
+  ],
+  "source": "Internet Appendix D, Table D.5; main text footnote 16 (p. 18) · p. 64, 18 (PDF p. 66, 20)",
+  "tags": [],
+  "image": "tableD5.png",
+  "caption": "Table D.5: Cross-Asset Predictive Regressions Using Changes. Estimates for the multivariate predictive regression. All control variables are expressed in changes. Daily observations, 1997-09-10 to 2023-03-17.",
+  "note": "\"In changes\" means using the change in each control variable from one day to the next, instead of its level."
+ },
+ {
+  "id": "11-12",
+  "section": "Appendix",
+  "type": "idea",
+  "title": "Table D.6: other Threshold ranges",
+  "lines": [
+   "Table D.6 uses Threshold signals averaged over 0%-2% or over 0.1%-2.5%.",
+   "Footnote 16 of the main text (p. 18) says these lead to comparable results."
+  ],
+  "source": "Internet Appendix D, Table D.6; main text footnotes 10 (p. 12) and 16 (p. 18) · p. 65, 12, 18 (PDF p. 67, 14, 20)",
+  "tags": [],
+  "image": "tableD6.png",
+  "caption": "Table D.6: Cross-Asset Predictive Regressions Using Different Threshold Signals. Estimates for the multivariate predictive regression. Threshold 0-2% averages Threshold signals computed over thresholds from 0% to 2%, while Threshold 0.1-2.5% averages Threshold signals computed over thresholds from 0.1% to 2.5%. Daily observations, 1997-09-10 to 2023-03-17."
+ },
+ {
+  "id": "11-14",
+  "section": "Appendix",
+  "type": "idea",
+  "title": "Table D.13: the coefficient estimates for all regressors",
+  "lines": [
+   "The caption of Table 3 says Appendix Table D.13 reports the coefficient estimates for all regressors.",
+   "Panel A is for S&P 500 futures excess returns and Panel B for 10-year Treasury note futures excess returns."
+  ],
+  "source": "Internet Appendix D, Table D.13; Table 3 caption (p. 32) · p. 72-73, 32 (PDF p. 74-75, 34)",
+  "tags": [],
+  "image": "tableD13.png",
+  "caption": "Table D.13: Dissecting Cross-Asset Return Predictability. Estimates for the multivariate predictive regression. Ret is the S&P 500 futures excess returns in Panel A; Panel B reports results for 10-year Treasury note futures excess returns. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17. Shown here: Panel A.",
+  "note": "Regressors are the variables used in a regression to explain the outcome."
  }
+];
+window.GLOSSARY = [
+{
+"t": [
+"rebalancing",
+"rebalance",
+"rebalanced",
+"rebalancer"
+],
+"d": "Trading to bring a portfolio back to its planned mix of assets. A rebalancer is an investor who does this."
+},
+{
+"t": [
+"portfolio"
+],
+"d": "The set of investments that an investor holds."
+},
+{
+"t": [
+"portfolio weight",
+"weight"
+],
+"d": "The share of the portfolio held in one asset, for example 60% in stocks."
+},
+{
+"t": [
+"target allocation",
+"allocation target",
+"target asset allocation",
+"target weight",
+"target portfolio weight"
+],
+"d": "The planned share of each asset in a portfolio."
+},
+{
+"t": [
+"60/40"
+],
+"d": "A portfolio with 60% in stocks and 40% in bonds."
+},
+{
+"t": [
+"overweight"
+],
+"d": "Holding more of an asset than the planned share."
+},
+{
+"t": [
+"underweight"
+],
+"d": "Holding less of an asset than the planned share."
+},
+{
+"t": [
+"equity",
+"equities"
+],
+"d": "Stocks: shares of ownership in companies."
+},
+{
+"t": [
+"bond"
+],
+"d": "A loan to a government or a company that pays interest. Bonds usually move less in price than stocks."
+},
+{
+"t": [
+"fixed income",
+"fixed-income"
+],
+"d": "Bonds and similar investments that pay set interest."
+},
+{
+"t": [
+"Treasury note",
+"Treasury",
+"Treasuries"
+],
+"d": "Bonds issued by the U.S. government. The 10-year Treasury note is repaid after ten years."
+},
+{
+"t": [
+"Treasury bill"
+],
+"d": "Very short-term U.S. government debt, often treated as the same as cash."
+},
+{
+"t": [
+"S&P 500"
+],
+"d": "An index of about 500 large U.S. companies' stocks."
+},
+{
+"t": [
+"index",
+"indices"
+],
+"d": "A single number calculated from many pieces of data to summarise something. Most often an average of many prices that stands for a market, for example the S&P 500."
+},
+{
+"t": [
+"index fund"
+],
+"d": "A fund that simply holds what is in an index, without trying to beat it."
+},
+{
+"t": [
+"futures",
+"futures contract"
+],
+"d": "An agreement to buy or sell something at a set price on a later date. Investors use futures to change how much they hold in stocks or bonds quickly and cheaply."
+},
+{
+"t": [
+"derivative",
+"swap"
+],
+"d": "Derivatives are contracts whose value follows another asset. Futures and swaps are two kinds. A swap is an agreement to exchange one stream of payments or returns for another."
+},
+{
+"t": [
+"index options",
+"option-implied"
+],
+"d": "An option is a contract that gives the right to buy or sell something at a set price. Option prices show how much movement the market expects."
+},
+{
+"t": [
+"bps",
+"basis point"
+],
+"d": "One basis point (bp) is one hundredth of one percent. So 17 bps = 0.17%, which is $17 on $10,000."
+},
+{
+"t": [
+"percentage point"
+],
+"d": "The plain difference between two percentages. Going from 60% to 62% is a rise of 2 percentage points."
+},
+{
+"t": [
+"dividend"
+],
+"d": "Cash that a company pays to its shareholders."
+},
+{
+"t": [
+"total return"
+],
+"d": "A return that includes dividends or interest, not only the change in price."
+},
+{
+"t": [
+"institutional investor",
+"institutional",
+"institution"
+],
+"d": "Large organisations that invest, such as pension funds, insurers and endowments, as opposed to individual people."
+},
+{
+"t": [
+"pension fund",
+"pension"
+],
+"d": "A fund that invests money set aside to pay people's retirement income. In this paper \"a pension\" is short for a pension fund or plan."
+},
+{
+"t": [
+"mutual fund"
+],
+"d": "A fund that pools money from many investors, who can put money in or take it out daily."
+},
+{
+"t": [
+"sovereign wealth fund"
+],
+"d": "A state-owned investment fund."
+},
+{
+"t": [
+"endowment"
+],
+"d": "A fund that invests money for an institution such as a university."
+},
+{
+"t": [
+"asset manager"
+],
+"d": "A firm that invests money on behalf of clients."
+},
+{
+"t": [
+"hedge fund"
+],
+"d": "An investment fund for large investors that uses active strategies, often with borrowed money, in search of profit."
+},
+{
+"t": [
+"leveraged funds"
+],
+"d": "A CFTC category: hedge funds and similar money managers."
+},
+{
+"t": [
+"leveraged"
+],
+"d": "Using borrowed money or derivatives to take positions larger than one's own capital."
+},
+{
+"t": [
+"TDF",
+"target date fund"
+],
+"d": "A fund built around a planned retirement date. It shifts gradually from stocks to bonds as that date gets closer, and rebalances along the way."
+},
+{
+"t": [
+"balanced fund"
+],
+"d": "A fund that holds a set mix of stocks and bonds."
+},
+{
+"t": [
+"DB",
+"defined benefit"
+],
+"d": "A pension that promises a set payment in retirement, so the fund carries the investment risk."
+},
+{
+"t": [
+"DC",
+"defined contribution"
+],
+"d": "A retirement plan where the saver pays into an account and gets whatever it grows to."
+},
+{
+"t": [
+"IRA"
+],
+"d": "Individual retirement account: a personal retirement savings account in the U.S."
+},
+{
+"t": [
+"AUM"
+],
+"d": "Assets under management: the total value of the money a fund invests on behalf of others."
+},
+{
+"t": [
+"CIO"
+],
+"d": "Chief investment officer: the person in charge of a fund's investment decisions."
+},
+{
+"t": [
+"investment committee"
+],
+"d": "The group that sets a fund's investment rules."
+},
+{
+"t": [
+"alpha desk"
+],
+"d": "The team inside a fund that tries to earn extra return through active trading."
+},
+{
+"t": [
+"overlay manager",
+"overlay"
+],
+"d": "An overlay adjusts a fund's overall mix using futures, largely without trading the underlying stocks and bonds. An overlay manager is the outside firm that does this."
+},
+{
+"t": [
+"hedger"
+],
+"d": "A trader who uses futures to reduce a risk they already have. In this paper, the CFTC's \"commercial\" traders."
+},
+{
+"t": [
+"speculator"
+],
+"d": "A trader who takes on risk in search of profit. In this paper, the CFTC's \"non-commercial\" traders."
+},
+{
+"t": [
+"liquidity provider"
+],
+"d": "Someone willing to take the other side of a trade."
+},
+{
+"t": [
+"CFTC",
+"Commodity Futures Trading Commission"
+],
+"d": "The U.S. regulator of futures markets. It publishes data on who holds futures."
+},
+{
+"t": [
+"ICI",
+"Investment Company Institute"
+],
+"d": "The U.S. fund industry association. It publishes data on money moving in and out of mutual funds."
+},
+{
+"t": [
+"ANcerno"
+],
+"d": "A data provider with trade-by-trade records of institutional investors' stock trades."
+},
+{
+"t": [
+"CRSP"
+],
+"d": "Center for Research in Security Prices: a standard research database of U.S. stock prices and trading."
+},
+{
+"t": [
+"mandate"
+],
+"d": "The set of rules a fund must follow about what it holds."
+},
+{
+"t": [
+"benchmark"
+],
+"d": "The reference portfolio a manager is measured against."
+},
+{
+"t": [
+"tracking error",
+"tracking risk"
+],
+"d": "How far a portfolio's returns stray from its benchmark."
+},
+{
+"t": [
+"tolerance band"
+],
+"d": "The allowed range around a target weight before a trade is triggered."
+},
+{
+"t": [
+"glide path"
+],
+"d": "The planned schedule by which a target date fund shifts from stocks to bonds as the retirement date gets closer."
+},
+{
+"t": [
+"threshold"
+],
+"d": "The allowed distance from the target weight before a trade is triggered."
+},
+{
+"t": [
+"Threshold"
+],
+"d": "The paper's name for rebalancing when weights drift a set distance from target, and for the signal it builds to track that kind of rebalancing. It can trigger on any day."
+},
+{
+"t": [
+"Calendar"
+],
+"d": "The paper's name for rebalancing on a schedule (such as month-end), and for the signal it builds to track that kind of rebalancing."
+},
+{
+"t": [
+"week4"
+],
+"d": "A 0-or-1 switch that is 1 in the last week (5 days) of the month. \"Calendar*week4\" is the Calendar signal counted only in those days."
+},
+{
+"t": [
+"mechanical",
+"mechanically"
+],
+"d": "Automatic: following from a fixed rule or from plain arithmetic, with no case-by-case judgment."
+},
+{
+"t": [
+"systematic"
+],
+"d": "Rule-based, as opposed to decided case by case."
+},
+{
+"t": [
+"deterministic"
+],
+"d": "Fixed in advance, with nothing left to chance."
+},
+{
+"t": [
+"discretion"
+],
+"d": "Freedom to choose when and how to trade."
+},
+{
+"t": [
+"transaction cost"
+],
+"d": "The costs of trading, such as fees and the gap between buying and selling prices."
+},
+{
+"t": [
+"liquidity"
+],
+"d": "How easily something can be traded without moving its price. \"Liquidity needs\" means the need for cash."
+},
+{
+"t": [
+"liquidate"
+],
+"d": "To sell investments to turn them into cash."
+},
+{
+"t": [
+"inflow"
+],
+"d": "Money coming into a fund."
+},
+{
+"t": [
+"outflow"
+],
+"d": "Money leaving a fund, for example pension payments."
+},
+{
+"t": [
+"net flow",
+"fund flow"
+],
+"d": "Money moving into, out of, or between funds and markets. Net flows are money put in minus money taken out."
+},
+{
+"t": [
+"cash flow"
+],
+"d": "Money coming in and going out. Negative cash flows mean more is paid out than comes in."
+},
+{
+"t": [
+"passively",
+"passive"
+],
+"d": "Simply tracking an index, without trying to beat it."
+},
+{
+"t": [
+"diversification",
+"diversified"
+],
+"d": "Spreading money across different kinds of assets so that one loss matters less."
+},
+{
+"t": [
+"buy-and-hold"
+],
+"d": "Buying a mix of assets and never rebalancing it."
+},
+{
+"t": [
+"front-running",
+"front-run",
+"front-runner"
+],
+"d": "Trading ahead of an order you expect someone else to place, to profit from the price move that order will cause."
+},
+{
+"t": [
+"contrarian",
+"macro-contrarian"
+],
+"d": "Trading against the recent move: selling what rose and buying what fell."
+},
+{
+"t": [
+"index reconstitution",
+"index inclusion",
+"index deletion",
+"index addition"
+],
+"d": "The periodic change in which stocks belong to an index. Funds that track the index must buy what is added and sell what is removed."
+},
+{
+"t": [
+"opportunity cost"
+],
+"d": "What you give up by choosing one option over another."
+},
+{
+"t": [
+"present value"
+],
+"d": "What a stream of future amounts is worth today."
+},
+{
+"t": [
+"management fee",
+"explicit fee"
+],
+"d": "The charges a fund lists for running the money."
+},
+{
+"t": [
+"excess return",
+"in excess of"
+],
+"d": "The return of one thing minus the return of another, for example stocks minus Treasuries, or an asset minus cash."
+},
+{
+"t": [
+"cross-asset",
+"XA"
+],
+"d": "Stocks compared with bonds. The cross-asset return is the stock return minus the bond return."
+},
+{
+"t": [
+"trailing"
+],
+"d": "Over the recent past. A trailing 5-day return is the return over the last five days."
+},
+{
+"t": [
+"aggregate"
+],
+"d": "Taken as a whole, or added up across everyone. For prices: the market as a whole, as opposed to individual stocks."
+},
+{
+"t": [
+"cross-sectional",
+"cross-section"
+],
+"d": "Across individual stocks, as opposed to the market as a whole."
+},
+{
+"t": [
+"time-series"
+],
+"d": "Following the same thing through time, instead of comparing many investors or stocks with each other."
+},
+{
+"t": [
+"macro identification"
+],
+"d": "The authors' name for inferring rebalancing from market-wide returns instead of from each investor's records."
+},
+{
+"t": [
+"signal"
+],
+"d": "A number computed each day from past returns and used to predict what comes next. The paper's two rebalancing signals estimate how much rebalancing is due, and in which direction; it also uses momentum and reversal signals."
+},
+{
+"t": [
+"proxy",
+"proxies"
+],
+"d": "A stand-in measure for something that cannot be observed directly."
+},
+{
+"t": [
+"noise",
+"noisy"
+],
+"d": "Random error in a measure."
+},
+{
+"t": [
+"predictability"
+],
+"d": "How far future returns can be forecast from information available today."
+},
+{
+"t": [
+"negatively predict",
+"negatively predicts"
+],
+"d": "A higher value of the signal is followed by a lower return, and a lower value by a higher return."
+},
+{
+"t": [
+"negatively related",
+"positive relation"
+],
+"d": "When one is higher, the other tends to be lower (negative), or higher too (positive)."
+},
+{
+"t": [
+"positively predict",
+"positively predicts"
+],
+"d": "A higher value of the signal is followed by a higher return, and a lower value by a lower return."
+},
+{
+"t": [
+"price impact",
+"market impact"
+],
+"d": "The price move caused by the buying or selling itself, not by news."
+},
+{
+"t": [
+"rebalancing pressure",
+"price pressure",
+"buying pressure"
+],
+"d": "The push on prices from heavy buying or selling (here by rebalancers), not from news."
+},
+{
+"t": [
+"momentum"
+],
+"d": "The tendency of recent price moves to continue. Here it is measured from whether stocks beat bonds over several past windows."
+},
+{
+"t": [
+"reversal",
+"revert",
+"reverting"
+],
+"d": "Prices moving back after a move."
+},
+{
+"t": [
+"volatility"
+],
+"d": "How much a price or return moves around. It is a common measure of risk."
+},
+{
+"t": [
+"implied volatility"
+],
+"d": "How much price movement option prices suggest the market expects."
+},
+{
+"t": [
+"VIX"
+],
+"d": "An index of the volatility the market expects for U.S. stocks, taken from option prices."
+},
+{
+"t": [
+"MOVE"
+],
+"d": "An index of the volatility the market expects for U.S. Treasury bonds, taken from option prices."
+},
+{
+"t": [
+"sentiment"
+],
+"d": "The mood of investors, measured here from news text or internet searches."
+},
+{
+"t": [
+"economic policy uncertainty"
+],
+"d": "An index, built from news, of how uncertain government economic policy looks."
+},
+{
+"t": [
+"fundamentals"
+],
+"d": "What determines an asset's underlying value, such as company profits."
+},
+{
+"t": [
+"uninformed"
+],
+"d": "Not based on news about an asset's value. An uninformed trade is made for another reason, such as a rule."
+},
+{
+"t": [
+"inelastic"
+],
+"d": "Demand is inelastic when buyers and sellers do not adjust much as prices change, so a given trade moves the price more."
+},
+{
+"t": [
+"limits to arbitrage"
+],
+"d": "Real-world frictions that stop traders from fully correcting a price."
+},
+{
+"t": [
+"anomaly"
+],
+"d": "A return pattern that standard theory does not explain."
+},
+{
+"t": [
+"large-cap",
+"large-capitalization"
+],
+"d": "Stocks of big companies."
+},
+{
+"t": [
+"small-cap",
+"small-capitalization"
+],
+"d": "Stocks of small companies."
+},
+{
+"t": [
+"value and growth",
+"Value Index"
+],
+"d": "Value stocks are priced low relative to measures such as profits. Growth stocks are priced high because fast growth is expected."
+},
+{
+"t": [
+"Russell 1000"
+],
+"d": "An index of about 1,000 large U.S. companies' stocks."
+},
+{
+"t": [
+"Russell 2000"
+],
+"d": "An index of about 2,000 small U.S. companies' stocks."
+},
+{
+"t": [
+"E-mini"
+],
+"d": "A smaller-sized, electronically traded futures contract on the S&P 500."
+},
+{
+"t": [
+"front contract",
+"nearby contract"
+],
+"d": "The futures contracts closest to expiry. The front contract is the one that expires soonest."
+},
+{
+"t": [
+"open interest"
+],
+"d": "The total number of futures contracts outstanding."
+},
+{
+"t": [
+"net position"
+],
+"d": "What a group has bought minus what it has sold. In futures: contracts held to gain if prices rise (long) minus contracts held to gain if prices fall (short)."
+},
+{
+"t": [
+"buy ratio"
+],
+"d": "The dollar value of buys divided by the dollar value of buys plus sells. Above one half means more buying than selling."
+},
+{
+"t": [
+"Sharpe ratio"
+],
+"d": "Return above cash, per unit of risk (volatility). Higher is better."
+},
+{
+"t": [
+"alpha"
+],
+"d": "Return that is not explained by standard risk factors."
+},
+{
+"t": [
+"systematic risk factor"
+],
+"d": "A source of risk that affects the whole market, and that investors are paid to bear."
+},
+{
+"t": [
+"factor model",
+"risk factor"
+],
+"d": "A factor model explains returns using known sources of risk. What it cannot explain is called alpha."
+},
+{
+"t": [
+"CAPM"
+],
+"d": "The simplest factor model: it explains an investment's return by how much it moves with the overall market."
+},
+{
+"t": [
+"skewness"
+],
+"d": "How lopsided a set of returns is. Positive skewness means occasional very large gains."
+},
+{
+"t": [
+"annualized"
+],
+"d": "Expressed per year."
+},
+{
+"t": [
+"utility"
+],
+"d": "A score that rewards average return and penalizes risk."
+},
+{
+"t": [
+"risk aversion"
+],
+"d": "A number for how much an investor dislikes risk."
+},
+{
+"t": [
+"mean-variance"
+],
+"d": "Caring about two things: average return and how much returns vary."
+},
+{
+"t": [
+"regression",
+"regress",
+"regressed",
+"regressing"
+],
+"d": "A statistical method that estimates how one thing moves with one or more others."
+},
+{
+"t": [
+"multivariate"
+],
+"d": "Using several factors at once, so each one is measured while holding the others fixed."
+},
+{
+"t": [
+"regressor"
+],
+"d": "A variable used in a regression to explain the outcome."
+},
+{
+"t": [
+"coefficient"
+],
+"d": "The estimated size and direction of an effect. A negative coefficient means the outcome falls when the predictor rises."
+},
+{
+"t": [
+"predictor"
+],
+"d": "Something used to forecast."
+},
+{
+"t": [
+"control variable",
+"controls",
+"controlling for",
+"control for"
+],
+"d": "Other factors included in a regression so that their effect is not mistaken for the effect being studied."
+},
+{
+"t": [
+"robust",
+"robustness"
+],
+"d": "A result is robust when it still holds after allowing for other explanations or changing the method."
+},
+{
+"t": [
+"economically significant",
+"economic significance"
+],
+"d": "Large enough to matter in money terms."
+},
+{
+"t": [
+"statistically significant",
+"statistical significance",
+"significantly predict",
+"significantly predicts",
+"statistically and economically significant",
+"jointly significant",
+"highly significant",
+"negative and significant",
+"not significant"
+],
+"d": "Unlikely to be a chance result. \"Not significant\" means it could easily be chance. \"Economically significant\" means large enough to matter in money terms."
+},
+{
+"t": [
+"insignificant",
+"statistically insignificant",
+"statistically indistinguishable from zero",
+"indistinguishable from zero"
+],
+"d": "Could easily be a chance result."
+},
+{
+"t": [
+"t-statistic",
+"t-stat"
+],
+"d": "A measure of how strongly the data reject \"no effect\". Further from zero means stronger evidence; beyond about 2 is the usual bar."
+},
+{
+"t": [
+"critical value"
+],
+"d": "The cut-off a t-statistic must pass to count as statistically significant at a given level, here 1%."
+},
+{
+"t": [
+"standard error"
+],
+"d": "A measure of how uncertain an estimate is."
+},
+{
+"t": [
+"heteroskedasticity-consistent"
+],
+"d": "Standard errors that stay valid when the amount of noise changes over time."
+},
+{
+"t": [
+"heteroskedasticity-and-autocorrelation-consistent",
+"HAC"
+],
+"d": "Standard errors that stay valid when the amount of noise changes over time and when nearby days are related."
+},
+{
+"t": [
+"standard deviation",
+"one-standard-deviation",
+"SD"
+],
+"d": "A measure of how much a number usually varies. A one-standard-deviation change is a typical-sized move."
+},
+{
+"t": [
+"confidence interval",
+"confidence band"
+],
+"d": "A range built so that it would contain the true value in most repeated samples, here 95%."
+},
+{
+"t": [
+"point estimate"
+],
+"d": "The single best estimate."
+},
+{
+"t": [
+"dummy variable",
+"dummy"
+],
+"d": "A 0-or-1 switch."
+},
+{
+"t": [
+"interacted",
+"interaction"
+],
+"d": "Multiplied by another variable, usually a 0-or-1 switch, so that it only counts when the switch is on."
+},
+{
+"t": [
+"correlation",
+"correlated",
+"correlation coefficient"
+],
+"d": "How closely two things move together, from -100% (opposite) to 100% (together), also written from -1 to 1."
+},
+{
+"t": [
+"serial correlation",
+"autocorrelation"
+],
+"d": "Today's value being related to recent past values."
+},
+{
+"t": [
+"median"
+],
+"d": "The middle value."
+},
+{
+"t": [
+"R-squared"
+],
+"d": "The share of the variation in the outcome that a regression explains."
+},
+{
+"t": [
+"lagged",
+"lag"
+],
+"d": "Taken from an earlier date."
+},
+{
+"t": [
+"simulation",
+"simulate",
+"simulated",
+"simulating"
+],
+"d": "Running a made-up scenario on a computer, often many times, to see the outcomes."
+},
+{
+"t": [
+"calibration",
+"calibrate"
+],
+"d": "Choosing a setting by looking at the data."
+},
+{
+"t": [
+"orthogonalized"
+],
+"d": "With the part that another variable can explain removed."
+},
+{
+"t": [
+"heterogeneous"
+],
+"d": "Different from one investor to the next."
+},
+{
+"t": [
+"hypothesis",
+"hypotheses"
+],
+"d": "A prediction stated before looking at the result."
+},
+{
+"t": [
+"falsification test"
+],
+"d": "A test in a case where the effect should NOT appear. If it does appear there, the explanation is in doubt."
+},
+{
+"t": [
+"qualitatively"
+],
+"d": "In direction and overall pattern, even if the exact numbers change."
+},
+{
+"t": [
+"Bloomberg Aggregate Bond Index",
+"Bloomberg U.S. Aggregate Bond Total Return Index"
+],
+"d": "A widely used index of U.S. government and high-quality company bonds."
+},
+{
+"t": [
+"S&P 500 Target Date Index"
+],
+"d": "A set of benchmark indexes for target date funds, published by S&P."
+},
+{
+"t": [
+"return"
+],
+"d": "The gain or loss on an investment over a period, as a percentage of its value."
+},
+{
+"t": [
+"asset allocation",
+"allocation"
+],
+"d": "The share of a portfolio put into one kind of asset, or the overall split between them."
+},
+{
+"t": [
+"position"
+],
+"d": "How much of something an investor holds, or has bet on. A position can gain when the price rises (long) or when it falls (short)."
+},
+{
+"t": [
+"predictive power",
+"predictive coefficient",
+"predictive regression"
+],
+"d": "Predictive power is how well something forecasts future returns. A predictive regression tests this; the predictive coefficient is the estimated effect."
+},
+{
+"t": [
+"sample period",
+"full sample",
+"the sample"
+],
+"d": "The set of data used, here mostly daily returns from 1997 to 2023."
+},
+{
+"t": [
+"outperform",
+"outperformed"
+],
+"d": "To earn a higher return than something else."
+},
+{
+"t": [
+"public equity"
+],
+"d": "Stocks traded on a stock exchange."
+},
+{
+"t": [
+"equity and debt",
+"debt"
+],
+"d": "Debt means bonds and other loans."
+},
+{
+"t": [
+"securities"
+],
+"d": "Tradable investments such as stocks and bonds."
+},
+{
+"t": [
+"macroeconomic",
+"macro conditions",
+"business conditions index",
+"economic uncertainty"
+],
+"d": "About the economy as a whole: growth, jobs, inflation. The business conditions index tracks the state of the U.S. economy day by day."
+},
+{
+"t": [
+"high-frequency",
+"frequency"
+],
+"d": "How often something is measured or happens. High-frequency means daily or faster."
+},
+{
+"t": [
+"short-horizon",
+"horizon"
+],
+"d": "The length of time looked ahead or back."
+},
+{
+"t": [
+"specification"
+],
+"d": "The exact set-up of a regression: which variables are included."
+},
+{
+"t": [
+"exposure"
+],
+"d": "How much an investment gains or loses when a given market or risk factor moves."
+},
+{
+"t": [
+"Carhart four-factor",
+"Fama-French five-factor",
+"q-factor"
+],
+"d": "Standard factor models that add more risk factors (such as company size, value, momentum, profitability) to the CAPM."
+},
+{
+"t": [
+"non-commercial",
+"commercial"
+],
+"d": "CFTC labels: commercial traders say they use futures to hedge; non-commercial traders are everyone else."
+},
+{
+"t": [
+"trading volume"
+],
+"d": "How much is traded in a period."
+},
+{
+"t": [
+"plan sponsor"
+],
+"d": "The employer or government body that sets up and is responsible for a pension plan."
+},
+{
+"t": [
+"closing price"
+],
+"d": "The last price of the trading day."
+},
+{
+"t": [
+"MSCI EAFE",
+"MSCI ACWI"
+],
+"d": "Indexes of stocks outside the U.S. EAFE covers developed markets; ACWI ex USA covers all countries except the U.S."
+},
+{
+"t": [
+"cumulative return"
+],
+"d": "Total return built up over the whole period."
+},
+{
+"t": [
+"liquidity risk"
+],
+"d": "The risk that trading becomes hard or costly."
+},
+{
+"t": [
+"risk-free"
+],
+"d": "Certain to pay off, with no chance of loss."
+},
+{
+"t": [
+"absolute value"
+],
+"d": "The size of a number, ignoring its sign."
+},
+{
+"t": [
+"wealth manager"
+],
+"d": "A firm that invests money for individual clients."
+},
+{
+"t": [
+"exchange rate"
+],
+"d": "The price of one currency in terms of another."
+}
 ];

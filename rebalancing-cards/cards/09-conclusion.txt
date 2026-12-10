@@ -1,86 +1,38 @@
 section: Conclusion
 ===
-title: The headline, restated
-where: Section 6
-page: 44
-
-The authors present what they call the first evidence of aggregate price effects for U.S. stocks and bonds driven by portfolio rebalancing activity.
-When stocks outperform bonds, rebalancers sell stocks and purchase bonds to restore target portfolio weights.
-On average, these rebalancing pressures lead equity returns to fall by more than 16 bps and bond returns to increase by approximately 4 bps the following day.
-The opposite effect occurs when bonds outperform stocks.
-===
-title: What cannot explain it
-where: Section 6
-page: 44
-
-This cross-asset return predictability cannot be explained by past returns, volatility measures, macroeconomic conditions, or sentiment indicators.
-Rebalancing pressures largely revert in less than two weeks.
-The authors say this suggests rebalancing trades carry limited informational content about asset fundamentals.
-===
-title: The supporting evidence
-where: Section 6
-page: 44
-
-The authors show that institutional investors' trading behavior is broadly consistent with their interpretation.
-They also document: seasonal patterns consistent with a rebalancing motive; predictability in both equity and bond markets; a marked increase in predictability over the past two decades; predictability across equity indices; and corroborating international evidence.
-===
-title: The cost, restated
-type: number
-number: about $16 billion a year
-where: Section 6
-page: 44
-
-The results suggest that current rebalancing policies cost investors billions of dollars every year.
-The authors estimate these costs at approximately $16 billion per year, or $200 per U.S. household.
-They say this is much larger than the $1.5-2.5 billion cost documented in the literature for the rebalancing of stocks within an index.
-===
-title: Expected to grow
-where: Section 6
-page: 44
-
-Rebalancing pressures are expected to grow in the future with the expansion of TDFs and other balanced funds.
-The authors say these costs could increase substantially.
-===
-title: Front-running is well known
+id: 10-01
+title: What the conclusion adds
 where: Section 6
 page: 44-45
 
-Based on the authors' conversations with several large institutional investors, the front-running opportunity is well-known to both pension funds and hedge funds.
-Their simulated front-runner portfolio generates substantial positive alpha and achieves a Sharpe ratio greater than 1.
-Their analysis indicates it performs particularly well during periods of heightened volatility, consistent with theories on the limits to arbitrage.
+The conclusion restates the main results and the cost estimate of approximately $16 billion per year.
+It says this cost is much larger than the $1.5-2.5 billion cost documented in the literature for the rebalancing of stocks within an index.
+It adds that, based on the authors' conversations with several large institutional investors, the front-running opportunity is well-known to both pension funds and hedge funds.
 ===
+id: 10-07
 title: The wider lesson
 where: Section 6
 page: 45
+note: An investment horizon is how long an investor plans to hold. Incentive structures are the rewards and penalties that shape decisions.
 
 The findings highlight the importance of studying institutional investor trading to better understand asset price dynamics.
 Institutional investors operate under specific investment horizons, face unique constraints, and respond to distinct incentive structures (Haddad and Muir, 2025).
 ===
+id: 10-08
 title: Rebalancing still matters
 where: Section 6
 page: 45
+note: A mean-variance investor is one who cares about two things: average return and how much returns vary.
 
 The objective of the paper is to quantify the economic costs associated with mechanical rebalancing.
 The authors emphasize that rebalancing remains a fundamental tool for ensuring portfolio diversification, managing liquidity, and generating utility gains for mean-variance investors compared to a non-rebalanced portfolio.
 ===
-title: Stated limit: is 60/40 right?
-where: Section 6
-page: 45
-tags: limitation
-
-The analysis does not address whether commonly used portfolio rules, such as a 60/40 equity-bond allocation, are optimal.
-The authors take prevailing rebalancing policies as given and study their implications when implemented at scale.
-===
-title: A cost nobody lists
-where: Section 6
-page: 45
-
-Investors are typically informed about fund expenses, including transaction costs and management fees.
-The findings uncover an additional cost that is not tabulated: the cost of rebalancing.
-===
-title: Future work
+id: 10-11
+title: The paper's last words
 where: Section 6
 page: 45
 tags: future
 
-The paper's last sentence: designing more effective rebalancing policies that preserve the benefits of rebalancing while minimizing its costs "seems like a priority for future researchers and investors".
+Investors are typically informed about fund expenses, including transaction costs and management fees.
+The findings uncover an additional cost that is not tabulated: the cost of rebalancing.
+The last sentence: designing more effective rebalancing policies that preserve the benefits of rebalancing while minimizing its costs "seems like a priority for future researchers and investors".

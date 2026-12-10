@@ -1,22 +1,27 @@
 section: Front-running
 ===
+id: 08-01
 title: Simulating a front-runner
 where: Section 4
 page: 37
+note: "Implementable real-time" means it uses only information available at the moment of trading.
 
 The authors construct what they call a simple, implementable real-time trading strategy by combining the Threshold and Calendar signals.
 It simulates an investor who enters the equity and bond markets as a front-runner.
 On average, this investor buys equities and sells bonds after bonds have relatively outperformed, and does the reverse after equities have outperformed.
 ===
+id: 08-02
 title: How the strategy is built
 where: Section 4
 page: 37
+note: Taking opposite positions means buying one and selling the other, so the bet is on stocks doing better than bonds, or the reverse. Annualized volatility is how much returns vary, expressed per year.
 
 The strategy takes a position in an S&P 500 futures contract and an opposite position in a 10-year Treasury note futures contract.
 The size of the position is the average of modified versions of the Threshold and Calendar signals.
 The Threshold signal is rescaled so both signals have the same risk contribution; in the sample both exhibit an annualized volatility of 11.6%.
 It is multiplied by -1 because a positive Threshold value indicates that the S&P 500 is overweight.
 ===
+id: 08-03
 title: The Calendar part of the strategy
 where: Section 4
 page: 38
@@ -25,41 +30,41 @@ The Threshold strategy can take a position on any day of the month.
 The Calendar strategy focuses on the end-of-month effect: it is active only in the last week of a month and on the first business day of a new month.
 The first-business-day position is there to capture potential reversal effects. On any other day it is set to zero.
 ===
+id: 08-04
 title: Table 6: how the strategy performed
-where: Section 4, Table 6
-page: 38-39
-image: table6.png
-caption: Table 6: Performance of Front-Running Trading Strategies. Panel A: summary statistics. Panel B: alphas. Panel C: high- and low-friction periods. Means, volatilities, and alphas are expressed in annualized percentage. Daily observations, 1997-09-10 to 2023-03-17.
-
-Panel A reports annualized excess returns of 10.20% for the strategy, with volatility of 9.17%.
-The text describes this as annualized average returns of approximately 10%, with a Sharpe ratio above 1.
-===
-title: Sharpe ratios side by side
 type: compare
 where: Section 4, Table 6 Panel A
 page: 38-39
+image: table6.png
+caption: Table 6: Performance of Front-Running Trading Strategies. Panel A: summary statistics. Panel B: alphas. Panel C: high- and low-friction periods. Means, volatilities, and alphas are expressed in annualized percentage. Daily observations, 1997-09-10 to 2023-03-17.
+note: The Sharpe ratio measures return earned per unit of risk; higher is better.
 a: Front-running strategy | Sharpe ratio 1.11. Excess return 10.20% per year, volatility 9.17% per year.
 b: Stocks and bonds | S&P 500: Sharpe ratio 0.35, excess return 7.11%, volatility 20.05%. 10-year Treasury: Sharpe ratio 0.48, excess return 2.92%, volatility 6.13%.
 
-The paper says the strategy's Sharpe ratio is much higher than the 0.35 and 0.48 of the equity and bond markets during the sample period.
+The paper says the strategy's Sharpe ratio is much higher than those of the equity and bond markets during the sample period.
 ===
+id: 08-06
 title: After transaction costs
 where: Section 4
 page: 39
+note: Transaction costs are the costs of trading, such as fees and the gap between buying and selling prices. "Net of" means after subtracting them.
 
 The authors say the strategy is robust to the inclusion of transaction costs.
 Following the conservative assumptions of Harvey et al. (2018), they estimate that the Sharpe ratio net of transaction costs remains close to 1.
 ===
+id: 08-07
 title: Not explained by standard factor models
 type: number
 number: alpha about 9.4% to 9.6% a year
 where: Section 4, Table 6 Panel B
 page: 38-39
+note: Alpha is return that is not explained by standard risk factors. A factor model explains returns using known sources of risk; the four named here are standard ones in finance research.
 
 The alphas are 9.61% (CAPM), 9.64% (Carhart four-factor), 9.49% (Fama-French five-factor) and 9.43% (Hou-Xue-Zhang q-factor) per year.
 They are highly significant, with a t-statistic above 4 for all combinations of factor models.
 The authors say this supports the view that the signals time cross-asset returns rather than increasing exposure to systematic risk factors.
 ===
+id: 08-08
 title: Figure 6: growth of $1
 where: Section 4, Figure 6
 page: 39-40
@@ -71,6 +76,7 @@ The strategy exhibits a high positive skewness of 5.23.
 The authors say this suggests strong performance during periods of heightened volatility, when the strategy takes larger positions and market liquidity is lower.
 The global financial crisis of 2008-2009 and the 2020 COVID-19 crisis stand out as significant contributors to cumulative returns.
 ===
+id: 08-09
 title: Without the two crises
 type: number
 number: Sharpe ratio 0.90
@@ -80,15 +86,16 @@ page: 39
 The authors say the result does not rely solely on these two extreme events.
 Even after excluding the September 2008 to March 2009 and March 2020 periods, the strategy's Sharpe ratio remains elevated at 0.90.
 ===
-title: Why the profit is not competed away
+id: 08-10
+title: Why front-running can be profitable
 where: Section 4
 page: 39
 note: "Limits to arbitrage" means real-world frictions that stop traders from fully correcting a price.
 
 The authors say limits to arbitrage are critical for front-running strategies to be profitable.
-As valuations shift, rebalancers must adjust their positions to maintain target allocations.
 Constrained liquidity providers cannot fully absorb the rebalancing pressures and instead trade more slowly.
 ===
+id: 08-11
 title: Front-running is not risk-free
 where: Section 4
 page: 39
@@ -97,18 +104,14 @@ tags: limitation
 The authors emphasize that front-running the rebalancing is not a risk-free strategy.
 Trading ahead of rebalancers is risky due to uncertainty in both the timing and magnitude of the rebalancing trades.
 ===
+id: 08-12
 title: High friction vs. low friction
 type: compare
 where: Section 4, Table 6 Panel C
 page: 38, 41
 a: High-friction periods | Strategy returns per year: 15.68% (idiosyncratic volatility), 17.96% (liquidity risk), 16.50% (VIX), 14.85% (MOVE), 15.16% (economic policy uncertainty).
 b: Low-friction periods | Strategy returns per year: 5.09%, 3.79%, 3.91%, 5.55%, 5.24% for the same five measures.
+note: Friction here means conditions that make trading harder or riskier. Idiosyncratic volatility is price movement specific to individual stocks, not the whole market.
 
 Periods are split at the sample median of each measure. The authors say front-running strategies perform better during high-friction periods, characterized by elevated volatility, low liquidity, and heightened uncertainty.
-===
-title: What that pattern means
-where: Section 4
-page: 41
-
-The authors say the result suggests the strategy is more profitable when liquidity providers are more constrained and price impact is larger.
-They say this is consistent with their interpretation.
+They say this suggests the strategy is more profitable when liquidity providers are more constrained and price impact is larger, consistent with their interpretation.

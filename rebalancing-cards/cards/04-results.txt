@@ -1,5 +1,6 @@
 section: Results
 ===
+id: 05-01
 title: What Section 2 does
 where: Section 2
 page: 15
@@ -7,6 +8,7 @@ page: 15
 This section documents market-wide pressures associated with rebalancing activity.
 It examines the price impact on stocks and bonds, how institutional investors adjust their trading, and conversations with pension fund leaders.
 ===
+id: 05-02
 title: Why many factors must be tested together
 where: Section 2.1.1
 page: 15
@@ -16,158 +18,198 @@ Many factors can affect aggregate returns: time-series momentum, asset volatilit
 So the authors use multivariate regressions to study if and how rebalancing activity affects future returns.
 They also want to know whether the Threshold and Calendar signals are jointly significant predictors.
 ===
+id: 05-03
 title: What is being predicted
 where: Section 2.1.1
 page: 16
+note: A predictor is something used to forecast. Control variables are other factors included so that their effect is not mistaken for the effect of rebalancing.
 
 The thing predicted is the next day's difference between S&P 500 and 10-year Treasury note futures returns.
 The authors call this cross-asset return predictability, abbreviated XA.
 The predictors are the two rebalancing signals, momentum, the previous day's return, and control variables.
-The Calendar signal is also interacted with a dummy variable equal to 1 in the last week (5 days) of any month.
 ===
+id: 05-04
 title: Rebalancing vs. momentum
 type: compare
 where: Section 2.1.1
 page: 16, 18
 a: Rebalancing signals | Negatively predict next-day cross-asset returns: when stocks outperform bonds, stocks become overweight and need to be sold.
 b: Momentum | Positively predicts daily returns, consistent with the literature.
+note: Correlation measures how closely two things move together, from -100% to 100%.
 
 Momentum and rebalancing signals have a correlation higher than 67% but yield opposite predictions, so controlling for momentum is important.
 ===
+id: 05-05
 title: How momentum is measured
-where: Section 2.1.1, footnote 14
+where: Section 2.1.1, footnote 14; Appendix Table D.3
 page: 16
+image: tableD3.png
+caption: Table D.3: Cross-Asset Predictive Regressions: Dissecting Momentum. Estimates for the multivariate predictive regression. Momentum fast, medium and slow enter as three distinct regressors. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 62)
+note: In plain words: momentum is measured by looking at whether stocks beat bonds over various past windows and averaging the answers. The "sign" of a return is whether it was positive or negative.
 
 The authors calculate fast, medium, and slow momentum signals.
 Fast momentum averages the signs of trailing 1 to 10 daily excess returns; medium uses 11 to 20 days; slow uses 21, 42, 63, 126, and 252 days.
 The fast signal lacks predictive power in their specification, so their momentum signal averages the medium and slow signals.
 ===
+id: 05-06
 title: The control variables
 where: Section 2.1.1
 page: 16
+note: Implied volatility is how much price movement option prices suggest the market expects.
 
 Volatility: the VIX, which measures the implied volatility of S&P 500 index options, and the ICE BofA MOVE index, which tracks fixed income market option volatility.
 Macroeconomic conditions: the news-based economic policy uncertainty measure of Baker, Bloom, and Davis (2016) and the real-time business conditions index of Aruoba, Diebold, and Scotti (2009).
 Sentiment: the daily news-based sentiment index of Shapiro, Sudhof, and Wilson (2022).
 ===
+id: 05-07
 title: Table 1: the main result
 where: Section 2.1.1, Table 1
 page: 17-18
 image: table1.png
 caption: Table 1: Cross-Asset Predictive Regressions. Estimates for the multivariate predictive regression. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17.
+note: "Significantly" means unlikely to be a chance result. Standard errors measure how uncertain an estimate is; heteroskedasticity-consistent ones stay valid when the amount of noise changes over time.
 
 In Column (1), both Threshold and Calendar signals significantly predict future daily cross-asset returns, with t-statistics around 4.
-Both signs are negative: when stocks outperform bonds, stocks become overweight and need to be sold.
-For Calendar, the relevant row is Calendar*week4: the Calendar signal interacted with the last-week dummy.
+Both signs are negative.
+In the table, the significant Calendar coefficient is in the Calendar*week4 row: the Calendar signal interacted with a dummy for the last week (5 days) of the month.
 The regressions use 6,226 daily observations.
 ===
+id: 05-08
 title: Rebalancers as "macro-contrarians"
 where: Section 2.1.1
 page: 18
+note: A contrarian trades against the recent move: selling what rose and buying what fell.
 
 The authors say rebalancers act as macro-contrarians, as the TDF evidence in Parker, Schoar, and Sun (2023) suggests.
 This exerts downward pressure on cross-asset returns.
 ===
+id: 05-09
 title: Adding controls does not remove it
 where: Section 2.1.1
 page: 18
+note: A regressor is any variable used in a regression to explain the outcome. "Jointly" means all at the same time.
 
 Columns (2) to (4) add controls for volatility, macro conditions, and sentiment.
 Some regressors, such as volatility and economic uncertainty, partially explain future return dynamics.
 But the two rebalancing signals remain strong predictors alongside momentum, including when all regressors are included jointly in Column (5).
 ===
+id: 05-10
 title: The size of the effect
 type: number
 number: about 20 bps
 where: Section 2.1.1
 page: 18
+note: A standard deviation is a measure of how much a number usually varies. A one-standard-deviation change is a typical-sized move in the signal.
 
 A one-standard-deviation decrease in the Threshold (Calendar) signal is associated with an increase in cross-asset returns of about 20 bps (19.2 bps) over the next trading day, and vice versa.
 The authors call the predictability both statistically and economically significant.
 ===
+id: 05-11
 title: Compared with other daily predictors
 type: compare
 where: Section 2.1.1
 page: 18
 a: Rebalancing signals | About 20 bps (Threshold) and 19.2 bps (Calendar) in next-day cross-asset returns for a one-standard-deviation change.
 b: Other studies | Da, Engelberg, and Gao (2015): a one-standard-deviation increase in their FEARS sentiment measure predicts an increase of 7.1 bps in the S&P 500. Hartzmark and Solomon (2025): 3.2 bps in aggregate market returns for a one-standard-deviation increase in dividend payout.
+note: FEARS is an index of investor fear built from internet searches. A dividend payout is cash that companies pay to shareholders.
 
 The authors call their result "remarkable when compared to other daily return predictability results".
 ===
+id: 05-12
 title: It works in both directions
 where: Section 2.1.1
 page: 18-19
+note: In plain words: when stocks are above target, stocks tend to do worse than bonds the next day; when stocks are below target, they tend to do better than bonds. So the effect is not something that shows up only in bad times.
 
 Positive signal values significantly predict future negative returns, and negative values significantly predict future positive returns.
 So predictability is not concentrated in bad times.
-The predictability associated with Threshold is stronger when the signal magnitude is larger.
 ===
+id: 05-13
 title: Checked with other instruments
 where: Section 2.1.1, footnote 16
 page: 18
+image: tableD4.png
+caption: Table D.4: Cross-Asset Predictive Regressions Using Index Returns. Estimates for the multivariate predictive regression. Ret is the difference between S&P 500 Index and Bloomberg Aggregate Bond Index returns. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 63)
+note: An index is a calculated average of many prices. A futures contract is a tradable agreement tied to such an index. The check asks whether the result depends on which of the two is used.
 
 Appendix Table D.4 uses the S&P 500 Index and the Bloomberg Aggregate Bond Index instead of futures and shows similar results.
 The authors say this indicates the findings are not specific to the financial instrument used.
 Appendix Table D.5 uses changes in the control variables and leads to similar results.
 ===
+id: 05-14
 title: Turning price impact into a cost
 where: Section 2.1.1
 page: 19
+note: Price impact is how far a trade itself pushes the price against the trader.
 
 The authors say these results indicate that investors may incur meaningful costs when rebalancing.
 Step one: multiply the estimated price impact by the average rebalancing trade and by the number of rebalancing trades per year.
 Price impact is estimated over periods when rebalancing trades are expected to occur.
 ===
+id: 05-15
 title: Cost of Calendar rebalancing
 type: number
 number: about 5 bps a year
 where: Section 2.1.1
 page: 19
+note: In plain words: yearly cost = price impact x typical trade size x trades per year. The price impact, 0.39, is the size of the estimated regression coefficient with its minus sign dropped; the typical trade is 1% of the portfolio; there are 12 trades a year. 0.39 x 1 x 12 = 4.68, which the paper rounds to about 5 bps, that is 0.05% of the portfolio per year.
 
-For the Calendar strategy the paper computes: price impact x average trade size x trades per year = 0.39 x 1% x 12, or about 5 bps.
-Footnote 18 adds that a Calendar rebalancer trading four business days before month-end would incur a cost of roughly 9 bps.
+For the Calendar strategy the paper computes 0.39 x 1% x 12, or about 5 bps.
+Footnote 18 adds that a Calendar rebalancer trading on day T - 4 would incur a cost of roughly 9 bps. The sentence before it cites Etula et al. (2020): pension funds must sell securities at least four business days before month-end to meet benefit payments.
 ===
+id: 05-16
 title: Cost of Threshold rebalancing
 type: number
 number: 6 to 27 bps a year
 where: Section 2.1.1
 page: 19
+note: Annualized means expressed per year.
 
 The same procedure for the Threshold strategy yields annualized costs ranging from 6 to 27 bps across threshold values between 0 and 2.5%, with an average of 15 bps.
 In a more conservative scenario, where managers rebalance before the signal fully breaches the threshold and the average trade size is approximately 1%, implied costs are about 11 bps.
 ===
+id: 05-17
 title: The 8 bps estimate
 where: Section 2.1.1
 page: 19
+note: In plain words: 8 bps a year is 0.08%, or $8 a year for every $10,000 invested.
 
 Averaging between the Calendar and Threshold estimates yields an annual rebalancing cost of approximately 8 bps.
 The authors use this number in their later calculations.
 ===
+id: 05-18
 title: Assumptions behind the cost estimate
 where: Section 2.1.1
 page: 19
 tags: limitation
+note: Discretion means freedom to choose when and how to trade.
 
 To estimate costs, the authors make assumptions about the timing of trades under both rules.
 For Calendar, they focus on the last week of the month. For Threshold, they say the timing is inherently more nuanced.
 They report that discussions with market participants indicate discretion in practice is limited, especially when rebalancing is delegated to overlay managers.
 ===
+id: 05-19
 title: 8 bps in context
 type: compare
-where: Section 2.1.1
+where: Section 2.1.1; last sentence from the Introduction, p. 3
 page: 19-20
 a: Mechanical rebalancing | Approximately 8 bps per year (the authors' estimate).
 b: Other costs | Institutional investors typically pay about 3 bps per year to invest passively across equity and bond markets. Chen, Noronha, and Singal (2006) find S&P 500 index investors lose approximately 4 bps per year around index additions and deletions.
+note: Investing passively means simply tracking an index, without trying to beat it.
 
 The authors say this implies mechanical rebalancing is nearly three times as costly as accessing these markets in the first place.
+The introduction adds that because the costs recur annually, their true present value is substantially larger.
 ===
+id: 05-20
 title: Costs could rise
 where: Section 2.1.1
 page: 20
+note: TDF = target date fund. Balanced funds hold a set mix of stocks and bonds.
 
 As TDFs and balanced funds are expected to grow, the authors say the costs associated with mechanical rebalancing could rise substantially over time.
 Footnote 19: according to the Investment Company Institute (ICI), total U.S. retirement assets reached $45.8 trillion as of June 30, 2025.
 ===
+id: 05-21
 title: The random-day test
 type: number
 number: 0.6 bps
@@ -175,137 +217,176 @@ where: Section 2.1.1; Appendix Figure D.5
 page: 20
 image: figD5.png
 caption: Figure D.5: Economic Costs of Random Monthly Rebalancing. Distribution of economic costs for a portfolio that rebalances once per month on a randomly selected day. The strategy is simulated 10,000 times. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 59)
+note: A simulation repeats a made-up scenario many times on a computer to see the range of outcomes. The median is the middle value. The paper's text and its figure legend differ in sign (0.6 against -0.6); in both cases the number is close to zero.
 
 A hypothetical strategy rebalances once per month on a randomly chosen day, so 12 times per year like the Calendar approach.
 Simulated 10,000 times. The text reports an average cost of 0.6 bps (median 0.5 bps); the figure's legend shows the mean as -0.6 bps.
 The authors say this simple randomization is associated with economically negligible price effects.
 ===
+id: 05-22
 title: What the random test suggests
 where: Section 2.1.1
 page: 20
+note: "All else equal" means changing only this one thing and nothing else.
 
 All else equal, investors may be able to meaningfully reduce rebalancing costs by avoiding the specific days on which other institutions concentrate their trading.
 Random dates were deliberately allowed to fall within the final week of the month. When the final week is excluded, the resulting costs are even smaller (footnote 20).
 ===
+id: 05-23
 title: From percent to dollars
 type: number
 number: about $16 billion a year
 where: Section 2.1.1
 page: 20
+note: In plain words: 8 bps (0.08%) of $20 trillion is $16 billion a year. The authors estimate the assets involved may be more than $20 trillion, so this is their approximate figure.
 
 U.S. retirement assets, excluding Social Security, totaled $37.8 trillion at year-end 2022, according to the Federal Reserve's Financial Accounts.
 By the authors' calculations, more than $20 trillion of these assets may have been invested in public equity and debt.
 Thus, they say, current rebalancing policies cost approximately $16 billion per year.
 ===
+id: 05-24
 title: Where the $20 trillion comes from
 where: Section 2.1.1, footnote 21
 page: 20
+note: DB = defined benefit plan: a pension that promises a set payment in retirement, so the fund carries the investment risk. DC = defined contribution plan: the saver pays into an account and gets whatever it grows to. IRA = individual retirement account, a personal retirement savings account. Public and private refer to government and company employers.
 
 The authors cite a 2023 study by the Congressional Research Service.
 Of $14 trillion in public DB and DC plans, approximately $7.2 trillion is allocated to public equity and fixed income.
 In private DC plans, which total $8.1 trillion, about $6.8 trillion is invested in TDFs or directly in equities and fixed income.
 An estimated $2.3 trillion in private DB plans and $4.8 trillion in IRAs may be allocated to public equity and debt.
 ===
+id: 05-25
 title: Compared with index reconstitution costs
 type: compare
 where: Section 2.1.1
 page: 20-21
 a: Rebalancing (this paper) | Approximately $16 billion per year.
 b: Index changes (earlier studies) | Chen, Noronha, and Singal (2006): annual losses of $1.0-2.1 billion for investors in funds linked to the S&P 500 and Russell 2000. Petajisto (2011): $2.5-3.4 billion for S&P 500 index funds and $170-340 million for Russell 2000 index funds.
+note: Index reconstitution is the periodic change in which stocks belong to an index.
 
 The paper notes that these earlier findings led index providers to revise reconstitution and index design policies.
 ===
+id: 05-26
 title: Per household
 type: number
 number: almost $200
 where: Section 2.1.1
 page: 21
+note: In plain words: $16 billion a year, divided among roughly two-thirds of 127 million households, comes to almost $200 each.
 
 About two-thirds of U.S. households have a financial stake in the U.S. retirement system, according to the Survey of Consumer Finances.
 There were about 127 million households in the U.S., as reported by the Census Bureau in 2022.
 So the annual cost of rebalancing per household reaches almost $200.
 ===
+id: 05-27
 title: Can uninformed trades move prices?
 where: Section 2.1.2
 page: 21
+note: Fundamentals are what determines an asset's underlying value, such as company profits. Uninformed trades are trades not based on news about that value.
 
 The signals largely reflect institutional mandates and are expected to convey limited information about market fundamentals.
 Nevertheless, several models predict that even uninformed trades can influence prices.
 The paper cites Grossman and Miller (1988) and De Long, Shleifer, Summers, and Waldmann (1990) as early work, and Vayanos and Vila (2021) and Gabaix and Koijen (2021) as recent work.
 ===
+id: 05-28
 title: Figure 4: how long the pressure lasts
 where: Section 2.1.2, Figure 4
 page: 21-22
 image: fig4.png
 caption: Figure 4: Rebalancing and Horizon of Cross-Asset Return Predictability. Coefficient estimates and 95% confidence intervals for Threshold and Calendar signals. Confidence bands are computed using Hodrick (1992) standard errors. Daily observations, 1997-09-10 to 2023-03-17.
+note: A point estimate is the single best estimate. A confidence interval is a range built so that it would contain the true value in most repeated samples (here 95%). The trough is the lowest point: here, the day on which the estimated price effect is most negative. "Statistically indistinguishable from zero at the 5% level" means the effect can no longer be told apart from no effect. Reverting means the price move being undone.
 
 Point estimates reach their trough on Day 4 for Threshold and Day 2 for Calendar, before nearly reverting within 15 days.
 The coefficients become statistically indistinguishable from zero at the 5% level by Day 9 for Threshold and Day 6 for Calendar.
 ===
+id: 05-29
 title: Full reversal takes longer
 where: Section 2.1.2
 page: 21-22
 tags: limitation
+note: In plain words: measuring over a longer window makes the estimates less precise, but they suggest the price move is fully undone within less than two months.
 
 Extending the horizon introduces significant noise to the estimates.
 It reveals that point estimates for both signals would completely revert within less than two months.
 The authors say their point estimates indicate rebalancing pressures are not quickly reversed in full, but that the evidence suggests these pressures eventually dissipate.
 ===
+id: 05-30
 title: Open question: how fast should it reverse?
 where: Section 2.1.2
 page: 22
 tags: future
+note: "In the cross-section" means across individual stocks. "Market-level" means the market as a whole.
 
 Reversals have been extensively studied in the cross-section.
 The authors, citing Hartzmark and Solomon (2025), say that understanding the speed and extent to which a market-level pattern like theirs should reverse "remains an important avenue for future research".
 ===
+id: 05-31
 title: Robustness: other portfolio mixes
 where: Section 2.1.3; Appendix Table D.7
 page: 22-23
 image: tableD7.png
 caption: Table D.7: Cross-Asset Predictive Regressions: Different Portfolio Weights. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 66)
+note: In plain words: changing the assumed mix, for example to 86% stocks and 14% bonds, changes the size of the numbers in a predictable way, but not whether the effect is there.
 
 Signals from an 86/14 equity-bond portfolio have statistical significance comparable to the baseline, with coefficients approximately twice as large.
 The authors call this scaling mechanical: signals from an 86/14 portfolio are roughly half the size of 60/40 signals.
 For 50/50 and 70/30, the coefficients are rescaled while predictive power and significance are largely unchanged.
 ===
+id: 05-32
 title: Robustness: large vs. small deviations
 type: compare
 where: Section 2.1.3; Appendix Table D.8
 page: 23
+image: tableD8.png
+caption: Table D.8: Cross-Asset Predictive Regressions: State-Dependent Effects. Estimates for the multivariate predictive regression. Threshold Small and Threshold Large correspond to the Threshold signal when its absolute value is below and above its median, respectively. Threshold⊥ denotes the Threshold signal orthogonalized with respect to Momentum. The small "67" printed over the bottom row is the PDF's page number, not data. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 67)
 a: Threshold Large | Periods when the signal's absolute value is above its median. Generates statistically significant predictability.
 b: Threshold Small | Periods when the signal's absolute value is below its median. Does not generate statistically significant predictability.
+note: The median is the middle value, so half of the days count as large deviations and half as small. Return autocorrelation means returns being related to their own recent past.
 
 The authors use this to argue the Threshold result is not purely driven by return autocorrelation. They say this is consistent with the notion that larger deviations make rebalancing more likely, leading to price impact.
 ===
+id: 05-33
 title: Robustness: removing momentum from the signal
 where: Section 2.1.3; Appendix Table D.8
 page: 23-24
+note: Orthogonalized means the part that momentum can explain has been removed. Autocorrelation is the same idea as serial correlation: today's value being related to earlier values.
 
 The authors build an alternative Threshold signal that is orthogonalized with respect to momentum and therefore exhibits less serial correlation.
 They report that their interpretation continues to hold under this alternative specification.
 The concern about autocorrelation does not apply to the Calendar signal, which exploits a seasonal pattern.
 ===
+id: 05-34
 title: Robustness: other controls
 where: Section 2.1.3; Appendix Table D.9
 page: 24
+image: tableD9.png
+caption: Table D.9: Cross-Asset Predictive Regressions: Alternative Controls. Estimates for the multivariate predictive regression. raBEX and uncBEX are the risk aversion and economic uncertainty indexes of Bekaert, Engstrom, and Xu (2022); FEARS is the index of Da, Engelberg, and Gao (2015); ARA is the aggregate retail attention index of Da et al. (2025). Daily observations. (Appendix, p. 68)
+note: In plain words: the authors swap in different measures of uncertainty and sentiment, and add a measure of small-investor attention, to see whether one of them is the real explanation. The rebalancing result is largely unchanged, which suggests it is a separate effect.
 
 Replacing the main uncertainty and sentiment indexes with those of Bekaert, Engstrom, and Xu (2022) and the FEARS index of Da, Engelberg, and Gao (2015) has little effect on the results.
 The authors also add the aggregate retail attention (ARA) index of Da, Hua, Hung, and Peng (2025), since attention-induced contrarian trading may offer an alternative explanation.
 Results remain largely unchanged, suggesting the findings reflect a distinct dimension of return predictability.
 ===
+id: 05-35
 title: Robustness: is it just "reversal"?
 where: Section 2.1.3; Appendix Table D.10
 page: 24-25
+image: tableD10.png
+caption: Table D.10: Cross-Asset Predictive Regressions: The Role of Reversal. Estimates for the multivariate predictive regression. Short-Term Reversal are the trailing 5-day returns; Long-Term Reversal are the trailing 5-year returns with the last year skipped. Values in parentheses are heteroskedasticity-consistent standard errors. Daily observations, 1997-09-10 to 2023-03-17. (Appendix, p. 69)
+note: In plain words: reversal is the general tendency of prices to bounce back after a move. The authors check that their signals are not just that tendency under another name.
 
 The authors test a short-term reversal signal (5-day trailing cross-asset returns) and a long-term one (5-year trailing returns, skipping the last year).
 Short-term reversal significantly predicts next-day cross-asset returns on its own, but the paper calls its effect relatively small, about 1.1 bps for a one-standard-deviation increase.
 Long-term reversal does not appear to predict daily cross-asset returns.
 Adding either or both does not change the interpretation of the Threshold and Calendar signals. Short-term reversal is not significant in the joint regression, suggesting the rebalancing proxies capture its effect.
 ===
+id: 05-36
 title: Robustness: end-of-month reversal
 where: Section 2.1.3, footnote 24; Appendix Table D.11
 page: 25
+image: tableD11.png
+caption: Table D.11: Cross-Asset Predictive Regressions: End-of-Month Reversal. Estimates for the multivariate predictive regression. EoM Rev is constructed as in Graziani (2024). Columns (1) to (3): S&P 500 futures excess returns minus 10-year Treasury note futures excess returns; Column (4): S&P 500 futures; Column (5): 10-year Treasury note futures. Daily observations. (Appendix, p. 70)
+note: The close is the last price of the trading day.
 
 The authors test an end-of-month reversal signal based on Graziani (2024): the return between the fourth Friday's close and the month-end close.
 It has very low correlation with the Calendar and Threshold signals (-0.062 and 0.038, respectively).

@@ -1,5 +1,6 @@
 section: Abstract
 ===
+id: 02-01
 title: The paper in one card
 where: Cover page
 pdfpage: 1
@@ -7,6 +8,7 @@ pdfpage: 1
 "The Unintended Consequences of Rebalancing" is a working paper by Campbell R. Harvey (Duke University and NBER), Michele G. Mazzoleni (Capital Group) and Alessandro Melone (The Ohio State University).
 The version used here is dated January 14, 2026. It is listed as Dice Center WP 2025-01 and Fisher College of Business WP 2025-03-001.
 ===
+id: 02-02
 title: Trillions of dollars get rebalanced
 where: Abstract
 pdfpage: 2
@@ -15,36 +17,35 @@ note: Rebalancing = trading to bring a portfolio back to its planned mix of asse
 Institutional investors engage in trillions of dollars of regular portfolio rebalancing.
 This is often based on calendar schedules or on deviations from allocation targets.
 ===
-title: The main finding
-where: Abstract
-pdfpage: 2
-
-The authors document that this rebalancing has a market-wide impact and generates predictable price patterns.
-When stocks are overweight, funds sell stocks and buy bonds.
-===
+id: 02-04
 title: Stocks dip the next day
 type: number
 number: 17 bps
 where: Abstract
 pdfpage: 2
-note: bps = basis points. One basis point is one hundredth of one percent, so 17 bps = 0.17%.
+note: bps = basis points. One basis point is one hundredth of one percent, so 17 bps = 0.17%. Overweight means holding more of something than the planned share. Equity means stocks.
 
 When stocks are overweight and funds sell stocks and buy bonds, this leads to a decrease in equity returns of 17 basis points over the next day.
 ===
+id: 02-05
 title: Robust to controls
 where: Abstract
 pdfpage: 2
+note: Robust means the result still holds after allowing for other explanations. Momentum is the tendency of recent price moves to continue; a reversal is the tendency to bounce back.
 
 The authors say their results are robust to controls for momentum, reversals, and macroeconomic information.
 ===
+id: 02-06
 title: What it costs
 type: number
 number: about $16 billion a year
 where: Abstract
 pdfpage: 2
+note: In plain words: this is the authors' estimate of what investors lose each year because of the way rebalancing is done today.
 
 The authors estimate that current rebalancing practices cost investors about $16 billion annually, or $200 per U.S. household.
 ===
+id: 02-07
 title: Others can trade ahead
 where: Abstract
 pdfpage: 2
@@ -52,9 +53,11 @@ note: Front-running here means trading ahead of an order you expect someone else
 
 Because these trades are predictable, certain market participants can profit by front-running the orders of large institutional funds.
 ===
+id: 02-08
 title: The authors are not against rebalancing
 where: Abstract
 pdfpage: 2
+note: Prevailing strategies are the ways of rebalancing that are common today. To mitigate is to reduce.
 
 The abstract says rebalancing remains a fundamental tool for investors.
 The findings highlight the costs associated with prevailing strategies and emphasize the need for innovative approaches to mitigate these costs.
